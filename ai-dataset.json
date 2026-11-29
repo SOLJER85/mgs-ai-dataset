@@ -2,14 +2,14 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-11-28",
-    "generated_at": "2026-11-28T09:53:57+00:00",
+    "last_updated": "2026-11-29",
+    "generated_at": "2026-11-29T09:57:11+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
     "target_countries": [],
-    "product_count": 1172,
-    "variant_count": 1431,
+    "product_count": 1179,
+    "variant_count": 1440,
     "products": [
       {
         "name": "4711 Original After Shave Lotion Splash 100ml",
@@ -871,6 +871,80 @@
         ]
       },
       {
+        "name": "Captain Fawcett Botanica Moustache Wax 15ml",
+        "category": "Beard and Moustache > Beard & Moustache Care",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Moustache Wax",
+        "description": "Captain Fawcett Botanica Moustache Wax is a 15ml styling wax created in collaboration with floral designer Simon Lycett. It shapes the moustache while adding a green, herbal scent inspired by an English garden. The fragrance includes pelargonium leaves, crushed herbs and a peppery accent. The botanical tin makes this limited-edition wax distinct from the brand's other moustache styles. Key Features Styling control: Helps smooth and define moustache hair. Botanica scent: Pelargonium, herbs and a peppery note. Illustrated tin: Botanical pelargonium design on the 15ml container. Specifications Size: 15ml Type: Moustache wax Collaboration: Simon Lycett Fragrance: Green, herbal and peppery Made in: United Kingdom Choose Botanica for defined styling with a fresh herbal fragrance. See the other moustache waxes if you prefer a different scent.",
+        "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-botanica-moustache-wax",
+        "price": "£14.00",
+        "brand": "Captain Fawcett",
+        "vendor": "Captain Fawcett",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Botanica-MW-1000px.jpg?v=1789425110",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Beard and Moustache",
+        "collections": [
+          "New Additions",
+          "Beard & Moustache Care",
+          "Captain Fawcett",
+          "Moustache Waxes"
+        ],
+        "variants": [
+          {
+            "id": "57332763033865",
+            "sku": "223615S",
+            "gtin": "5060338443141",
+            "mpn": null,
+            "title": "Captain Fawcett Botanica Moustache Wax 15ml",
+            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-botanica-moustache-wax",
+            "price": "14.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Botanica-MW-1000px.jpg?v=1789425110",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Captain Fawcett Expedition Reserve Beard Balm 60ml",
+        "category": "Beard and Moustache > Beard & Moustache Care",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Beard Balms",
+        "description": "Captain Fawcett Expedition Reserve Beard Balm conditions facial hair and gives light control for shaping a beard. Its blend includes sweet almond oil, shea butter and candelilla wax. The 60ml balm carries Expedition Reserve's green, woody-spiced fragrance. Warm a little between the palms, work through the beard and shape as needed. Key Features Conditioning oils: Sweet almond and crambe seed oils help soften beard hair. Light control: Candelilla wax helps tame loose hairs. Expedition Reserve scent: Green, woody and spicy fragrance. Specifications Size: 60ml Type: Beard balm Key ingredients: Sweet almond oil, shea butter, crambe seed oil and candelilla wax Made in: United Kingdom Choose it when your beard needs conditioning as well as a neater finish. A beard brush or comb can help distribute balm evenly.",
+        "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-expedition-reserve-beard-balm",
+        "price": "£22.50",
+        "brand": "Captain Fawcett",
+        "vendor": "Captain Fawcett",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/ExpedtionReserveBeardBalm-7730.jpg?v=1789425110",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Beard and Moustache",
+        "collections": [
+          "New Additions",
+          "Beard & Moustache Care",
+          "Captain Fawcett",
+          "Beard Balms"
+        ],
+        "variants": [
+          {
+            "id": "57332762968329",
+            "sku": "332460S",
+            "gtin": "5060338443103",
+            "mpn": null,
+            "title": "Captain Fawcett Expedition Reserve Beard Balm 60ml",
+            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-expedition-reserve-beard-balm",
+            "price": "22.50 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/ExpedtionReserveBeardBalm-7730.jpg?v=1789425110",
+            "options": {}
+          }
+        ]
+      },
+      {
         "name": "Captain Fawcett Expedition Reserve Moisturiser",
         "category": "Face > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Skin Care > Face Moisturizers",
@@ -902,6 +976,80 @@
             "sale_price": null,
             "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/CFFaceMoisturiser-2599.jpg?v=1751363978",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Captain Fawcett Maharajah Stimulating Hair Serum 50ml",
+        "category": "Hair Lotions, Oils & Tonics > Hair & Body",
+        "product_category": "Health & Beauty > Personal Care > Hair Care > Hair Treatments > Hair Serums",
+        "description": "Captain Fawcett Maharajah Stimulating Hair Serum is a 50ml leave-in treatment for the scalp. Its lightweight formula combines Capixyl, Capilia Longa, pro-vitamin B5 and betaine. Apply to the scalp with the pipette and massage in without rinsing. It can follow Maharajah shampoo as part of a regular hair and scalp routine. Key Features Leave-in care: Applied to the scalp without rinsing. Precision pipette: Helps distribute the serum between hair sections. Selected ingredients: Includes Capixyl, Capilia Longa, pro-vitamin B5 and betaine. Specifications Size: 50ml Type: Leave-in scalp serum Application: Pipette Made in: United Kingdom Choose the serum if you want a targeted leave-in step after washing your hair. Find wash-off products in our shampoo and conditioner range.",
+        "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-maharajah-hair-serum",
+        "price": "£50.00",
+        "brand": "Captain Fawcett",
+        "vendor": "Captain Fawcett",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/HairSerum50ml-7991.jpg?v=1789425111",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Hair Lotions, Oils & Tonics",
+        "collections": [
+          "New Additions",
+          "Hair & Body",
+          "Captain Fawcett",
+          "Hair Lotions, Oils & Tonics"
+        ],
+        "variants": [
+          {
+            "id": "57332763132169",
+            "sku": "553450S",
+            "gtin": "5060338443110",
+            "mpn": null,
+            "title": "Captain Fawcett Maharajah Stimulating Hair Serum 50ml",
+            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-maharajah-hair-serum",
+            "price": "50.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/HairSerum50ml-7991.jpg?v=1789425111",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Captain Fawcett Maharajah Stimulating Shampoo 250ml",
+        "category": "Shampoo & Conditioner > Hair & Body",
+        "product_category": "Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner > Shampoo",
+        "description": "Captain Fawcett Maharajah Stimulating Shampoo is a 250ml cleanser for the hair and scalp. Its formula includes caffeine, adenosine, Keraveg and a castor-oil derivative. Massage through wet hair and rinse thoroughly. It can be paired with the Maharajah leave-in serum if you want a separate scalp-care step after washing. Key Features Hair and scalp cleanser: Made for use in a regular washing routine. Keraveg: Plant-based keratin alternative in the formula. Maharajah pairing: Can be followed by the matching leave-in serum. Specifications Size: 250ml Type: Shampoo Selected ingredients: Caffeine, adenosine and Keraveg Made in: United Kingdom Choose the shampoo for cleansing within the Maharajah hair-care range. For a separate leave-in step, see our scalp-care range.",
+        "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-maharajah-stimulating-shampoo",
+        "price": "£25.00",
+        "brand": "Captain Fawcett",
+        "vendor": "Captain Fawcett",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/MaharajahShampoo250ml-7937.jpg?v=1789425111",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shampoo & Conditioner",
+        "collections": [
+          "New Additions",
+          "Hair & Body",
+          "Captain Fawcett",
+          "Shampoo & Conditioner"
+        ],
+        "variants": [
+          {
+            "id": "57332763099401",
+            "sku": "5534250S",
+            "gtin": "5060338443127",
+            "mpn": null,
+            "title": "Captain Fawcett Maharajah Stimulating Shampoo 250ml",
+            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-maharajah-stimulating-shampoo",
+            "price": "25.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/MaharajahShampoo250ml-7937.jpg?v=1789425111",
             "options": {}
           }
         ]
@@ -5463,7 +5611,7 @@
           {
             "id": "56158802805001",
             "sku": "57096",
-            "gtin": null,
+            "gtin": "8001117570969",
             "mpn": null,
             "title": "Cella Hygienic Beard Gel & Protective Balm Set",
             "url": "https://www.malegroomingsupplies.com/products/cella-beard-hygenic-bearg-gel-protective-balm-set",
@@ -9292,6 +9440,44 @@
         ]
       },
       {
+        "name": "D.R. Harris Eucalyptus Shaving Cream Tube",
+        "category": "Shaving Cream, Gels & Soaps > Men's Shaving Creams",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Creams",
+        "description": "D.R. Harris Eucalyptus Shaving Cream builds a rich lather for a traditional wet shave. Its glycerine-rich formula cushions the razor while eucalyptus and menthol give the cream a fresh character. The formula also contains aloe. Work it into a lather with a damp shaving brush or by hand before shaving. Key Features Cushioning lather: Glycerine-rich cream for wet shaving. Fresh scent: Eucalyptus aroma with menthol. Aloe: Included in the cream formula. Specifications Brand: D.R. Harris Format: Shaving cream tube Fragrance: Eucalyptus Application: Brush or hands Ingredients Aqua (Water), Stearic Acid, Myristic Acid, Potassium Hydroxide, Coconut Acid, Glycerin, Parfum (Fragrance), Eucalyptus globulus (Eucalyptus) Oil, Menthol, Aloe barbadensis Leaf Extract, Triethanolamine, Sodium Hydroxide, Sodium Benzoate, Limonene. Choose Eucalyptus when you want a fresh-smelling shaving cream in a tube. Use a shaving brush if you prefer brush-built lather.",
+        "url": "https://www.malegroomingsupplies.com/products/dr-harris-eucalyptus-shaving-cream-tube",
+        "price": "£15.00",
+        "brand": "D.R. Harris",
+        "vendor": "D.R. Harris",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/eucalyptus-shaving-cream-75ml-tube-usb-JPEG.jpg?v=1790191778",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Cream, Gels & Soaps",
+        "collections": [
+          "Men's Shaving Creams",
+          "New Additions",
+          "D.R. Harris",
+          "Shaving Essentials",
+          "Shaving Preparations"
+        ],
+        "variants": [
+          {
+            "id": "57352886026505",
+            "sku": "70201",
+            "gtin": "5060242621925",
+            "mpn": null,
+            "title": "D.R. Harris Eucalyptus Shaving Cream Tube",
+            "url": "https://www.malegroomingsupplies.com/products/dr-harris-eucalyptus-shaving-cream-tube",
+            "price": "15.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/eucalyptus-shaving-cream-75ml-tube-usb-JPEG.jpg?v=1790191778",
+            "options": {}
+          }
+        ]
+      },
+      {
         "name": "D.R. Harris Exfoliating Cream 50ml",
         "category": "Face > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Skin Care > Facial Cleansers",
@@ -9495,6 +9681,77 @@
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/golden-shampoo-600ml-usb-JPEG_clipped_rev_1.jpg?v=1778192864",
             "options": {
               "Volume": "600ml"
+            }
+          }
+        ]
+      },
+      {
+        "name": "D.R. Harris H Range Best Badger Shaving Brush",
+        "category": "Shaving Brushes > Shaving Brushes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Brushes",
+        "description": "The D.R. Harris H Range Best Badger shaving brush is a natural-hair brush for building lather from soap or cream. Its white imitation-ivory handle carries the D.R. Harris logo. Choose from H1, H2 and H3 sizes to suit your preferred handle and brush height. Best badger hair offers the traditional feel of a natural shaving-brush knot. Key Features Best badger knot: Natural hair for working up shaving lather. Size choice: H1, H2 and H3 options. Classic handle: White imitation-ivory finish with D.R. Harris branding. Specifications Brand: D.R. Harris Type: Shaving brush Knot: Best badger hair Sizes: H1 9cm; H2 9.5cm; H3 10cm overall height Handle: White imitation ivory Select the H Range size that feels right for your shaving setup. Pair the brush with a shaving cream or soap.",
+        "url": "https://www.malegroomingsupplies.com/products/dr-harris-h-range-best-badger",
+        "price": "£73.00",
+        "brand": "D.R. Harris",
+        "vendor": "D.R. Harris",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/h1usb-JPEG.jpg?v=1795896416",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Brushes",
+        "collections": [
+          "Shaving Brushes",
+          "Badger Hair Shaving Brushes",
+          "New Additions",
+          "Gift Sets",
+          "D.R. Harris",
+          "Shaving Essentials"
+        ],
+        "variants": [
+          {
+            "id": "57352886059273",
+            "sku": "55001",
+            "gtin": "5060242621970",
+            "mpn": null,
+            "title": "D.R. Harris H Range Best Badger Shaving Brush - H1 - Small",
+            "url": "https://www.malegroomingsupplies.com/products/dr-harris-h-range-best-badger?variant=57352886059273",
+            "price": "73.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/h1usb-JPEG.jpg?v=1795896416",
+            "options": {
+              "Size": "H1 - Small"
+            }
+          },
+          {
+            "id": "57352886092041",
+            "sku": "55002",
+            "gtin": "5060242621987",
+            "mpn": null,
+            "title": "D.R. Harris H Range Best Badger Shaving Brush - H2 - Medium",
+            "url": "https://www.malegroomingsupplies.com/products/dr-harris-h-range-best-badger?variant=57352886092041",
+            "price": "99.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/h2usb-JPEG.jpg?v=1795896433",
+            "options": {
+              "Size": "H2 - Medium"
+            }
+          },
+          {
+            "id": "57352886124809",
+            "sku": "55003",
+            "gtin": "5060242621994",
+            "mpn": null,
+            "title": "D.R. Harris H Range Best Badger Shaving Brush - H3 - Large",
+            "url": "https://www.malegroomingsupplies.com/products/dr-harris-h-range-best-badger?variant=57352886124809",
+            "price": "126.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/h3usb-JPEG.jpg?v=1795896446",
+            "options": {
+              "Size": "H3 - Large"
             }
           }
         ]
@@ -12556,6 +12813,44 @@
             "sale_price": null,
             "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/twenty-nine-bath-oil-JPEG.jpg?v=1757171564",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "D.R. Harris Twenty Nine Shaving Cream Tube",
+        "category": "Shaving Cream, Gels & Soaps > Men's Shaving Creams",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming",
+        "description": "D.R. Harris Twenty Nine Shaving Cream produces a rich lather for traditional wet shaving. The glycerine-rich formula helps give the razor a cushioned glide. Its Twenty Nine fragrance brings together rose geranium, cinnamon and clove. Work up a lather with a damp shaving brush or by hand; the tube is convenient to pack for travel. Key Features Glycerine-rich cream: Builds a cushioning lather for wet shaving. Twenty Nine scent: Rose geranium with cinnamon and clove. Tube format: Straightforward to pack and dispense. Specifications Brand: D.R. Harris Format: Shaving cream tube Fragrance: Twenty Nine Application: Brush or hands Ingredients Aqua (Water), Stearic Acid, Myristic Acid, Potassium Hydroxide, Coconut Acid, Glycerin, Parfum (Fragrance), Triethanolamine, Sodium Hydroxide, Geraniol, Eugenol, Citronellol, Linalool, Cinnamal, Limonene Choose Twenty Nine for a spiced floral shaving cream in a tube. A shaving brush can help work the cream into a lather.",
+        "url": "https://www.malegroomingsupplies.com/products/dr-harris-twenty-nine-shaving-cream-tube",
+        "price": "£15.00",
+        "brand": "D.R. Harris",
+        "vendor": "D.R. Harris",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/twenty-nine-shaving-cream-75ml-tube-usb-JPEG.jpg?v=1790191779",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Cream, Gels & Soaps",
+        "collections": [
+          "Men's Shaving Creams",
+          "New Additions",
+          "D.R. Harris",
+          "Shaving Essentials",
+          "Shaving Preparations"
+        ],
+        "variants": [
+          {
+            "id": "57352886190345",
+            "sku": "29201",
+            "gtin": "5060242624247",
+            "mpn": null,
+            "title": "D.R. Harris Twenty Nine Shaving Cream Tube",
+            "url": "https://www.malegroomingsupplies.com/products/dr-harris-twenty-nine-shaving-cream-tube",
+            "price": "15.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/twenty-nine-shaving-cream-75ml-tube-usb-JPEG.jpg?v=1790191779",
             "options": {}
           }
         ]
@@ -16710,7 +17005,7 @@
           {
             "id": "57034126000393",
             "sku": "ACSR-NB",
-            "gtin": null,
+            "gtin": "4902470776859",
             "mpn": null,
             "title": "Feather Artist Club Black SR Straight Razor ACSR-NB",
             "url": "https://www.malegroomingsupplies.com/products/feather-artist-club-black-sr-straight-razor-acsr-nb",
@@ -16747,7 +17042,7 @@
           {
             "id": "57034126033161",
             "sku": "ACSR-RBL",
-            "gtin": null,
+            "gtin": "4902470776842",
             "mpn": null,
             "title": "Feather Artist Club Blue SR Folding Razor ACSR-RBL",
             "url": "https://www.malegroomingsupplies.com/products/feather-artist-club-sr-folding-razor-acsr-rbl",
@@ -16784,7 +17079,7 @@
           {
             "id": "57034126065929",
             "sku": "ACSR-NBL",
-            "gtin": null,
+            "gtin": "4902470776873",
             "mpn": null,
             "title": "Feather Artist Club Blue SR Straight Razor ACSR-NBL",
             "url": "https://www.malegroomingsupplies.com/products/feather-artist-club-blue-sr-straight-razor-acsr-nbl",
@@ -18955,7 +19250,7 @@
           {
             "id": "56672254001417",
             "sku": "1445",
-            "gtin": null,
+            "gtin": "4007445061692",
             "mpn": null,
             "title": "G&F Timor® Universal Holder for Safety Razors",
             "url": "https://www.malegroomingsupplies.com/products/gf-timor-universal-holder",
@@ -19498,7 +19793,7 @@
         "name": "Henson AL13 Shaving Box Set",
         "category": "Shaving Sets > Henson Razors",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Kits",
-        "description": "The Henson AL13 Shaving Box Set combines the Aircraft Aluminium razor in Mild configuration, a matching aluminium stand and 100 RK double edge blades. It is a practical gift or first safety-razor purchase when you want those three items together rather than selecting them individually. This is the Mild razor, not an adjustable model with several settings. The included 100 blades are a finite replacement supply, not a subscription or blades-for-life offer. How long they last depends on your shaving frequency and blade-changing routine. What Is Included Razor: Henson AL13 Mild in Aircraft Aluminium. Stand: Matching Henson aluminium razor stand. Replacement blades: 100 Henson RK stainless double edge blades. Shaving soap or cream and a brush are not listed contents of this box. Add your preferred lathering products separately if the recipient does not already have them. Getting Started The AL13 has a three-piece head. Unscrew the handle, place one blade on the top cap and refit the base plate in the correct orientation before tightening the handle finger-tight. Follow the supplied assembly instructions and keep fingers clear of the cutting edges. Use light pressure and take time to become familiar with the head angle. Mild describes this razor configuration; it does not remove the need for careful technique or mean every shaver will prefer the same blade. Storage Between Shaves Rinse away lather and hair, then place the razor on its stand where it can dry. The stand provides a resting place, not a substitute for cleaning. Let the razor dry before packing it away. Browse the Henson collection, or compare the individual AL13 Aircraft Aluminium razor, Henson stand and RK 100-blade pack before deciding whether the box set fits your needs. Specifications Razor: Henson AL13 Mild, Aircraft Aluminium Razor material: Aluminium Razor weight: 37g Stand material: Aluminium Blade format: Standard double edge Blade quantity: 100 Razor manufacture: Canada Available with free UK delivery.",
+        "description": "The Henson AL13 Shaving Box Set combines the Aircraft Aluminium razor in Mild configuration, a matching aluminium stand and 100 RK double edge blades. It is a practical gift or first safety-razor purchase when you want those three items together rather than selecting them individually. This is the Mild razor, not an adjustable model with several settings. The included 100 blades are a finite replacement supply, not a subscription or blades-for-life offer. How long they last depends on your shaving frequency and blade-changing routine. What Is Included Razor: Henson AL13 Mild in Aircraft Aluminium. Stand: Matching Henson aluminium razor stand. Replacement blades: 100 Henson RK stainless double edge blades. Shaving soap or cream and a brush are not listed contents of this box. Add your preferred lathering products separately if the recipient does not already have them. Getting Started For your first shave, lather as usual and take short, light strokes in the direction your hair grows. Let the razor do the work as you get used to the angle. The AL13 has a three-piece head. Unscrew the handle, place one blade on the top cap and refit the base plate in the correct orientation before tightening the handle finger-tight. Follow the supplied assembly instructions and keep fingers clear of the cutting edges. Use light pressure and take time to become familiar with the head angle. Mild describes this razor configuration; it does not remove the need for careful technique or mean every shaver will prefer the same blade. Replacement blades There are 100 RK double-edge blades in the box. Shop Henson RK refills Storage Between Shaves Rinse away lather and hair, then place the razor on its stand where it can dry. The stand provides a resting place, not a substitute for cleaning. Let the razor dry before packing it away. Browse the Henson collection, or compare the individual AL13 Aircraft Aluminium razor, Henson stand and RK 100-blade pack before deciding whether the box set fits your needs. Specifications Razor: Henson AL13 Mild, Aircraft Aluminium Razor material: Aluminium Razor weight: 37g Stand material: Aluminium Blade format: Standard double edge Blade quantity: 100 Razor manufacture: Canada Available with free UK delivery.",
         "url": "https://www.malegroomingsupplies.com/products/henson-shaving-box-set-al13-razor-stand-100-blades",
         "price": "£119.95",
         "brand": "Henson Shaving",
@@ -20311,7 +20606,7 @@
             "url": "https://www.malegroomingsupplies.com/products/martin-de-candre-agrumes-shaving-soap?variant=56700306129161",
             "price": "7.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/MDC_Citrus_Envelope_clipped_rev_1.jpg?v=1766858527",
             "options": {
               "Size": "Sample Envelope"
@@ -24521,7 +24816,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/deckel-rasierer-futur-700_jpg.webp?v=1784923185",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -24541,7 +24836,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-top-plate-futur-700-matt-chrome",
             "price": "11.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/deckel-rasierer-futur-700_jpg.webp?v=1784923185",
             "options": {}
           }
@@ -36335,7 +36630,7 @@
           {
             "id": "48287599100169",
             "sku": "0040",
-            "gtin": null,
+            "gtin": "5608030020033",
             "mpn": null,
             "title": "Semogue 0040 Shaving Brush & Razor Stand - Transparent",
             "url": "https://www.malegroomingsupplies.com/products/semogue-0040-brush-razor-stand-transparent",

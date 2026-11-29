@@ -51,24 +51,24 @@
     "Health & Beauty > Personal Care > Hair Care > Hair Styling Tools > Combs & Brushes > Hairbrushes & Combs": 2,
     "Health & Beauty > Personal Care > Hair Care > Hair Styling Tools > Combs & Brushes > Round Hairbrushes": 1,
     "Health & Beauty > Personal Care > Hair Care > Hair Treatments > Hair Oils": 1,
-    "Health & Beauty > Personal Care > Hair Care > Hair Treatments > Hair Serums": 1,
+    "Health & Beauty > Personal Care > Hair Care > Hair Treatments > Hair Serums": 2,
     "Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner > Conditioners": 10,
-    "Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner > Shampoo": 30,
+    "Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner > Shampoo": 31,
     "Health & Beauty > Personal Care > Oral Care > Mouthwash": 4,
     "Health & Beauty > Personal Care > Oral Care > Toothbrushes > Manual Toothbrushes": 2,
     "Health & Beauty > Personal Care > Oral Care > Toothpaste": 21,
     "Health & Beauty > Personal Care > Oral Care > Toothpicks": 1,
     "Health & Beauty > Personal Care > Personal Care Gift Sets & Kits": 8,
-    "Health & Beauty > Personal Care > Shaving & Grooming": 67,
+    "Health & Beauty > Personal Care > Shaving & Grooming": 68,
     "Health & Beauty > Personal Care > Shaving & Grooming > Aftershave": 81,
-    "Health & Beauty > Personal Care > Shaving & Grooming > Beard Balms": 6,
+    "Health & Beauty > Personal Care > Shaving & Grooming > Beard Balms": 7,
     "Health & Beauty > Personal Care > Shaving & Grooming > Beard Combs & Brushes": 3,
     "Health & Beauty > Personal Care > Shaving & Grooming > Beard Conditioner": 6,
     "Health & Beauty > Personal Care > Shaving & Grooming > Beard Oil": 9,
     "Health & Beauty > Personal Care > Shaving & Grooming > Beard Shampoo & Wash": 8,
     "Health & Beauty > Personal Care > Shaving & Grooming > Electric Razor Accessories > Protective Cases & Travel Pouches": 1,
     "Health & Beauty > Personal Care > Shaving & Grooming > Hair Clippers & Trimmers": 1,
-    "Health & Beauty > Personal Care > Shaving & Grooming > Moustache Wax": 2,
+    "Health & Beauty > Personal Care > Shaving & Grooming > Moustache Wax": 3,
     "Health & Beauty > Personal Care > Shaving & Grooming > Pre-Shave Oil": 6,
     "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades": 281,
     "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Cartridge Razors": 1,
@@ -77,8 +77,8 @@
     "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Straight Razors": 5,
     "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Bowls & Mugs": 15,
     "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Bowls & Mugs > Shaving Bowls": 1,
-    "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Brushes": 194,
-    "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Creams": 130,
+    "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Brushes": 197,
+    "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Creams": 131,
     "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Kits": 36,
     "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Soap": 19,
     "Health & Beauty > Personal Care > Shaving & Grooming > Styptic Pencils": 3,
@@ -94,12 +94,12 @@
     "Toys & Games > Games > Card Games": 1
   },
   "currency": "GBP",
-  "generated_at": "2026-11-28T09:53:57+00:00",
+  "generated_at": "2026-11-29T09:57:11+00:00",
   "google_compatible_feed": "shopping-feed-google-compatible.tsv",
-  "included_products": 1172,
+  "included_products": 1179,
   "openai_feed": "openai-products-feed.csv.gz",
   "openai_jsonl_feed": "openai-products-feed.jsonl.gz",
-  "skipped_products": 333,
+  "skipped_products": 326,
   "skipped_sample": [
     {
       "id": "gid://shopify/Product/15674960380169",
@@ -118,30 +118,6 @@
       "reason": "not_active_or_no_online_store_url",
       "status": "ARCHIVED",
       "title": "Captain Fawcett Booze & Baccy Moisturiser"
-    },
-    {
-      "id": "gid://shopify/Product/15676029108489",
-      "reason": "not_active_or_no_online_store_url",
-      "status": "DRAFT",
-      "title": "Captain Fawcett Botanica Moustache Wax 15ml"
-    },
-    {
-      "id": "gid://shopify/Product/15676029075721",
-      "reason": "not_active_or_no_online_store_url",
-      "status": "DRAFT",
-      "title": "Captain Fawcett Expedition Reserve Beard Balm 60ml"
-    },
-    {
-      "id": "gid://shopify/Product/15676029174025",
-      "reason": "not_active_or_no_online_store_url",
-      "status": "DRAFT",
-      "title": "Captain Fawcett Maharajah Stimulating Hair Serum 50ml"
-    },
-    {
-      "id": "gid://shopify/Product/15676029141257",
-      "reason": "not_active_or_no_online_store_url",
-      "status": "DRAFT",
-      "title": "Captain Fawcett Maharajah Stimulating Shampoo 250ml"
     },
     {
       "id": "gid://shopify/Product/15676029206793",
@@ -220,17 +196,41 @@
       "reason": "not_active_or_no_online_store_url",
       "status": "ACTIVE",
       "title": "Cyril R. Salter Essential Lime Shaving Cream 200ml"
+    },
+    {
+      "id": "gid://shopify/Product/15245240992009",
+      "reason": "not_active_or_no_online_store_url",
+      "status": "ARCHIVED",
+      "title": "D.R. Harris Starter Razor - Mach 3 Ivory"
+    },
+    {
+      "id": "gid://shopify/Product/15245240107273",
+      "reason": "not_active_or_no_online_store_url",
+      "status": "ARCHIVED",
+      "title": "D.R. Harris Twenty Nine Shaving Cream Bowl 150g (Discontinued)"
+    },
+    {
+      "id": "gid://shopify/Product/15674961756425",
+      "reason": "not_active_or_no_online_store_url",
+      "status": "DRAFT",
+      "title": "DORCO Red Double Edge Razor Blades"
+    },
+    {
+      "id": "gid://shopify/Product/15674961625353",
+      "reason": "not_active_or_no_online_store_url",
+      "status": "DRAFT",
+      "title": "DORCO Titan Double Edge Razor Blades"
     }
   ],
   "social_catalog_feed": "social-catalog-feed.csv",
   "source_products": 1505,
   "validation": {
     "availability_counts": {
-      "in_stock": 1122,
-      "out_of_stock": 309
+      "in_stock": 1129,
+      "out_of_stock": 311
     },
     "checkout_eligibility_counts": {
-      "false": 1431
+      "false": 1440
     },
     "duplicate_item_id_count": 0,
     "duplicate_offer_id_count": 0,
@@ -253,8 +253,8 @@
       "title": 0,
       "url": 0
     },
-    "row_count": 1431,
-    "rows_with_gtin": 1358,
+    "row_count": 1440,
+    "rows_with_gtin": 1373,
     "rows_with_mpn": 0,
     "schema_errors": [],
     "target_country_count": 0,
