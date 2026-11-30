@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-11-29",
-    "generated_at": "2026-11-29T09:57:11+00:00",
+    "last_updated": "2026-11-30",
+    "generated_at": "2026-11-30T11:12:27+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -11696,7 +11696,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/rose-shaving-cream-tub-JPEG.jpg?v=1757168349",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -11717,7 +11717,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-rose-shaving-cream-bowl-150g",
             "price": "25.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/rose-shaving-cream-tub-JPEG.jpg?v=1757168349",
             "options": {}
           }
@@ -17212,7 +17212,7 @@
         "brand": "Feather",
         "vendor": "Feather",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Artist-Club-Pro-Guard-Blades_clipped_rev_1.jpg?v=1737219901",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -17232,7 +17232,7 @@
             "url": "https://www.malegroomingsupplies.com/products/feather-artist-club-pro-guard-blades-15-pack",
             "price": "20.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Artist-Club-Pro-Guard-Blades_clipped_rev_1.jpg?v=1737219901",
             "options": {}
           }
@@ -36467,7 +36467,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/0020_clipped_rev_1.jpg?v=1744055217",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -36488,7 +36488,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-0020-shaving-brush-stand-transparent",
             "price": "5.45 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/0020_clipped_rev_1.jpg?v=1744055217",
             "options": {}
           }
@@ -38768,7 +38768,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5CSPJB_clipped_rev_1.jpg?v=1788527330",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -38789,7 +38789,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-soc-c5-selected-premium-boar-jet-black",
             "price": "34.75 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5CSPJB_clipped_rev_1.jpg?v=1788527330",
             "options": {}
           }
