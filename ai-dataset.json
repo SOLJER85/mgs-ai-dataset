@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-11-30",
-    "generated_at": "2026-11-30T11:12:27+00:00",
+    "last_updated": "2026-12-01",
+    "generated_at": "2026-12-01T18:47:55+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -5886,7 +5886,7 @@
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Creams",
         "description": "The Cella Organic Shaving Cream Tube 150ml is part of the CELLA EXTRA EXTRA BIO line, an AIAB/QCertificazioni certified organic shaving cream crafted with respect for both tradition and the environment. Based on the original Cella 1899 manufacturing protocol, it offers a unique balance of purity, cosmetic performance, and classic Italian expertise. Formulated with precious oils and organic ingredients, the cream produces a rich, firm foam that ensures a deep, comfortable shave. Its soft texture allows the razor to glide effortlessly, reducing irritation and microscopic cuts while leaving skin hydrated, smooth, and refreshed. For related Cella options, compare Cella Organic Shaving Cream Bowl 150ml with Cella Rapid Shaving Cream with Almond Oil 150ml, or browse the Shaving Creams collection. Key Features Certified organic shaving cream by AIAB/QCertificazioni Based on the traditional Cella 1899 formula Creates a rich, firm foam for a thorough, comfortable shave Enriched with precious oils and organic ingredients Protects against irritation and leaves skin soft and moisturised Specially formulated for face lathering with a shaving brush Specifications Size: 150ml tube Formula: Organic, enriched with natural oils Certification: AIAB/QCertificazioni organic certified Application: Designed for use with a shaving brush Packaging: Tube presentation",
         "url": "https://www.malegroomingsupplies.com/products/cella-organic-shaving-cream-tube-150ml",
-        "price": "£8.87",
+        "price": "£8.85",
         "brand": "Cella",
         "vendor": "Cella",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/crema-da-barba-in-tubo-bio-prodotto-scatola.jpg?v=1758376601",
@@ -5909,7 +5909,7 @@
             "mpn": null,
             "title": "Cella Organic Shaving Cream Tube 150ml",
             "url": "https://www.malegroomingsupplies.com/products/cella-organic-shaving-cream-tube-150ml",
-            "price": "8.87 GBP",
+            "price": "8.85 GBP",
             "sale_price": null,
             "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/crema-da-barba-in-tubo-bio-prodotto-scatola.jpg?v=1758376601",
@@ -12407,7 +12407,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/sandalwood-bowl-refill-JPEG_7c5d48a3-3ed7-47df-9fe7-bdfde146ce4b.jpg?v=1781469674",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -12429,7 +12429,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-sandalwood-shaving-soap-refill-100g",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/sandalwood-bowl-refill-JPEG_7c5d48a3-3ed7-47df-9fe7-bdfde146ce4b.jpg?v=1781469674",
             "options": {}
           }
@@ -13557,7 +13557,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/windsor-bowl-refill-JPEG.jpg?v=1778106329",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -13578,7 +13578,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dr-harris-windsor-shaving-soap-refill-100g",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/windsor-bowl-refill-JPEG.jpg?v=1778106329",
             "options": {}
           }
@@ -14918,7 +14918,7 @@
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/41453201_bartschere_01_1.png?v=1736449696",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -14938,7 +14938,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-beard-scissors",
             "price": "65.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/41453201_bartschere_01_1.png?v=1736449696",
             "options": {}
           }
@@ -19873,7 +19873,7 @@
         "brand": "Henson Shaving",
         "vendor": "Henson Shaving",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/henson-rk-shaving-stainless-de-razor-blades-pack-of-5-male-grooming-supplies-460894.jpg?v=1722956565",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -19893,7 +19893,7 @@
             "url": "https://www.malegroomingsupplies.com/products/henson-rk-shaving-stainless-de-razor-blades-5-pack",
             "price": "1.25 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/henson-rk-shaving-stainless-de-razor-blades-pack-of-5-male-grooming-supplies-460894.jpg?v=1722956565",
             "options": {}
           }
@@ -21634,7 +21634,7 @@
         "brand": "Marvis",
         "vendor": "Marvis",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/8009789-mt411362-2-3-1000.jpg?v=1777814098",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -21655,7 +21655,7 @@
             "url": "https://www.malegroomingsupplies.com/products/marvis-orange-blossom-bloom-toothpaste-75ml",
             "price": "7.50 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/8009789-mt411362-2-3-1000.jpg?v=1777814098",
             "options": {}
           }
@@ -27037,7 +27037,7 @@
             "url": "https://www.malegroomingsupplies.com/products/morgans-hair-darkening-pomade?variant=55572123844873",
             "price": "8.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Pomade-100g-dropbox-e1569939713503.jpg?v=1748598654",
             "options": {
               "Size": "100g"
@@ -40432,7 +40432,7 @@
             "url": "https://www.malegroomingsupplies.com/products/simpsons-duke-best-or-pure-badger-shaving-brush?variant=56363188191497",
             "price": "151.90 GBP",
             "sale_price": "115.00 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/D3Best-Front.png?v=1788539169",
             "options": {
               "Size & Brush Type": "Duke 3 Best - 95mm"
@@ -42531,7 +42531,7 @@
         "brand": "Tabac Original",
         "vendor": "Tabac Original",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/436_309_TO_Rasierseife_Tiegel_Refill_FS_clipped_rev_1.jpg?v=1734518424",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -42553,7 +42553,7 @@
             "url": "https://www.malegroomingsupplies.com/products/tabac-original-shaving-bowl-soap-refill-125g",
             "price": "11.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/436_309_TO_Rasierseife_Tiegel_Refill_FS_clipped_rev_1.jpg?v=1734518424",
             "options": {}
           }
@@ -45304,7 +45304,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S41002_Oakmoss_Hand_and_Body_Lotion_300ml_clipped_rev_1.jpg?v=1791574835",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -45325,7 +45325,7 @@
             "url": "https://www.malegroomingsupplies.com/products/oakmoss-hand-body-lotion-300ml",
             "price": "13.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S41002_Oakmoss_Hand_and_Body_Lotion_300ml_clipped_rev_1.jpg?v=1791574835",
             "options": {}
           }
@@ -45341,7 +45341,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S41000_Oakmoss_Hand_and_Body_Soap_220g_clipped_rev_1.jpg?v=1791574833",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -45362,7 +45362,7 @@
             "url": "https://www.malegroomingsupplies.com/products/oakmoss-hand-body-soap-220g",
             "price": "7.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S41000_Oakmoss_Hand_and_Body_Soap_220g_clipped_rev_1.jpg?v=1791574833",
             "options": {}
           }
@@ -46453,7 +46453,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30005_MGThistle_Face_and_Beard_Wash_150ml_clipped_rev_1.jpg?v=1791574820",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46476,7 +46476,7 @@
             "url": "https://www.malegroomingsupplies.com/products/thistle-black-pepper-face-beard-wash-150ml",
             "price": "6.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30005_MGThistle_Face_and_Beard_Wash_150ml_clipped_rev_1.jpg?v=1791574820",
             "options": {}
           }
@@ -46717,7 +46717,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30018_MGThistle_Moisturiser_Pump_100ml_clipped_rev_1.jpg?v=1791574827",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46736,7 +46736,7 @@
             "url": "https://www.malegroomingsupplies.com/products/thistle-black-pepper-moisturiser-100ml",
             "price": "13.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30018_MGThistle_Moisturiser_Pump_100ml_clipped_rev_1.jpg?v=1791574827",
             "options": {}
           }
@@ -46939,7 +46939,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30010_MGThistle_Shave_Soap_Refill_100g_clipped_rev_1_31f9385f-8d24-485e-b51a-3abc7ed49c7e.jpg?v=1791574823",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46961,7 +46961,7 @@
             "url": "https://www.malegroomingsupplies.com/products/thistle-black-pepper-shave-soap-refill-100g",
             "price": "10.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30010_MGThistle_Shave_Soap_Refill_100g_clipped_rev_1_31f9385f-8d24-485e-b51a-3abc7ed49c7e.jpg?v=1791574823",
             "options": {}
           }
