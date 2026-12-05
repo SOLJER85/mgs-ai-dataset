@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-04",
-    "generated_at": "2026-12-04T02:55:39+00:00",
+    "last_updated": "2026-12-05",
+    "generated_at": "2026-12-05T10:19:17+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -133,7 +133,7 @@
         "brand": "4711 Original",
         "vendor": "4711 Original",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/4711-deodorant-spray-pure-white.png?v=1790537526",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -154,7 +154,7 @@
             "url": "https://www.malegroomingsupplies.com/products/4711-original-deodorant-spray-150ml",
             "price": "6.59 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/4711-deodorant-spray-pure-white.png?v=1790537526",
             "options": {}
           }
@@ -3702,7 +3702,7 @@
         "brand": "Castle Forbes",
         "vendor": "Castle Forbes",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/castle-forbes-1445-shaving-cream-200ml-01-pure-white-male-grooming-supplies.png?v=1788389622",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -3723,7 +3723,7 @@
             "url": "https://www.malegroomingsupplies.com/products/castle-forbes-1445-shaving-cream-200ml",
             "price": "26.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/castle-forbes-1445-shaving-cream-200ml-01-pure-white-male-grooming-supplies.png?v=1788389622",
             "options": {}
           }
@@ -7403,7 +7403,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/almond-shaving-cream-tub-JPEG.jpg?v=1757162192",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -7424,7 +7424,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-almond-shaving-cream-bowl-150g",
             "price": "25.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/almond-shaving-cream-tub-JPEG.jpg?v=1757162192",
             "options": {}
           }
@@ -15761,7 +15761,7 @@
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/6440186_aufsicht_offen.jpg?v=1794344895",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -15781,7 +15781,7 @@
             "url": "https://www.malegroomingsupplies.com/products/manicure-set-nr-5",
             "price": "140.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/6440186_aufsicht_offen.jpg?v=1794344895",
             "options": {}
           }
@@ -17701,7 +17701,7 @@
         "brand": "Feather",
         "vendor": "Feather",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Wood-Handle-Stainless-Double-Edge-Razor-with-Stand_clipped_rev_1.jpg?v=1737234541",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -17724,7 +17724,7 @@
             "url": "https://www.malegroomingsupplies.com/products/feather-wood-handle-stainless-double-edge-razor-stand-ws-d2s",
             "price": "265.00 GBP",
             "sale_price": "240.00 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Wood-Handle-Stainless-Double-Edge-Razor-with-Stand_clipped_rev_1.jpg?v=1737234541",
             "options": {}
           }
@@ -36430,7 +36430,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/0020Black_clipped_rev_1.jpg?v=1744055210",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -36451,7 +36451,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-0020-shaving-brush-stand-black",
             "price": "4.55 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/0020Black_clipped_rev_1.jpg?v=1744055210",
             "options": {}
           }
@@ -38171,7 +38171,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/PhaC3SBB_clipped_rev_1.jpg?v=1788527275",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -38192,7 +38192,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-pharos-c3-synthetic-black",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/PhaC3SBB_clipped_rev_1.jpg?v=1788527275",
             "options": {}
           }
@@ -38467,7 +38467,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5MFFRE_clipped_rev_1.jpg?v=1788527329",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -38489,7 +38489,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-soc-c5-finest-mistura-ash-wood",
             "price": "45.85 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5MFFRE_clipped_rev_1.jpg?v=1788527329",
             "options": {}
           }
@@ -45304,7 +45304,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S41002_Oakmoss_Hand_and_Body_Lotion_300ml_clipped_rev_1.jpg?v=1791574835",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -45325,7 +45325,7 @@
             "url": "https://www.malegroomingsupplies.com/products/oakmoss-hand-body-lotion-300ml",
             "price": "13.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S41002_Oakmoss_Hand_and_Body_Lotion_300ml_clipped_rev_1.jpg?v=1791574835",
             "options": {}
           }
@@ -45341,7 +45341,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S41000_Oakmoss_Hand_and_Body_Soap_220g_clipped_rev_1.jpg?v=1791574833",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -45362,7 +45362,7 @@
             "url": "https://www.malegroomingsupplies.com/products/oakmoss-hand-body-soap-220g",
             "price": "7.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S41000_Oakmoss_Hand_and_Body_Soap_220g_clipped_rev_1.jpg?v=1791574833",
             "options": {}
           }
@@ -46453,7 +46453,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30005_MGThistle_Face_and_Beard_Wash_150ml_clipped_rev_1.jpg?v=1791574820",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46476,7 +46476,7 @@
             "url": "https://www.malegroomingsupplies.com/products/thistle-black-pepper-face-beard-wash-150ml",
             "price": "6.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30005_MGThistle_Face_and_Beard_Wash_150ml_clipped_rev_1.jpg?v=1791574820",
             "options": {}
           }
@@ -46531,7 +46531,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30006_MGThistle_Hair_and_Body_Wash_Tube_200ml_clipped_rev_1.jpg?v=1791574820",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46552,7 +46552,7 @@
             "url": "https://www.malegroomingsupplies.com/products/thistle-black-pepper-hair-body-wash-200ml",
             "price": "11.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30006_MGThistle_Hair_and_Body_Wash_Tube_200ml_clipped_rev_1.jpg?v=1791574820",
             "options": {}
           }
@@ -46717,7 +46717,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30018_MGThistle_Moisturiser_Pump_100ml_clipped_rev_1.jpg?v=1791574827",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46736,7 +46736,7 @@
             "url": "https://www.malegroomingsupplies.com/products/thistle-black-pepper-moisturiser-100ml",
             "price": "13.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30018_MGThistle_Moisturiser_Pump_100ml_clipped_rev_1.jpg?v=1791574827",
             "options": {}
           }
@@ -46939,7 +46939,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30010_MGThistle_Shave_Soap_Refill_100g_clipped_rev_1_31f9385f-8d24-485e-b51a-3abc7ed49c7e.jpg?v=1791574823",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46961,7 +46961,7 @@
             "url": "https://www.malegroomingsupplies.com/products/thistle-black-pepper-shave-soap-refill-100g",
             "price": "10.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30010_MGThistle_Shave_Soap_Refill_100g_clipped_rev_1_31f9385f-8d24-485e-b51a-3abc7ed49c7e.jpg?v=1791574823",
             "options": {}
           }
@@ -47306,7 +47306,7 @@
         "brand": "Giesen & Forsthoff",
         "vendor": "Giesen & Forsthoff",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/timor-shiny-chrome-butterfly-safety-razor-208849.jpg?v=1727091232",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -47327,7 +47327,7 @@
             "url": "https://www.malegroomingsupplies.com/products/timor-shiny-chrome-butterfly-safety-razor-1322",
             "price": "28.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/timor-shiny-chrome-butterfly-safety-razor-208849.jpg?v=1727091232",
             "options": {}
           }

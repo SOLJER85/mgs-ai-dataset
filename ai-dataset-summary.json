@@ -94,7 +94,7 @@
     "Toys & Games > Games > Card Games": 1
   },
   "currency": "GBP",
-  "generated_at": "2026-12-04T02:55:39+00:00",
+  "generated_at": "2026-12-05T10:19:17+00:00",
   "google_compatible_feed": "shopping-feed-google-compatible.tsv",
   "included_products": 1179,
   "openai_feed": "openai-products-feed.csv.gz",
@@ -226,8 +226,8 @@
   "source_products": 1505,
   "validation": {
     "availability_counts": {
-      "in_stock": 1109,
-      "out_of_stock": 331
+      "in_stock": 1110,
+      "out_of_stock": 330
     },
     "checkout_eligibility_counts": {
       "false": 1440
