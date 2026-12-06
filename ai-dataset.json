@@ -2,14 +2,14 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-05",
-    "generated_at": "2026-12-05T10:19:17+00:00",
+    "last_updated": "2026-12-06",
+    "generated_at": "2026-12-06T09:59:55+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
     "target_countries": [],
-    "product_count": 1179,
-    "variant_count": 1440,
+    "product_count": 1206,
+    "variant_count": 1513,
     "products": [
       {
         "name": "4711 Original After Shave Lotion Splash 100ml",
@@ -13903,7 +13903,7 @@
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-bismarck-perla-straight-razor-68-950206.jpg?v=1723066450",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -13925,7 +13925,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-bismarck-mother-of-pearl-straight-razor-6-8",
             "price": "185.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-bismarck-perla-straight-razor-68-950206.jpg?v=1723066450",
             "options": {}
           }
@@ -17466,7 +17466,7 @@
         "brand": "Feather",
         "vendor": "Feather",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Artist-Club-SS-Scotch-Wood-Razor_1_clipped_rev_1.jpg?v=1737226445",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -17487,7 +17487,7 @@
             "url": "https://www.malegroomingsupplies.com/products/feather-artist-club-ss-scotch-wood-razor",
             "price": "104.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Artist-Club-SS-Scotch-Wood-Razor_1_clipped_rev_1.jpg?v=1737226445",
             "options": {}
           }
@@ -18591,7 +18591,7 @@
         "brand": "Floris London",
         "vendor": "Floris London",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/floris-no-89-luxury-single-soap-250ml-front.jpg?v=1752606195",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -18611,7 +18611,7 @@
             "url": "https://www.malegroomingsupplies.com/products/floris-no89-luxury-single-soap-100g",
             "price": "20.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/floris-no-89-luxury-single-soap-250ml-front.jpg?v=1752606195",
             "options": {}
           }
@@ -19833,7 +19833,7 @@
         "product_category": "Home & Garden > Bathroom Accessories > Bathroom Accessory Mounts",
         "description": "The Henson Razor Stand is an aluminium storage accessory for a Henson AL13 or Ti22 safety razor. It supports the razor at an angle between shaves, leaving it accessible while allowing air around the head. Choose this stand when you already have a Henson razor and want a dedicated place to keep it. The angled position is for drying and storage; it does not replace rinsing and cleaning your razor after use. Key Features Henson fit: Designed around Henson razor geometry. Angled support: Holds the razor in a drying position between uses. Machined aluminium: Made from 6061-T651 aluminium plate. Separate accessory: A stand to add to an existing shaving setup. Checking Compatibility The intended match is a Henson razor. This listing does not promise a universal fit for other brands: a different safety razor may have a different handle or head shape even if it is also a three-piece model. Specifications Product: Safety razor stand Material: 6061-T651 aluminium Intended razors: Henson AL13 and Ti22 Purpose: Angled storage between shaves Browse the Henson Shaving range for related products. If you want a complete setup rather than a stand alone, compare the Henson AL13 Shaving Box Set with a razor, stand and blades.",
         "url": "https://www.malegroomingsupplies.com/products/henson-razor-stand-aluminium-al13-ti22",
-        "price": "£32.95",
+        "price": "£26.95",
         "brand": "Henson Shaving",
         "vendor": "Henson Shaving",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/henson-razor-stand-male-grooming-supplies-832172.jpg?v=1743244744",
@@ -19855,7 +19855,7 @@
             "mpn": null,
             "title": "Henson Razor Stand",
             "url": "https://www.malegroomingsupplies.com/products/henson-razor-stand-aluminium-al13-ti22",
-            "price": "32.95 GBP",
+            "price": "26.95 GBP",
             "sale_price": null,
             "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/henson-razor-stand-male-grooming-supplies-832172.jpg?v=1743244744",
@@ -22501,7 +22501,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-razor-34001-135261.jpg?v=1722957383",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -22522,7 +22522,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-34c-heavy-duty-safety-razor",
             "price": "36.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-razor-34001-135261.jpg?v=1722957383",
             "options": {}
           }
@@ -23102,7 +23102,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_500105_top_x_clipped_rev_1.jpg?v=1765564927",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -23124,7 +23124,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-500-progress-antique-brass-safety-razor",
             "price": "67.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_500105_top_x_clipped_rev_1.jpg?v=1765564927",
             "options": {}
           }
@@ -23480,7 +23480,7 @@
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
         "description": "The Merkur Classic 1904 Open Tooth Double Edge Safety Razor 41 001 is a three-piece safety razor with an open comb head and bright chrome finish. The open comb design allows lather and stubble to pass through the head during the shave. Choose the 41C if you want an open comb in a short-handled format. It has a fixed head: the open comb is a row of teeth, not an adjustable blade-gap setting. Standard double edge blades fit between the cap and baseplate. Use light pressure with wet shaving lather, and rinse hair and lather from the comb as you go. For related products, browse Merkur Solingen, compare more double edge safety razors, or see razor blades. Key Features Double edge safety razor: Three-piece razor for standard DE blades. Open comb head: More efficient head style for thicker growth. Bright chrome finish: Classic Merkur finish. 1904 design: Vintage-inspired handle pattern. Specifications Razor Type: Double edge safety razor Head Type: Open comb Blade Compatibility: Standard double edge razor blades Finish: Bright chrome Made In: Germany Compare head types, handle length and blade feel in our safety razor buying guide before choosing your next razor.",
         "url": "https://www.malegroomingsupplies.com/products/merkur-classic-1904-open-tooth-razor-41-001",
-        "price": "£16.75",
+        "price": "£22.95",
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-classic-1904-open-tooth-razor-41-001-263608.jpg?v=1722957199",
@@ -23503,8 +23503,8 @@
             "mpn": null,
             "title": "Merkur Classic 1904 Open Tooth Double Edge Safety Razor 41 001",
             "url": "https://www.malegroomingsupplies.com/products/merkur-classic-1904-open-tooth-razor-41-001",
-            "price": "19.75 GBP",
-            "sale_price": "16.75 GBP",
+            "price": "22.95 GBP",
+            "sale_price": null,
             "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-classic-1904-open-tooth-razor-41-001-263608.jpg?v=1722957199",
             "options": {}
@@ -23830,7 +23830,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-futur-satinmatt-4-piece-shaving-set-750002-283197.jpg?v=1722957291",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -23854,7 +23854,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-futur-satin-matt-4-piece-shaving-set-750002",
             "price": "229.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-futur-satinmatt-4-piece-shaving-set-750002-283197.jpg?v=1722957291",
             "options": {}
           }
@@ -24185,7 +24185,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-plastic-case-3000-474461.jpg?v=1722957301",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -24206,7 +24206,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-plastic-case-3000",
             "price": "8.75 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-plastic-case-3000-474461.jpg?v=1722957301",
             "options": {}
           }
@@ -24297,7 +24297,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-progress-long-handle-razor-510001-338006.jpg?v=1722957557",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -24319,7 +24319,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-progress-long-handle-razor-510001",
             "price": "55.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-progress-long-handle-razor-510001-338006.jpg?v=1722957557",
             "options": {}
           }
@@ -24744,7 +24744,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_90001_x_clipped_rev_1.jpg?v=1784923874",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -24764,7 +24764,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-top-plate-33-bright-chrome-short-screw",
             "price": "10.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_90001_x_clipped_rev_1.jpg?v=1784923874",
             "options": {}
           }
@@ -24780,7 +24780,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_90004_x_clipped_rev_1.jpg?v=1784923598",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -24800,7 +24800,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-top-plate-34-bright-chrome-long-screw",
             "price": "10.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_90004_x_clipped_rev_1.jpg?v=1784923598",
             "options": {}
           }
@@ -25036,7 +25036,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-super-platinum-razor-blades?variant=48841591914761",
             "price": "58.05 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-super-platinum-razor-blades-100-pieces-908195.jpg?v=1722957308",
             "options": {
               "Quantity": "Full Pack (10 x 10)"
@@ -42594,6 +42594,1788 @@
             "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/436_101_TO_Rasierseife_Refill_FS_clipped_rev_1.jpg?v=1734519611",
             "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Tatara Amakuni Closed Comb Single Edge Safety Razor",
+        "category": "Razors > Safety Razors, Straight Razors & Shavettes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Safety Razors",
+        "description": "The Tatara Amakuni is a closed comb single edge safety razor built for Artist Club blades. Its two-piece magnetic head holds the blade in position while you bring the cap and base together.The wide Artist Club edge is useful when shaving broad areas such as the cheeks, while the closed comb provides a continuous guard across the head.Key Features Eight magnets help locate and hold the blade during assembly. The head separates into two pieces for blade changes and rinsing. The titanium version gives you a lighter material option within the same closed comb design. Specifications Blade system Artist Club single edge. Head Two-piece magnetic closed comb. Available options Matte or Dark stainless steel, or matte titanium. Blade geometry with Feather Artist Club Professional 0.85 mm gap, +0.060 mm exposure and 29° blade angle. Blade compatibilityChoose blades in the Artist Club format. Feather Professional is the standard option Tatara uses for its measurements. Half-DE and injector blades are incompatible.For a compatible blade, see Feather Artist Club Professional PB-20.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-amakuni-closed-comb-single-edge-safety-razor",
+        "price": "£195.00",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Amakuni-SS-2.jpg?v=1796496536",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Razors",
+        "collections": [
+          "Safety Razors, Straight Razors & Shavettes",
+          "Shaving Essentials",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617747738889",
+            "sku": "R-AMMC",
+            "gtin": null,
+            "mpn": null,
+            "title": "Tatara Amakuni Closed Comb Single Edge Safety Razor - Stainless Steel / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-amakuni-closed-comb-single-edge-safety-razor?variant=57617747738889",
+            "price": "195.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Amakuni-SS-2.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617747771657",
+            "sku": "R-AMDC",
+            "gtin": null,
+            "mpn": null,
+            "title": "Tatara Amakuni Closed Comb Single Edge Safety Razor - Stainless Steel / Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-amakuni-closed-comb-single-edge-safety-razor?variant=57617747771657",
+            "price": "250.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Amakuni-Dark-1.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark"
+            }
+          },
+          {
+            "id": "57617747804425",
+            "sku": "TR-AMMC",
+            "gtin": "7219139996174",
+            "mpn": null,
+            "title": "Tatara Amakuni Closed Comb Single Edge Safety Razor - Titanium / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-amakuni-closed-comb-single-edge-safety-razor?variant=57617747804425",
+            "price": "461.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Amakuni-Ti.jpg?v=1796496536",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Cotton Shaving Towel",
+        "category": "Shaving Accessories & Cases > Shaving Accessories & Cases",
+        "product_category": "Home & Garden > Linens & Bedding > Towels > Hand Towels",
+        "description": "The Tatara cotton shaving towel is a 50 cm square for use before or after a wet shave. Use it damp and warm to prepare the beard, or dry to pat away water after rinsing.Key Features The square shape folds neatly and is large enough to cover the beard area. Dense 600 g/m² cotton absorbs water during the shave and after rinsing. White and black options suit different bathroom and shaving setups. Specifications Fibre 100% cotton. Dimensions 50 × 50 cm. Fabric weight 600 g/m². Colours White or black. CareTatara recommends three cold machine washes before first use to reduce lint from the new cotton. Allow the towel to air-dry after shaving.Keep one beside your shaving kit so you have a dedicated towel for face preparation and the final rinse.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-cotton-shaving-towel",
+        "price": "£19.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/F-APLICADA1686.jpg?v=1796496561",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Accessories & Cases",
+        "collections": [
+          "Shaving Accessories & Cases",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749115145",
+            "sku": "STW",
+            "gtin": "7219139992800",
+            "mpn": null,
+            "title": "Tatara Cotton Shaving Towel - White",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-cotton-shaving-towel?variant=57617749115145",
+            "price": "19.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/F-APLICADA1686.jpg?v=1796496561",
+            "options": {
+              "Colour": "White"
+            }
+          },
+          {
+            "id": "57617749147913",
+            "sku": "STB",
+            "gtin": "7219139992978",
+            "mpn": null,
+            "title": "Tatara Cotton Shaving Towel - Black",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-cotton-shaving-towel?variant=57617749147913",
+            "price": "19.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/F-APLICADA1691.jpg?v=1796496561",
+            "options": {
+              "Colour": "Black"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Double Edge Razor Blades",
+        "category": "Blades > Razor Blades",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Razor Blades & Refills",
+        "description": "Tatara double edge razor blades are made from platinum-coated Swedish stainless steel and fit standard DE safety razors. Choose a five-blade pack to try them in your razor, or the full 100-blade box to stock up on a blade you already use.Key Features Platinum coating covers the Swedish stainless steel cutting edges. The standard DE fitting works with Tatara Masamune, Nodachi and Muramasa razors. The full box contains 20 individual five-blade packs, so the remaining blades stay in their original packs. Specifications Blade type Double edge (DE). Material Platinum-coated Swedish stainless steel. 5 Blades One original five-blade pack (TSB5). 100 Blades One full box containing 20 five-blade packs (TSB100). Compatibility Standard DE safety razors. The Tatara Amakuni takes Artist Club single edge blades. Start with one five-blade pack to find out how the blade feels in your razor, or choose the full box for regular use.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-double-edge-razor-blades-100-pack",
+        "price": "£18.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/NV17509.jpg?v=1796496560",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Blades",
+        "collections": [
+          "Razor Blades",
+          "Shaving Essentials",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749246217",
+            "sku": "TSB100",
+            "gtin": "7219139993036",
+            "mpn": null,
+            "title": "Tatara Double Edge Razor Blades - 100 Blades",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-double-edge-razor-blades-100-pack?variant=57617749246217",
+            "price": "18.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/NV17509.jpg?v=1796496560",
+            "options": {
+              "Quantity": "100 Blades"
+            }
+          },
+          {
+            "id": "57617899618569",
+            "sku": "TSB5",
+            "gtin": null,
+            "mpn": null,
+            "title": "Tatara Double Edge Razor Blades - 5 Blades",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-double-edge-razor-blades-100-pack?variant=57617899618569",
+            "price": "1.50 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/2023-10-tatara-blades.jpg?v=1796513928",
+            "options": {
+              "Quantity": "5 Blades"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Essentials Shaving Kit Dark",
+        "category": "Shaving Sets > Shaving Sets",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Kits",
+        "description": "The Tatara Dark Essentials Shaving Kit includes the tools for a traditional wet shave in one cork box. It pairs a Dark Masamune closed-comb safety razor with a matching synthetic brush, Honour shaving soap and five double edge blades.The closed-comb head has a small blade gap and negative blade exposure for a mild blade feel. Use the synthetic brush to build a lather from the supplied soap before shaving.Key Features Compact Masamune razor handle gives you room to manoeuvre around the upper lip and chin. Matching Dark components give the razor and brush a coordinated finish. The razor accepts standard double edge blades, so replacements are easy to find. The cork box keeps the set together and makes it suitable for gifting. Specifications Razor Dark Masamune closed-comb double edge safety razor. Brush Dark Masamune synthetic shaving brush. Soap Tatara Honour shaving soap. Blades Five Tatara double edge blades. Box dimensions 180 × 130 × 46 mm. Country of manufacture Portugal. Can I use other blades with the razor?Yes. The Masamune takes standard double edge blades, including the five supplied in the kit.Choose this kit for a coordinated Dark Masamune setup with everything you need for your first wet shave.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-essentials-shaving-kit-dark",
+        "price": "£307.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/2023-10-aa18339.jpg?v=1796513392",
+        "availability": "out_of_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Sets",
+        "collections": [
+          "Shaving Sets",
+          "Gift Sets",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617858134281",
+            "sku": "SKESD",
+            "gtin": "7219139993586",
+            "mpn": null,
+            "title": "Tatara Essentials Shaving Kit Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-essentials-shaving-kit-dark",
+            "price": "307.95 GBP",
+            "sale_price": null,
+            "availability": "out_of_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/2023-10-aa18339.jpg?v=1796513392",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Tatara Essentials Shaving Kit Matte",
+        "category": "Shaving Sets > Shaving Sets",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Kits",
+        "description": "The matte Tatara Essentials Shaving Kit brings together a closed comb Masamune double edge razor, a synthetic shaving brush and the products needed for the first shave. The Masamune gives the set a restrained blade feel, and the brush works the included Honour soap into lather.Key Features The closed comb Masamune has a 0.63 mm blade gap for a measured first pass. The synthetic brush provides a soft fibre option for lathering directly from the soap. Five Tatara DE blades and a cork box are included with the razor, brush and soap. Specifications Razor Matte Masamune Closed Comb. Brush Matte Masamune Synthetic. Shaving soap Tatara Honour. Blades Five Tatara double edge blades. Box dimensions 180 × 130 × 46 mm. Razor setup Fixed closed comb with a 0.63 mm blade gap and −0.13 mm exposure. Who it suitsChoose Essentials if you want a milder fixed-head shave and a quick-rinsing brush in one kit. The included DE blades fit the Masamune in the set.Choose Essentials for a coordinated fixed-head setup, or browse our shaving sets to compare what comes in each kit.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-essentials-shaving-kit-matte",
+        "price": "£279.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/KIt-essencial.jpg?v=1796496567",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Sets",
+        "collections": [
+          "Shaving Sets",
+          "Gift Sets",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749475593",
+            "sku": "SKESM",
+            "gtin": "7219139993418",
+            "mpn": null,
+            "title": "Tatara Essentials Shaving Kit Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-essentials-shaving-kit-matte",
+            "price": "279.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/KIt-essencial.jpg?v=1796496567",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Tatara Expert Shaving Kit Matte",
+        "category": "Shaving Sets > Shaving Sets",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Kits",
+        "description": "The matte Tatara Expert Shaving Kit is built around the Muramasa adjustable razor. Its five settings let you change gap and exposure pass by pass, while the Masamune Finest Badger brush and Honour soap give you a matched lathering setup.Key Features The Muramasa dial lets you tailor blade feel to the area you are shaving. A 24 mm natural badger knot combines soft tips with support for working lather. The razor, brush, soap and five DE blades are presented together in a cork box. Specifications Razor Matte Muramasa Adjustable. Brush Matte Masamune Finest Badger. Shaving soap Tatara Honour. Blades Five Tatara double edge blades. Box dimensions 180 × 130 × 46 mm. Razor adjustment Five preset positions change blade gap and exposure together. Who it suitsChoose Expert if you want to vary blade feel between shaves and prefer the way a badger knot holds water while you build lather. This kit contains the adjustable razor and a fixed-loft Masamune brush.Choose the Expert kit if you want adjustable shaving geometry and a natural badger brush in a single set.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-expert-shaving-kit-matte",
+        "price": "£501.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AA18340.jpg?v=1796496567",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Sets",
+        "collections": [
+          "Shaving Sets",
+          "Gift Sets",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749508361",
+            "sku": "SKEXM",
+            "gtin": "7219139993654",
+            "mpn": null,
+            "title": "Tatara Expert Shaving Kit Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-expert-shaving-kit-matte",
+            "price": "501.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AA18340.jpg?v=1796496567",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Base Plate",
+        "category": "Spare Parts > Tatara Razors",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "The Tatara Masamune base plate sits under the blade and carries the comb on this modular safety razor. It lets you replace a worn part or switch between the Masamune’s open and closed comb without changing the rest of your setup.Paired with the matching Masamune cap, the closed comb gives the smaller blade gap. The open comb leaves more room for lather and longer stubble to pass beneath the edge.Key Features Change the guard style while keeping your familiar handle. Use with a compatible Masamune or Nodachi top cap. The cap and plate together determine the final geometry. Choose stainless steel in Matte or Dark, or matte titanium. Specifications Component One Masamune base plate. Comb options Closed comb or open comb. Blade gap with Masamune top cap 0.63 mm closed comb or 0.73 mm open comb. Fit Tatara Masamune and Masamune Nodachi modular heads. Blade exposure with Masamune top cap −0.13 mm closed comb or −0.10 mm open comb. CompatibilityUse this plate with a Masamune or Nodachi top cap. The figures above apply to the original Masamune top cap, so expect a different blade feel with a Nodachi cap.Choose the closed comb for the tighter Masamune gap, or the open comb for a guard with more space between the teeth.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate",
+        "price": "£55.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Matte-Back.jpg?v=1796496536",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Spare Parts",
+        "collections": [
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617747837193",
+            "sku": "MMOONLY",
+            "gtin": "0943086140768",
+            "mpn": null,
+            "title": "Tatara Masamune Base Plate - Stainless Steel / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747837193",
+            "price": "55.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Matte-Back.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617747869961",
+            "sku": "MDOONLY",
+            "gtin": "0943086140836",
+            "mpn": null,
+            "title": "Tatara Masamune Base Plate - Stainless Steel / Dark / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747869961",
+            "price": "62.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Dark-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617747902729",
+            "sku": "MMCONLY",
+            "gtin": "0943086140386",
+            "mpn": null,
+            "title": "Tatara Masamune Base Plate - Stainless Steel / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747902729",
+            "price": "55.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Matte-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747935497",
+            "sku": "MDCONLY",
+            "gtin": "0943086140454",
+            "mpn": null,
+            "title": "Tatara Masamune Base Plate - Stainless Steel / Dark / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747935497",
+            "price": "62.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Dark-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747968265",
+            "sku": "TMMOONLY",
+            "gtin": "7219139991674",
+            "mpn": null,
+            "title": "Tatara Masamune Base Plate - Titanium / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747968265",
+            "price": "106.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Titanium-Matte-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617748001033",
+            "sku": "TMMCONLY",
+            "gtin": "7219139991742",
+            "mpn": null,
+            "title": "Tatara Masamune Base Plate - Titanium / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617748001033",
+            "price": "106.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Titanium-Comb-Matte-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Double Edge Safety Razor",
+        "category": "Razors > Safety Razors, Straight Razors & Shavettes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Safety Razors",
+        "description": "The Tatara Masamune is a three-piece double edge safety razor with a compact handle and a head that keeps the blade edge slightly behind the shaving plane. It suits shavers who prefer a measured blade feel and a razor that is easy to steer.The closed comb gives the smallest gap in the range. Choose the open comb if you prefer a more open path for lather and longer stubble through the head.Key Features The top cap and base plate clamp the blade in place as the handle is tightened. The shorter handle gives you room to manoeuvre around the mouth and chin. Masamune and Nodachi head components can be interchanged to explore a different shave geometry. Choosing a combChoose the closed comb if you want a mild fixed-head setup for regular shaves. The gaps between the open-comb teeth help guide longer stubble. Blade gap and exposure figures in the specifications are for the original Masamune cap and matching plate.Specifications Blade type Standard double edge (DE). Closed comb 0.63 mm blade gap and −0.13 mm blade exposure. Open comb 0.73 mm blade gap and −0.10 mm blade exposure. Available options Matte or Dark stainless steel, or matte titanium, with a choice of comb. To complete your setup, choose a pack of double edge razor blades that matches your preferred blade feel.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-double-edge-safety-razor",
+        "price": "£143.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Matte.jpg?v=1796496536",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Razors",
+        "collections": [
+          "Safety Razors, Straight Razors & Shavettes",
+          "Men's Safety Razors & Double Edge Razors",
+          "Shaving Essentials",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617747247369",
+            "sku": "R-MMC",
+            "gtin": "0943086138338",
+            "mpn": null,
+            "title": "Tatara Masamune Double Edge Safety Razor - Stainless Steel / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-double-edge-safety-razor?variant=57617747247369",
+            "price": "143.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Matte.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747280137",
+            "sku": "R-MMO",
+            "gtin": "0943086138710",
+            "mpn": null,
+            "title": "Tatara Masamune Double Edge Safety Razor - Stainless Steel / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-double-edge-safety-razor?variant=57617747280137",
+            "price": "143.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Matte.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617747312905",
+            "sku": "TR-MMC",
+            "gtin": "7219139991292",
+            "mpn": null,
+            "title": "Tatara Masamune Double Edge Safety Razor - Titanium / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-double-edge-safety-razor?variant=57617747312905",
+            "price": "323.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Titanium-Matte.jpg?v=1796496536",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747345673",
+            "sku": "TR-MMO",
+            "gtin": "7219139991360",
+            "mpn": null,
+            "title": "Tatara Masamune Double Edge Safety Razor - Titanium / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-double-edge-safety-razor?variant=57617747345673",
+            "price": "323.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Titanium-Matte.jpg?v=1796496536",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617857085705",
+            "sku": "R-MDC",
+            "gtin": "0943086138406",
+            "mpn": null,
+            "title": "Tatara Masamune Double Edge Safety Razor - Stainless Steel / Dark / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-double-edge-safety-razor?variant=57617857085705",
+            "price": "171.00 GBP",
+            "sale_price": null,
+            "availability": "out_of_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/2020-06-masamune-closed-comb-dark_5f609a84-4996-48cd-9f5c-4601ad8e37b6.jpg?v=1796513390",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617857118473",
+            "sku": "R-MDO",
+            "gtin": "0943086138888",
+            "mpn": null,
+            "title": "Tatara Masamune Double Edge Safety Razor - Stainless Steel / Dark / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-double-edge-safety-razor?variant=57617857118473",
+            "price": "171.00 GBP",
+            "sale_price": null,
+            "availability": "out_of_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/2020-06-masamune-open-comb-dark_88bb352d-d7f2-466b-9cf9-abd5af2d3ba6.jpg?v=1796513390",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Open Comb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Finest Badger Shaving Brush",
+        "category": "Shaving Brushes > Shaving Brushes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Brushes",
+        "description": "The Tatara Masamune Finest Badger shaving brush combines a natural badger hair knot from its collaboration with Semogue and a stainless steel handle. The knot suits shavers who like soft tips with some support underneath when working lather onto the face.Key Features The 24 mm knot takes up enough lather for multiple passes. Badger hair holds water as you work shaving cream or soap into a lather. The steel handle gives the brush a weighted grip in the hand. Specifications Knot 24 mm Finest Badger hair. Loft 50 mm. Handle 51 mm AISI 303 stainless steel. Finish Matte or Dark. CareRinse the badger knot thoroughly after lathering, shake out excess water gently and allow it to air-dry before storing. Avoid leaving the knot damp in a closed case.Choose Finest Badger for a soft face feel when loading a shaving soap or working lather in a bowl.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-finest-badger-shaving-brush",
+        "price": "£123.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Finest-Badger-Matte.jpg?v=1796496552",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Brushes",
+        "collections": [
+          "Shaving Brushes",
+          "Badger Hair Shaving Brushes",
+          "Shaving Essentials",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748689161",
+            "sku": "B-MBGM",
+            "gtin": "0943086142748",
+            "mpn": null,
+            "title": "Tatara Masamune Finest Badger Shaving Brush - Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-finest-badger-shaving-brush?variant=57617748689161",
+            "price": "123.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Finest-Badger-Matte.jpg?v=1796496552",
+            "options": {
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617748721929",
+            "sku": "B-MBGD",
+            "gtin": "0943086142816",
+            "mpn": null,
+            "title": "Tatara Masamune Finest Badger Shaving Brush - Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-finest-badger-shaving-brush?variant=57617748721929",
+            "price": "129.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Finest-Badger-Dark.jpg?v=1796496552",
+            "options": {
+              "Finish": "Dark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Handle",
+        "category": "Spare Parts > Tatara Razors",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "The Tatara Masamune razor handle has the shorter profile of the original Masamune. It is a direct replacement for that razor and an option for Nodachi owners who would like a more compact grip without replacing their head.Key Features The shorter profile is useful when making small angle changes around the jaw. Interchangeable with compatible Masamune and Nodachi heads. Titanium provides a lighter handle option, while stainless steel gives the setup more weight in the hand. Specifications Component One Masamune safety razor handle. Materials Stainless steel or titanium. Finishes Matte or Dark stainless steel, or matte titanium. Fit Tatara Masamune or Masamune Nodachi head. Handle weight 59 g in stainless steel or 35 g in titanium. Choosing a handleThe compact handle changes how a Nodachi balances without changing the published blade gap or exposure of the cap and plate you fit to it.Choose this handle if you prefer the original Masamune’s compact proportions.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-handle",
+        "price": "£55.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mmhonly-2000.jpg?v=1796496553",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Spare Parts",
+        "collections": [
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748394249",
+            "sku": "MMHONLY",
+            "gtin": "0943086141130",
+            "mpn": null,
+            "title": "Tatara Masamune Handle - Stainless Steel / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-handle?variant=57617748394249",
+            "price": "55.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mmhonly-2000.jpg?v=1796496553",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617748427017",
+            "sku": "TMMHONLY",
+            "gtin": "7219139992596",
+            "mpn": null,
+            "title": "Tatara Masamune Handle - Titanium / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-handle?variant=57617748427017",
+            "price": "97.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-tmmhonly-2000.jpg?v=1796496553",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617857184009",
+            "sku": "MDHONLY",
+            "gtin": "0943086141208",
+            "mpn": null,
+            "title": "Tatara Masamune Handle - Stainless Steel / Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-handle?variant=57617857184009",
+            "price": "63.95 GBP",
+            "sale_price": null,
+            "availability": "out_of_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/2020-06-handle-masamune-dark-1_6042ebae-d1c2-4d16-b75f-d98036102257.jpg?v=1796513391",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Nodachi Base Plate",
+        "category": "Spare Parts > Tatara Razors",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "This Masamune Nodachi base plate forms the lower half of Tatara’s Nodachi safety razor head. It is the part to replace when you want a new guard or want to try the other comb with your existing Nodachi setup.In a matching Nodachi head, the open and closed plates share a 0.90 mm blade gap. The distinction is the guard shape and the way it moves through lather and stubble.Key Features Open comb teeth provide channels along the blade edge. The closed comb gives a continuous guard for shavers who prefer that feel. It can be combined with a Masamune cap to build a head with different blade geometry. Specifications Component One Masamune Nodachi base plate. Blade gap with Nodachi top cap 0.90 mm for both combs. Available options Open or closed comb in matte or Dark stainless steel, or matte titanium. Blade exposure with Nodachi top cap +0.13 mm with either comb. CompatibilityStart with the cap fitted to your razor. With the matching Nodachi cap, swapping between the two Nodachi plates changes the guard style while keeping the same published gap and exposure.If you like the Nodachi’s blade gap but want a different guard, choose the opposite comb to the one on your current head.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate",
+        "price": "£55.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Closed-Comb-Matte-Back.jpg?v=1796496544",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Spare Parts",
+        "collections": [
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748033801",
+            "sku": "MNMCONLY",
+            "gtin": "0943086140522",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Base Plate - Stainless Steel / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate?variant=57617748033801",
+            "price": "55.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Closed-Comb-Matte-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617748066569",
+            "sku": "MNDCONLY",
+            "gtin": "0943086140690",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Base Plate - Stainless Steel / Dark / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate?variant=57617748066569",
+            "price": "62.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Closed-Comb-Dark-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617748099337",
+            "sku": "MNMOONLY",
+            "gtin": "0943086140904",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Base Plate - Stainless Steel / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate?variant=57617748099337",
+            "price": "55.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Open-Comb-Matte-Back.jpg?v=1796496545",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617748132105",
+            "sku": "MNDOONLY",
+            "gtin": "0943086141062",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Base Plate - Stainless Steel / Dark / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate?variant=57617748132105",
+            "price": "62.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Open-Comb-Dark-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617748164873",
+            "sku": "TMNMCONLY",
+            "gtin": "7219139991810",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Base Plate - Titanium / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate?variant=57617748164873",
+            "price": "106.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Closed-Comb-Titanium-Matte-Back.jpg?v=1796496545",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617748197641",
+            "sku": "TMNMOONLY",
+            "gtin": "7219139991988",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Base Plate - Titanium / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate?variant=57617748197641",
+            "price": "106.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Open-Comb-Titanium-Matte-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Nodachi Double Edge Safety Razor",
+        "category": "Razors > Safety Razors, Straight Razors & Shavettes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Safety Razors",
+        "description": "The Tatara Masamune Nodachi double edge safety razor pairs a longer handle with positive blade exposure. It gives more direct blade feedback than the original Masamune and suits experienced shavers who want an efficient pass through heavier stubble.Both Nodachi combs share the same blade gap and exposure. Choose the solid guard of the closed comb or the spaced teeth of the open comb according to how you like the head to work through lather.Key Features A longer handle offers more space for grip changes during the shave. Both combs use standard DE blades, so you can keep using the blades you know. The three-piece head can be taken apart for rinsing or used with compatible Masamune components. Choosing a combBoth Nodachi plates have the same nominal gap and exposure when paired with the Nodachi top cap. Choose the continuous closed comb for regular shaves or the spaced open comb for working through heavier growth.Specifications Blade gap 0.90 mm with either matching Nodachi comb. Blade exposure +0.13 mm with the matching Nodachi head. Materials and finishes Matte or Dark stainless steel, or matte titanium. Razor weight 113 g in stainless steel and 66 g in titanium. If you already favour a particular guard, choose its matching comb and start with a light touch to get used to the Nodachi’s blade feel.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-double-edge-safety-razor",
+        "price": "£158.00",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Closed-Comb-Matte.jpg?v=1796496536",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Razors",
+        "collections": [
+          "Safety Razors, Straight Razors & Shavettes",
+          "Men's Safety Razors & Double Edge Razors",
+          "Shaving Essentials",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617747378441",
+            "sku": "R-MNMC",
+            "gtin": "0943086138574",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Double Edge Safety Razor - Stainless Steel / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-double-edge-safety-razor?variant=57617747378441",
+            "price": "158.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Closed-Comb-Matte.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747411209",
+            "sku": "R-MNDC",
+            "gtin": "0943086138642",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Double Edge Safety Razor - Stainless Steel / Dark / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-double-edge-safety-razor?variant=57617747411209",
+            "price": "171.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Closed-Comb-Dark.jpg?v=1796496535",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747443977",
+            "sku": "R-MNMO",
+            "gtin": "0943086138956",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Double Edge Safety Razor - Stainless Steel / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-double-edge-safety-razor?variant=57617747443977",
+            "price": "171.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Open-Comb-Matte.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617747476745",
+            "sku": "R-MNDO",
+            "gtin": "0943086139014",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Double Edge Safety Razor - Stainless Steel / Dark / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-double-edge-safety-razor?variant=57617747476745",
+            "price": "171.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Open-Comb-Dark.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617747509513",
+            "sku": "TR-MNMC",
+            "gtin": "7219139991438",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Double Edge Safety Razor - Titanium / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-double-edge-safety-razor?variant=57617747509513",
+            "price": "323.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Closed-Comb-Titanium-Matte.jpg?v=1796496536",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747542281",
+            "sku": "TR-MNMO",
+            "gtin": "7219139991506",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Double Edge Safety Razor - Titanium / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-double-edge-safety-razor?variant=57617747542281",
+            "price": "323.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Nodachi-Open-Comb-Titanium-Matte.jpg?v=1796496536",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Nodachi Handle",
+        "category": "Spare Parts > Tatara Razors",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "The Masamune Nodachi handle is Tatara’s longer option for the modular Masamune and Nodachi razors. Fit it to the head you already use if you want more room for your fingers or prefer holding the razor farther down the grip.Key Features A longer grip gives you more space to vary hand position. An exact-model replacement lets you retain the proportions of a Nodachi razor. The matte titanium version offers a lighter alternative to the stainless steel handle. Specifications Component One Masamune Nodachi handle. Compatible heads Tatara Masamune Nodachi and original Masamune. Available finishes Matte or Dark stainless steel, or matte titanium. Handle weight 87 g in stainless steel or 51 g in titanium. Choosing a handleFit this handle to an original Masamune head if you want a longer grip while keeping your current cap and plate combination.Match the finish of your existing Nodachi or use the longer handle to change how a Masamune sits in your hand.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-handle",
+        "price": "£55.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mnmhonly-2000.jpg?v=1796496553",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Spare Parts",
+        "collections": [
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748459785",
+            "sku": "MNMHONLY",
+            "gtin": "0943086141376",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Handle - Stainless Steel / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-handle?variant=57617748459785",
+            "price": "55.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mnmhonly-2000.jpg?v=1796496553",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617748492553",
+            "sku": "MNDHONLY",
+            "gtin": "0943086141444",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Handle - Stainless Steel / Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-handle?variant=57617748492553",
+            "price": "62.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mndhonly-2000.jpg?v=1796496553",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark"
+            }
+          },
+          {
+            "id": "57617748525321",
+            "sku": "TMNMHONLY",
+            "gtin": "7219139992664",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Handle - Titanium / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-handle?variant=57617748525321",
+            "price": "97.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-tmnmhonly-2000.jpg?v=1796496553",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Nodachi Top Cap",
+        "category": "Spare Parts > Tatara Razors",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "The Tatara Masamune Nodachi top cap is the upper section of the three-piece Nodachi head. Together with its base plate, it holds the blade at the exposure that gives the matching Nodachi its characteristic feedback.Key Features Fit it with an open or closed Nodachi plate to keep the original head geometry. Pair it with a compatible Masamune plate if you want to try a different gap and exposure. The Dark stainless steel option gives you a way to match a Dark Nodachi head. Specifications Component One Masamune Nodachi top cap. Options Matte stainless steel, Dark stainless steel or matte titanium. Blade exposure with the Nodachi base plate +0.13 mm. Fit Tatara Nodachi and original Masamune modular base plates. Choosing a top capPair the Nodachi cap with a Nodachi plate to keep the original head geometry. The cap can also fit a Masamune plate, which creates a different gap and exposure from the standard Nodachi combination.Check the name of your existing base plate before choosing this cap, especially if you want to preserve the feel of a matched Nodachi.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-top-cap",
+        "price": "£67.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mnmcaponly-2000.jpg?v=1796496546",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Spare Parts",
+        "collections": [
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748295945",
+            "sku": "MNMCAPONLY",
+            "gtin": "0943086142120",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Top Cap - Stainless Steel / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-top-cap?variant=57617748295945",
+            "price": "67.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mnmcaponly-2000.jpg?v=1796496546",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617748328713",
+            "sku": "MNDCAPONLY",
+            "gtin": "0943086142298",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Top Cap - Stainless Steel / Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-top-cap?variant=57617748328713",
+            "price": "73.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mndcaponly-2000.jpg?v=1796496546",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark"
+            }
+          },
+          {
+            "id": "57617748361481",
+            "sku": "TMNMCAPONLY",
+            "gtin": "7219139992114",
+            "mpn": null,
+            "title": "Tatara Masamune Nodachi Top Cap - Titanium / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-top-cap?variant=57617748361481",
+            "price": "126.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-tmnmcaponly-2000.jpg?v=1796496545",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Premium Boar Shaving Brush",
+        "category": "Shaving Brushes > Shaving Brushes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Brushes",
+        "description": "The Tatara Masamune Premium Boar shaving brush is for shavers who like a firmer knot when loading soap or working lather into the beard. The natural bristles have more backbone, and the tips soften with use as the brush breaks in.Key Features The boar bristles give a firmer scrub when face lathering. A 50 mm loft gives the knot enough room to splay as you work. Tatara pairs the Semogue knot with a solid stainless steel handle. Specifications Knot 24 mm Premium Boar bristle. Loft 50 mm. Handle 51 mm AISI 303 stainless steel. Finish Matte or Dark. How to useWet the boar bristles before loading your soap. Work the tips lightly over the puck to pick up product, adding water gradually as you develop the lather.Choose the boar brush if you regularly load firmer pucks and like more feedback from the knot.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-premium-boar-shaving-brush",
+        "price": "£69.00",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Premium-Boar-Matte.jpg?v=1796496552",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Brushes",
+        "collections": [
+          "Shaving Brushes",
+          "Boar, Hog & Horse Hair Shaving Brushes",
+          "Shaving Essentials",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748754697",
+            "sku": "B-MBRM",
+            "gtin": "0943086142984",
+            "mpn": null,
+            "title": "Tatara Masamune Premium Boar Shaving Brush - Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-premium-boar-shaving-brush?variant=57617748754697",
+            "price": "69.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Premium-Boar-Matte.jpg?v=1796496552",
+            "options": {
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617748787465",
+            "sku": "B-MBRD",
+            "gtin": "0943086143042",
+            "mpn": null,
+            "title": "Tatara Masamune Premium Boar Shaving Brush - Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-premium-boar-shaving-brush?variant=57617748787465",
+            "price": "85.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Premium-Boar-Dark.jpg?v=1796496552",
+            "options": {
+              "Finish": "Dark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Synthetic Shaving Brush",
+        "category": "Shaving Brushes > Shaving Brushes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Brushes",
+        "description": "The Tatara Masamune Synthetic shaving brush has a 24 mm fibre knot made in collaboration with Semogue. The soft tips spread lather comfortably, and the fibres release water readily when you rinse the brush after use.Key Features Synthetic fibres make this a practical choice for a quick lather with soap or cream. The knot spreads across the face without needing the break-in of a natural boar brush. The stainless steel handle gives the lightweight fibres a weighted base. Specifications Knot 24 mm synthetic fibre. Loft 50 mm. Handle 51 mm AISI 303 stainless steel. Finish Matte or Dark. CareRinse soap out of the synthetic fibres after each shave, shake out excess water and let the knot dry in the open. Its quick-drying fibre is useful if you shave daily.Choose this brush if you want the Masamune handle with a synthetic knot that is ready to use from the first shave.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-synthetic-shaving-brush",
+        "price": "£85.00",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/BPM15913.jpg?v=1796496560",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Brushes",
+        "collections": [
+          "Shaving Brushes",
+          "Synthetic Shaving Brushes",
+          "Shaving Essentials",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748918537",
+            "sku": "B-MSYM",
+            "gtin": "7219139993104",
+            "mpn": null,
+            "title": "Tatara Masamune Synthetic Shaving Brush - Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-synthetic-shaving-brush?variant=57617748918537",
+            "price": "85.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/BPM15913.jpg?v=1796496560",
+            "options": {
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617748951305",
+            "sku": "B-MSYD",
+            "gtin": "7219139993272",
+            "mpn": null,
+            "title": "Tatara Masamune Synthetic Shaving Brush - Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-synthetic-shaving-brush?variant=57617748951305",
+            "price": "91.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/BPM15915.jpg?v=1796496560",
+            "options": {
+              "Finish": "Dark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Top Cap",
+        "category": "Spare Parts > Tatara Razors",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "The Tatara Masamune top cap is the upper piece that holds a double edge blade against the base plate. Fit it with a matching Masamune plate to restore the original head geometry, or combine it with a Nodachi plate to explore a different blade feel.Key Features Genuine replacement for the part that covers and locates the blade. Works with either Masamune comb style, so one cap can be used with both plates. Steel and titanium options let you match the head’s material or vary its weight. Specifications Component One Masamune top cap. Finish and materials Matte or Dark stainless steel, or matte titanium. Fit Tatara Masamune and Masamune Nodachi base plates. Blade format Standard double edge. CompatibilityThe Masamune cap is the choice if you prefer less blade feel in a Masamune or Nodachi modular head. If you switch from a Nodachi cap, the blade gap and exposure change even when you keep the same plate.Select the material that matches the rest of your Masamune head, or pair it with a Nodachi plate if you are building a mixed setup.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-top-cap",
+        "price": "£67.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mmcaponly-2000.jpg?v=1796496546",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Spare Parts",
+        "collections": [
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748230409",
+            "sku": "MMCAPONLY",
+            "gtin": "0943086141994",
+            "mpn": null,
+            "title": "Tatara Masamune Top Cap - Stainless Steel / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-top-cap?variant=57617748230409",
+            "price": "67.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mmcaponly-2000.jpg?v=1796496546",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617748263177",
+            "sku": "TMMCAPONLY",
+            "gtin": "7219139992046",
+            "mpn": null,
+            "title": "Tatara Masamune Top Cap - Titanium / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-top-cap?variant=57617748263177",
+            "price": "126.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-tmmcaponly-2000.jpg?v=1796496545",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617857151241",
+            "sku": "MDCAPONLY",
+            "gtin": "0943086142052",
+            "mpn": null,
+            "title": "Tatara Masamune Top Cap - Stainless Steel / Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-top-cap?variant=57617857151241",
+            "price": "74.95 GBP",
+            "sale_price": null,
+            "availability": "out_of_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/2020-06-22_ab41a514-5f0e-4284-91d1-868ba80d8034.jpg?v=1796513391",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune, Nodachi and Amakuni Razor Stand",
+        "category": "Brush and Razor Stands > Razor Stands & Shaving Brush Stands",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming",
+        "description": "This Tatara razor stand holds a Masamune, Masamune Nodachi or Amakuni upright by the handle. It keeps the head clear of the countertop and gives compatible razors a small, dedicated place beside the basin.Key Features One stand accommodates any of the three named Tatara models. The upright position leaves the razor easy to pick up and set down. The steel and titanium finishes can be matched to the razor or chosen on their own. Specifications Compatible razors Tatara Masamune, Masamune Nodachi and Amakuni. Available options Matte stainless steel, Dark stainless steel or matte titanium. Contents One stand. Matching razor handle diameters Masamune and Amakuni 11 mm. Nodachi 12.5 mm. Insert Nylon sleeve. CompatibilityThis is the shared stand for the three listed razors. For the Muramasa Adjustable Razor, select the dedicated Muramasa stand.Choose the base by razor model first, then select the finish you want beside the sink.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-and-amakuni-razor-stand",
+        "price": "£34.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Nodachi-Base.png?v=1796496552",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Brush and Razor Stands",
+        "collections": [
+          "Razor Stands & Shaving Brush Stands",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748558089",
+            "sku": "MABASEM",
+            "gtin": "0943086142366",
+            "mpn": null,
+            "title": "Tatara Masamune, Nodachi and Amakuni Razor Stand - Stainless Steel / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-and-amakuni-razor-stand?variant=57617748558089",
+            "price": "34.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Nodachi-Base.png?v=1796496552",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617748590857",
+            "sku": "MABASED",
+            "gtin": "0943086142434",
+            "mpn": null,
+            "title": "Tatara Masamune, Nodachi and Amakuni Razor Stand - Stainless Steel / Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-and-amakuni-razor-stand?variant=57617748590857",
+            "price": "39.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Nodachi-Base-Dark.png?v=1796496552",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark"
+            }
+          },
+          {
+            "id": "57617748623625",
+            "sku": "MABATIM",
+            "gtin": "7219139992282",
+            "mpn": null,
+            "title": "Tatara Masamune, Nodachi and Amakuni Razor Stand - Titanium / Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-and-amakuni-razor-stand?variant=57617748623625",
+            "price": "67.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mabatim-2000.jpg?v=1796496553",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Muramasa Adjustable Double Edge Safety Razor",
+        "category": "Safety Razor > Safety Razors, Straight Razors & Shavettes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Safety Razors",
+        "description": "The Tatara Muramasa adjustable double edge safety razor lets you change blade gap and exposure through five dial settings. Start lower for a more restrained blade feel, or move up for greater exposure on areas where you want a closer pass.The head geometry changes as you turn the dial, giving you a choice of settings within a single razor. The optional matching stand keeps the Muramasa upright between shaves.Key Features Five marked positions let you return to a familiar setting after trying a different one. The lower settings suit light finishing work, while the upper end offers more blade exposure. The stainless steel body takes standard double edge blades. Specifications Material and finish Matte 316L stainless steel. Blade gap 0.60–0.90 mm. Blade exposure −0.17 to +0.17 mm. Razor weight 105 g, excluding the stand. Configuration Razor only or razor with matching stand. Preset settings 1: 0.60 mm / −0.17 mm | 2: 0.70 mm / −0.07 mm | 3: 0.75 mm / 0.00 mm | 4: 0.80 mm / +0.07 mm | 5: 0.90 mm / +0.17 mm (gap / exposure). CareRinse the head after each shave. Use the supplied key for occasional deeper cleaning of the sliding plates, following Tatara’s instructions.If you are comparing mechanisms before choosing, browse our adjustable safety razors.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-adjustable-double-edge-safety-razor",
+        "price": "£325.00",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Muramasa-Matte.jpg?v=1796496536",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Safety Razor",
+        "collections": [
+          "Safety Razors, Straight Razors & Shavettes",
+          "Men's Safety Razors & Double Edge Razors",
+          "Adjustable Safety Razors",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617747673353",
+            "sku": "R-MU",
+            "gtin": "0943086143110",
+            "mpn": null,
+            "title": "Tatara Muramasa Adjustable Double Edge Safety Razor - Razor Only",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-adjustable-double-edge-safety-razor?variant=57617747673353",
+            "price": "325.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Muramasa-Matte.jpg?v=1796496536",
+            "options": {
+              "Configuration": "Razor Only"
+            }
+          },
+          {
+            "id": "57617747706121",
+            "sku": "R-MU+MBase",
+            "gtin": "7219139989930",
+            "mpn": null,
+            "title": "Tatara Muramasa Adjustable Double Edge Safety Razor - Razor with Stand",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-adjustable-double-edge-safety-razor?variant=57617747706121",
+            "price": "391.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Muramasa-Matte-with-base.jpg?v=1796496536",
+            "options": {
+              "Configuration": "Razor with Stand"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Muramasa Adjustable Shaving Brush",
+        "category": "Shaving Brushes > Shaving Brushes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Brushes",
+        "description": "The Tatara Muramasa adjustable shaving brush lets you vary how much of the knot sits above the handle. A shorter loft keeps the fibres more supported for loading soap. Extending the knot gives it more room to spread when applying lather.Choose Finest Badger for a softer natural knot, Premium Boar for a firmer bristle, or Synthetic if you prefer a fibre knot.Key Features Three loft positions change how freely the knot splays. The 24 mm knot size is shared across all three choices. A removable knot lets you replace the brush head while keeping the adjustable handle. Specifications Adjustment positions 48 mm, 53 mm and 58 mm loft. Knot diameter 24 mm. Handle 51 mm matte AISI 303 stainless steel. Knot choice Finest Badger, Premium Boar or Synthetic. How to adjust the loftTurn the dial at the base of the handle to move between the three positions. Start at 48 mm if you prefer more resistance from the knot, or 58 mm if you want the fibres or bristles to spread more freely.Choose the knot that suits how you lather most often, then adjust the loft to suit the soap or cream you are using.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-adjustable-shaving-brush",
+        "price": "£253.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AAF6130.jpg?v=1796496554",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Brushes",
+        "collections": [
+          "Shaving Brushes",
+          "Badger Hair Shaving Brushes",
+          "Synthetic Shaving Brushes",
+          "Boar, Hog & Horse Hair Shaving Brushes",
+          "Shaving Essentials",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748820233",
+            "sku": "B-MUBGM",
+            "gtin": "7219139994262",
+            "mpn": null,
+            "title": "Tatara Muramasa Adjustable Shaving Brush - Finest Badger",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-adjustable-shaving-brush?variant=57617748820233",
+            "price": "253.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AAF6130.jpg?v=1796496554",
+            "options": {
+              "Knot": "Finest Badger"
+            }
+          },
+          {
+            "id": "57617748853001",
+            "sku": "B-MUBRM",
+            "gtin": "7219139994194",
+            "mpn": null,
+            "title": "Tatara Muramasa Adjustable Shaving Brush - Premium Boar",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-adjustable-shaving-brush?variant=57617748853001",
+            "price": "181.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AAF6133.jpg?v=1796496553",
+            "options": {
+              "Knot": "Premium Boar"
+            }
+          },
+          {
+            "id": "57617748885769",
+            "sku": "B-MUSYM",
+            "gtin": "7219139994330",
+            "mpn": null,
+            "title": "Tatara Muramasa Adjustable Shaving Brush - Synthetic",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-adjustable-shaving-brush?variant=57617748885769",
+            "price": "185.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AAF6131.jpg?v=1796496554",
+            "options": {
+              "Knot": "Synthetic"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Muramasa Razor Stand",
+        "category": "Brush and Razor Stands > Razor Stands & Shaving Brush Stands",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming",
+        "description": "Tatara designed this matte stainless steel stand around the handle of the Muramasa adjustable razor. The nylon sleeve lines the opening, giving your razor a resting place that keeps the head off the worktop after you rinse it.Key Features Sized specifically for the Muramasa adjustable razor handle. The nylon sleeve helps protect the handle where it sits in the base. The compact upright design leaves the adjustment dial easy to reach when you pick up the razor. Specifications Fit Tatara Muramasa adjustable razor. Material and finish Matte stainless steel with a nylon sleeve. Contents One stand, supplied separately from the razor. CompatibilityThis stand is sized for the Muramasa Adjustable Razor. It can sit in the round stand recess of Tatara’s cork organiser.Add this stand if you bought the Muramasa on its own and want to keep it upright between shaves.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-razor-stand",
+        "price": "£35.00",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/DSC0194-removebg-preview-1-e1635870004350.jpg?v=1796496552",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Brush and Razor Stands",
+        "collections": [
+          "Razor Stands & Shaving Brush Stands",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748656393",
+            "sku": "MBASEM",
+            "gtin": "7219139991056",
+            "mpn": null,
+            "title": "Tatara Muramasa Razor Stand",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-razor-stand",
+            "price": "35.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/DSC0194-removebg-preview-1-e1635870004350.jpg?v=1796496552",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Tatara Muramasa Replacement Brush Knot",
+        "category": "Spare Parts > Tatara Razors",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming",
+        "description": "This 24 mm replacement knot fits the Tatara Muramasa Adjustable Shaving Brush. It lets you refresh a worn knot or change from one fibre type to another while continuing to use the adjustable handle you already own.Key Features A direct fit for the Muramasa Adjustable Brush assembly. Choose silkier badger tips, a firmer boar knot or easy-rinsing synthetic fibres. Keep the same handle and its variable loft when changing knot type. Specifications Compatible brush Tatara Muramasa Adjustable Shaving Brush. Knot diameter 24 mm. Knot options Finest Badger, Premium Boar or Synthetic. Contents One replacement knot. Handle sold separately. Choosing a knotFinest Badger is the water-retaining option. Premium Boar gives firmer feedback when loading soap. Synthetic fibre is the easy-rinsing, quick-drying choice. All three fit the same adjustable Muramasa handle.Check that your brush is the Muramasa Adjustable model before buying a replacement knot.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-replacement-brush-knot",
+        "price": "£116.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-b-kbgm-2000.jpg?v=1796496562",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Spare Parts",
+        "collections": [
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749016841",
+            "sku": "B-KBGM",
+            "gtin": "7219139994576",
+            "mpn": null,
+            "title": "Tatara Muramasa Replacement Brush Knot - Finest Badger",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-replacement-brush-knot?variant=57617749016841",
+            "price": "116.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-b-kbgm-2000.jpg?v=1796496562",
+            "options": {
+              "Knot": "Finest Badger"
+            }
+          },
+          {
+            "id": "57617749049609",
+            "sku": "B-KBRM",
+            "gtin": "7219139994408",
+            "mpn": null,
+            "title": "Tatara Muramasa Replacement Brush Knot - Premium Boar",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-replacement-brush-knot?variant=57617749049609",
+            "price": "63.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AAF6137.jpg?v=1796496562",
+            "options": {
+              "Knot": "Premium Boar"
+            }
+          },
+          {
+            "id": "57617749082377",
+            "sku": "B-KSYM",
+            "gtin": "7219139994644",
+            "mpn": null,
+            "title": "Tatara Muramasa Replacement Brush Knot - Synthetic",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-replacement-brush-knot?variant=57617749082377",
+            "price": "67.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AAF6136.jpg?v=1796496562",
+            "options": {
+              "Knot": "Synthetic"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Natural Cork Shaving Stand",
+        "category": "Shaving Accessories & Cases > Shaving Accessories & Cases",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming",
+        "description": "The Tatara Natural Cork Shaving Stand brings a razor stand, brush and small shaving parts together on one tray. Separate recesses keep the brush and base where you expect them, while four slots hold spare blades, caps or plates.Key Features Natural cork provides a textured surface suitable for keeping beside the basin. The larger recess is sized to take a separate Tatara razor stand. Four narrow pockets keep small pieces away from the brush and razor base. Specifications Material Natural cork. Razor stand recess 45 mm diameter. Brush recess 28 mm diameter. Accessory pockets Four, each 26 × 6 × 15 mm. Contents Cork organiser only. What fitsUse the circular recess for a separate Tatara razor stand, such as the shared Masamune, Nodachi and Amakuni stand or the dedicated Muramasa stand. The small slots are for spare blades, top caps or base plates.Measure the items you want to store against the recesses before choosing it for your shaving setup.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-natural-cork-shaving-stand",
+        "price": "£15.00",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Base-cortic_E2_95_A0oa-1.jpg?v=1796496561",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Accessories & Cases",
+        "collections": [
+          "Shaving Accessories & Cases",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617748984073",
+            "sku": "cork120x78x25",
+            "gtin": "0943086143288",
+            "mpn": null,
+            "title": "Tatara Natural Cork Shaving Stand",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-natural-cork-shaving-stand",
+            "price": "15.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Base-cortic_E2_95_A0oa-1.jpg?v=1796496561",
+            "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Tatara Porcelain Shaving Bowl",
+        "category": "Shaving Bowls & Scuttles > Shaving Bowls & Mugs",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Bowls & Mugs > Shaving Bowls",
+        "description": "Tatara’s porcelain shaving bowl gives you a separate place to whip lather from a shaving cream or a brush loaded with soap. The interior texture helps the brush work air and water into the mixture as you circle the bowl.Key Features The textured base gives the knot a surface to work against. The 100 mm interior gives room to move the brush without taking up much space at the basin. Made from porcelain in Portugal and available in Matte or Dark. Specifications Material Porcelain. Internal diameter 100 mm. Internal depth 30 mm. Overall height 60 mm. Finish options Matte or Dark. How to useSwirl a loaded, damp brush around the textured bowl, adding a little water at a time as the lather develops. Rinse the porcelain when you finish.Pair it with a brush and your preferred shaving soap if you like to see the lather develop before applying it.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-porcelain-shaving-bowl",
+        "price": "£20.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Porcelain-Shaving-Bowl-Matte-Front.jpg?v=1796496560",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Bowls & Scuttles",
+        "collections": [
+          "Shaving Bowls & Mugs",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749180681",
+            "sku": "PSBM",
+            "gtin": "7219139990820",
+            "mpn": null,
+            "title": "Tatara Porcelain Shaving Bowl - Matte",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-porcelain-shaving-bowl?variant=57617749180681",
+            "price": "20.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Porcelain-Shaving-Bowl-Matte-Front.jpg?v=1796496560",
+            "options": {
+              "Finish": "Matte"
+            }
+          },
+          {
+            "id": "57617749213449",
+            "sku": "PSBD",
+            "gtin": "7219139990998",
+            "mpn": null,
+            "title": "Tatara Porcelain Shaving Bowl - Dark",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-porcelain-shaving-bowl?variant=57617749213449",
+            "price": "20.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Porcelain-Shaving-Bowl-Dark-Front.jpg?v=1796496561",
+            "options": {
+              "Finish": "Dark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Post-Shave Balm 100 ml",
+        "category": "Post Shave > Post-Shave",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Aftershave",
+        "description": "Tatara Post-Shave Balm is a moisturising finish for skin that feels dry after shaving. Its formula includes jojoba oil and glycerin, and Tatara makes it without an alcohol base.Choose aquatic, woody Honour for a fresher scent, or warmer Loyalty for amber, sandalwood and tonka notes.Key Features The balm spreads over freshly shaved areas without needing to be splashed on. Jojoba oil and glycerin are included in both scent formulas. Each scent coordinates with the corresponding Tatara shaving soap. Specifications Format Post-shave balm. Volume 100 ml. Packaging Pump bottle. Scent options Honour or Loyalty. How to useAfter rinsing, smooth a small amount of balm over the shaved areas. The cream texture lets you apply it directly where you want it.Pair Honour with the matching aquatic shaving soap, or choose Loyalty for a warmer sandalwood and tonka finish.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-post-shave-balm-100-ml",
+        "price": "£29.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AA5135-2_b8a85b31-4f18-44a0-8bf4-00ec0c57ae06.png?v=1796496561",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Post Shave",
+        "collections": [
+          "Post-Shave",
+          "Shaving Essentials",
+          "Shaving Preparations",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749410057",
+            "sku": "ASB-Honour",
+            "gtin": "721913999389",
+            "mpn": null,
+            "title": "Tatara Post-Shave Balm 100 ml - Honour",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-post-shave-balm-100-ml?variant=57617749410057",
+            "price": "29.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AA5135-2_b8a85b31-4f18-44a0-8bf4-00ec0c57ae06.png?v=1796496561",
+            "options": {
+              "Scent": "Honour"
+            }
+          },
+          {
+            "id": "57617749442825",
+            "sku": "ASB-Loyalty",
+            "gtin": "721913999402",
+            "mpn": null,
+            "title": "Tatara Post-Shave Balm 100 ml - Loyalty",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-post-shave-balm-100-ml?variant=57617749442825",
+            "price": "29.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AA5135-2.png?v=1796496567",
+            "options": {
+              "Scent": "Loyalty"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Post-Shave Lotion 100 ml",
+        "category": "Post Shave > Post-Shave",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Aftershave",
+        "description": "Tatara Post-Shave Lotion is a scented, alcohol-based liquid splash for use after rinsing away shaving lather. It spreads quickly and has the brisk feel of a traditional aftershave lotion.Honour blends aquatic and woody notes, while Loyalty takes a warmer direction with sandalwood, amber and tonka.Key Features A light liquid consistency gives a quick, splash-on finish. The formula includes witch hazel, aloe and betaine. The two fragrances can be paired with the corresponding Tatara shaving soap. Specifications Format Alcohol-based post-shave lotion. Volume 100 ml. Packaging Glass container. Scents Honour or Loyalty. How to usePat a small amount on after rinsing your face and avoid the eye area. Store the lotion in a cool place away from direct sunlight.Choose Honour for an aquatic scent with vetiver and cedar, or Loyalty for warmer notes of Port wine, tonka bean and sandalwood.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-post-shave-lotion-100-ml",
+        "price": "£24.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Aftershave.jpg?v=1796496560",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Post Shave",
+        "collections": [
+          "Post-Shave",
+          "Men's Aftershaves",
+          "Shaving Essentials",
+          "Shaving Preparations",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749344521",
+            "sku": "ASL-Honour",
+            "gtin": "7219139993722",
+            "mpn": null,
+            "title": "Tatara Post-Shave Lotion 100 ml - Honour",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-post-shave-lotion-100-ml?variant=57617749344521",
+            "price": "24.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Aftershave.jpg?v=1796496560",
+            "options": {
+              "Scent": "Honour"
+            }
+          },
+          {
+            "id": "57617749377289",
+            "sku": "ASL-Loyalty",
+            "gtin": "721913999396",
+            "mpn": null,
+            "title": "Tatara Post-Shave Lotion 100 ml - Loyalty",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-post-shave-lotion-100-ml?variant=57617749377289",
+            "price": "24.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/loyalty-1.png?v=1796496560",
+            "options": {
+              "Scent": "Loyalty"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Shaving Soap 100 g",
+        "category": "Shaving Cream, Gels & Soaps > Shaving Soap",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Soap",
+        "description": "Tatara Shaving Soap is a brush-lathered soap with mango and shea butters. Load a damp brush from the jar, then add water gradually in a bowl or on the face to build lather for a safety razor shave.Honour pairs an aquatic opening with musk, vetiver, cedar and amber. Loyalty has a warmer character, with amber, sandalwood, tonka and a Port wine note.Key Features The soap can be worked directly with a damp brush. A butter-rich base helps build a dense lather for successive passes. The aluminium jar serves as both storage and a place to load the brush. Specifications Format Brush-lather shaving soap. Net weight 100 g. Packaging Aluminium jar. Scent options Honour or Loyalty. How to latherLoad a damp brush directly from the jar, or transfer a little soap to a shaving bowl. Add water in small amounts until the lather reaches the consistency you like.Choose the scent you want to carry through the shave, or browse more shaving soaps to compare formats.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-shaving-soap-100-g",
+        "price": "£26.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AA18351.jpg?v=1796496561",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Cream, Gels & Soaps",
+        "collections": [
+          "Shaving Soap",
+          "Shaving Essentials",
+          "Shaving Preparations",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617749278985",
+            "sku": "SS-Honour",
+            "gtin": "7219139993340",
+            "mpn": null,
+            "title": "Tatara Shaving Soap 100 g - Honour",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-shaving-soap-100-g?variant=57617749278985",
+            "price": "26.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AA18351.jpg?v=1796496561",
+            "options": {
+              "Scent": "Honour"
+            }
+          },
+          {
+            "id": "57617749311753",
+            "sku": "SS-Loyalty",
+            "gtin": "721913999624",
+            "mpn": null,
+            "title": "Tatara Shaving Soap 100 g - Loyalty",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-shaving-soap-100-g?variant=57617749311753",
+            "price": "26.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/loyalty-4.png?v=1796496561",
+            "options": {
+              "Scent": "Loyalty"
+            }
           }
         ]
       },
