@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-06",
-    "generated_at": "2026-12-06T09:59:55+00:00",
+    "last_updated": "2026-12-07",
+    "generated_at": "2026-12-07T11:05:51+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -68,7 +68,8 @@
           "New Additions",
           "Hair & Body",
           "Bath, Body & Hand Care",
-          "4711 Original"
+          "4711 Original",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -105,7 +106,8 @@
           "New Additions",
           "Hair & Body",
           "Bath, Body & Hand Care",
-          "4711 Original"
+          "4711 Original",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -999,7 +1001,8 @@
           "New Additions",
           "Hair & Body",
           "Captain Fawcett",
-          "Hair Lotions, Oils & Tonics"
+          "Hair Lotions, Oils & Tonics",
+          "Hair Growth Products & Scalp Care"
         ],
         "variants": [
           {
@@ -1036,7 +1039,8 @@
           "New Additions",
           "Hair & Body",
           "Captain Fawcett",
-          "Shampoo & Conditioner"
+          "Shampoo & Conditioner",
+          "Hair Growth Products & Scalp Care"
         ],
         "variants": [
           {
@@ -1378,7 +1382,8 @@
           "Hair & Body",
           "Captain Fawcett",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -3172,7 +3177,8 @@
         "collections": [
           "Hair & Body",
           "Captain Fawcett",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -4560,7 +4566,9 @@
           "Post-Shave",
           "New Additions",
           "Cella Milano",
-          "Fragrances"
+          "Fragrances",
+          "Men's Aftershaves",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4597,7 +4605,9 @@
           "Post-Shave",
           "New Additions",
           "Cella Milano",
-          "Fragrances"
+          "Fragrances",
+          "Men's Aftershaves",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4637,7 +4647,8 @@
           "Shaving Essentials",
           "Shaving Preparations",
           "Face & Skin Care",
-          "Men's Anti-Ageing & Age Defying Skin Care"
+          "Men's Anti-Ageing & Age Defying Skin Care",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4677,7 +4688,8 @@
           "Shaving Essentials",
           "Shaving Preparations",
           "Face & Skin Care",
-          "Men's Anti-Ageing & Age Defying Skin Care"
+          "Men's Anti-Ageing & Age Defying Skin Care",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4715,7 +4727,8 @@
           "New Additions",
           "Cella Milano",
           "Shaving Essentials",
-          "Shaving Preparations"
+          "Shaving Preparations",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4753,7 +4766,8 @@
           "New Additions",
           "Cella Milano",
           "Shaving Essentials",
-          "Shaving Preparations"
+          "Shaving Preparations",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4789,7 +4803,8 @@
         "collections": [
           "New Additions",
           "Beard & Moustache Care",
-          "Cella Milano"
+          "Cella Milano",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4825,7 +4840,8 @@
         "collections": [
           "New Additions",
           "Beard & Moustache Care",
-          "Cella Milano"
+          "Cella Milano",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4861,7 +4877,8 @@
         "collections": [
           "New Additions",
           "Beard & Moustache Care",
-          "Cella Milano"
+          "Cella Milano",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4897,7 +4914,8 @@
         "collections": [
           "New Additions",
           "Beard & Moustache Care",
-          "Cella Milano"
+          "Cella Milano",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4935,7 +4953,8 @@
           "Beard & Moustache Care",
           "Cella Milano",
           "Shampoo & Conditioner",
-          "Beard Wash & Shampoo"
+          "Beard Wash & Shampoo",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -4973,7 +4992,8 @@
           "Beard & Moustache Care",
           "Cella Milano",
           "Shampoo & Conditioner",
-          "Beard Wash & Shampoo"
+          "Beard Wash & Shampoo",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5010,7 +5030,8 @@
           "New Additions",
           "Hair & Body",
           "Cella Milano",
-          "Shampoo & Conditioner"
+          "Shampoo & Conditioner",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5047,7 +5068,9 @@
           "New Additions",
           "Hair & Body",
           "Cella Milano",
-          "Fragrances"
+          "Fragrances",
+          "Men's Eau de Parfum",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5084,7 +5107,9 @@
           "New Additions",
           "Hair & Body",
           "Cella Milano",
-          "Fragrances"
+          "Fragrances",
+          "Men's Eau de Parfum",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5104,7 +5129,7 @@
       },
       {
         "name": "Cella EPIC - Hyaluronic + Collagen Face Serum 75ml",
-        "category": "Face & Skincare > Cella Milano",
+        "category": "Face & Skincare > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Skin Care > Face Serums",
         "description": "Cella EPIC Hyaluronic and Collagen Face Serum brings two complementary ingredients to a facial care step for men. Hyaluronic acid supports hydration, while collagen forms a surface film that helps the skin look smoother. The serum is intended for the face and neck and is applied with a gentle massage. It is a useful choice when hydration and a more even, firmer-looking appearance are priorities. Browse face and skin care to choose other steps for your facial routine, alongside our Cella Milano collection. Key Features Facial serum combining hyaluronic acid and collagen. Helps give the skin a smoother, more compact appearance. Hydrating treatment designed for men's skin. 75ml format for use across the face and neck. Specifications Product type: Hydrating facial serum Contents: 75ml Retail quantity: 1 unit Manufacturer reference: 57383 How to Use Massage gently onto the face and neck using light pressure. Choose this serum for a focused hydration step with a smoothing finish.",
         "url": "https://www.malegroomingsupplies.com/products/cella-epic-hyaluronic-collagen-face-serum-75ml",
@@ -5119,8 +5144,11 @@
         "product_type": "Face & Skincare",
         "collections": [
           "New Additions",
+          "Hair & Body",
           "Cella Milano",
-          "Face & Skin Care"
+          "Face & Skin Care",
+          "Men's Anti-Ageing & Age Defying Skin Care",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5140,7 +5168,7 @@
       },
       {
         "name": "Cella EPIC - Hyaluronic Exfoliating Face Scrub 100ml",
-        "category": "Face & Skincare > Cella Milano",
+        "category": "Face & Skincare > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Skin Care > Facial Cleansers",
         "description": "Cella EPIC Hyaluronic Exfoliating Face Scrub combines cleansing and exfoliation in a watery gel texture. It helps lift the dull feel of the skin's surface, leaving the face feeling softer and smoother. Applied to damp skin with circular movements, the micro-purifying formula offers a different step from a leave-on cream or serum. Keep the application away from the eye and lip areas. Follow your preferred cleansing routine with a choice from face and skin care, or explore the wider Cella Milano range. Key Features Exfoliating facial cleanser in a gel format. Helps leave skin feeling soft and clear after cleansing. Watery texture is comfortable to massage onto damp skin. 100ml pump bottle for controlled dispensing. Specifications Product type: Exfoliating face scrub gel Contents: 100ml Retail quantity: 1 unit Manufacturer reference: 57385 How to Use Massage onto damp skin using circular movements, avoiding the areas around the eyes and lips. Choose this scrub when your facial-cleansing routine needs an exfoliating step.",
         "url": "https://www.malegroomingsupplies.com/products/cella-epic-hyaluronic-exfoliating-face-scrub-100ml",
@@ -5155,8 +5183,10 @@
         "product_type": "Face & Skincare",
         "collections": [
           "New Additions",
+          "Hair & Body",
           "Cella Milano",
-          "Face & Skin Care"
+          "Face & Skin Care",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5176,7 +5206,7 @@
       },
       {
         "name": "Cella EPIC - Hyaluronic Eye Contour 50ml",
-        "category": "Face & Skincare > Cella Milano",
+        "category": "Face & Skincare > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Skin Care > Eye Creams",
         "description": "Cella EPIC Hyaluronic Eye Contour is a targeted treatment for the delicate area around the eyes. Its readily absorbed texture is designed to help the eye contour look smoother and more rested. Rather than using a general face cream around the eyes, this dedicated treatment focuses on the appearance of puffiness and fine lines. Apply with gentle pressure as part of your facial-care routine. For care beyond the eye area, explore our face and skin collection, or browse more from Cella Milano. Key Features Dedicated eye-contour care rather than an all-over moisturiser. Helps improve the appearance of a tired eye area. Easy-absorbing texture suits careful, light application. 50ml dropper bottle allows controlled dispensing. Specifications Product type: Hyaluronic eye-contour treatment Contents: 50ml Retail quantity: 1 unit Manufacturer reference: 57384 How to Use Massage around the eye contour with gentle, small pressure movements. Add a dedicated eye-care step when you want a more rested-looking finish.",
         "url": "https://www.malegroomingsupplies.com/products/cella-epic-hyaluronic-eye-contour-50ml",
@@ -5191,8 +5221,11 @@
         "product_type": "Face & Skincare",
         "collections": [
           "New Additions",
+          "Hair & Body",
           "Cella Milano",
-          "Face & Skin Care"
+          "Face & Skin Care",
+          "Men's Anti-Ageing & Age Defying Skin Care",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5212,7 +5245,7 @@
       },
       {
         "name": "Cella EPIC - Hyaluronic Face Cream 75ml",
-        "category": "Face & Skincare > Cella Milano",
+        "category": "Face & Skincare > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Skin Care > Face Moisturizers",
         "description": "Cella EPIC Hyaluronic Face Cream is a daily moisturiser designed for men's skin. Its light, easily absorbed texture gives the face and neck hydration without the feel of a heavy cream. Hyaluronic acid helps the skin retain moisture, supporting a smoother, more comfortable feel. Use it morning and evening as a straightforward moisturising step. Explore face and skin care for other hydration textures, or discover more Cella Milano products. Key Features Hyaluronic-acid moisturiser for the face and neck. Ultra-light texture absorbs readily. Suitable for a morning and evening care routine. 75ml bottle keeps daily moisturising easy to fit in. Specifications Product type: Daily facial moisturiser Contents: 75ml Retail quantity: 1 unit Manufacturer reference: 57381 How to Use Apply morning and evening to the face and neck, avoiding the eye contour. Make this light cream your regular hydration step after cleansing.",
         "url": "https://www.malegroomingsupplies.com/products/cella-epic-hyaluronic-face-cream-75ml",
@@ -5227,8 +5260,10 @@
         "product_type": "Face & Skincare",
         "collections": [
           "New Additions",
+          "Hair & Body",
           "Cella Milano",
-          "Face & Skin Care"
+          "Face & Skin Care",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5265,7 +5300,8 @@
           "New Additions",
           "Hair & Body",
           "Cella Milano",
-          "Hair Lotions, Oils & Tonics"
+          "Hair Lotions, Oils & Tonics",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5303,7 +5339,8 @@
           "New Additions",
           "Cella Milano",
           "Shaving Essentials",
-          "Shaving Preparations"
+          "Shaving Preparations",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5341,7 +5378,8 @@
           "New Additions",
           "Cella Milano",
           "Shaving Essentials",
-          "Shaving Preparations"
+          "Shaving Preparations",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5378,7 +5416,9 @@
           "New Additions",
           "Hair & Body",
           "Cella Milano",
-          "Hair Lotions, Oils & Tonics"
+          "Hair Lotions, Oils & Tonics",
+          "Hair Growth Products & Scalp Care",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5415,7 +5455,9 @@
           "New Additions",
           "Hair & Body",
           "Cella Milano",
-          "Shampoo & Conditioner"
+          "Shampoo & Conditioner",
+          "Hair Growth Products & Scalp Care",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5453,7 +5495,8 @@
           "New Additions",
           "Cella Milano",
           "Shaving Essentials",
-          "Shaving Preparations"
+          "Shaving Preparations",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5491,7 +5534,8 @@
           "New Additions",
           "Cella Milano",
           "Shaving Essentials",
-          "Shaving Preparations"
+          "Shaving Preparations",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5529,7 +5573,8 @@
           "New Additions",
           "Cella Milano",
           "Shaving Essentials",
-          "Shaving Preparations"
+          "Shaving Preparations",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -5567,7 +5612,8 @@
           "New Additions",
           "Cella Milano",
           "Shaving Essentials",
-          "Shaving Preparations"
+          "Shaving Preparations",
+          "Cella EPIC"
         ],
         "variants": [
           {
@@ -7160,7 +7206,8 @@
           "Hair & Body",
           "Gift Sets",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -7196,7 +7243,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -7560,7 +7608,8 @@
           "Hair & Body",
           "Gift Sets",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -8137,7 +8186,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -8699,7 +8749,8 @@
           "Hair & Body",
           "D.R. Harris",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -9244,7 +9295,8 @@
           "Hair & Body",
           "D.R. Harris",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -9298,7 +9350,8 @@
           "Hair & Body",
           "D.R. Harris",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -9903,7 +9956,8 @@
           "Hair & Body",
           "Gift Sets",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -10434,7 +10488,8 @@
           "Hair & Body",
           "D.R. Harris",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -11004,7 +11059,8 @@
           "Hair & Body",
           "D.R. Harris",
           "Shampoo & Conditioner",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -11363,7 +11419,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -11473,7 +11530,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -11989,7 +12047,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -12026,7 +12085,8 @@
           "Hair & Body",
           "Gift Sets",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -12199,7 +12259,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -12596,7 +12657,8 @@
           "Hair & Body",
           "D.R. Harris",
           "Shampoo & Conditioner",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -13063,7 +13125,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -13313,7 +13376,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -13712,7 +13776,8 @@
           "Hair & Body",
           "Gift Sets",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -13748,7 +13813,8 @@
         "collections": [
           "Hair & Body",
           "D.R. Harris",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -14122,14 +14188,14 @@
       {
         "name": "DOVO 'Solingen' Mother of Pearl Straight Razor 5/8\"",
         "category": "Straight Razors > DOVO Solingen Straight Razors & Shavettes",
-        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Straight Razors",
         "description": "The DOVO Solingen Mother of Pearl Straight Razor has shimmering acrylic scales with a DOVO inlay and a gold-decorated 5/8-inch carbon steel blade. The handle recreates the appearance of mother of pearl without using the natural material. Its round point and full hollow grind suit a traditional wet-shaving routine. Ribbing on both sides of the tang provides a textured hold. Key Features Mother-of-pearl-effect acrylic gives the handle an iridescent appearance. Decorated blade and spine provide the model’s characteristic detailing. Double-sided tang ribbing supports finger grip. Specifications Reference: 12581319 Blade: 5/8-inch carbon steel 1.2210 Grind: Full hollow Point: Round Handle: Mother-of-pearl imitation acrylic Decoration: 24-carat gold Dimensions: 16.2 × 2.5 × 1.2cm Dry the blade thoroughly and keep its permanent edge maintained with an appropriate straight-razor strop.For related Dovo options, compare Dovo 6/8\" CARRE Straight Razor – Grenadille Wood & Mother of Pearl with Dovo 'Black Star' Pakkawood Straight Razor 5/8\", or browse the DOVO Solingen collection.",
         "url": "https://www.malegroomingsupplies.com/products/dovo-solingen-mother-of-pearl-straight-razor-5-8",
         "price": "£185.00",
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-solingen-mother-of-pearl-straight-razor-58-891554.jpg?v=1723066446",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -14151,7 +14217,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-solingen-mother-of-pearl-straight-razor-5-8",
             "price": "185.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-solingen-mother-of-pearl-straight-razor-58-891554.jpg?v=1723066446",
             "options": {}
           }
@@ -18199,7 +18265,8 @@
         "collections": [
           "Hair & Body",
           "Floris London",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -18235,7 +18302,8 @@
         "collections": [
           "Hair & Body",
           "Floris London",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -22129,7 +22197,8 @@
           "Merkur Safety Razors",
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
-          "New Additions"
+          "New Additions",
+          "Shaving Essentials"
         ],
         "variants": [
           {
@@ -22204,6 +22273,7 @@
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
           "New Additions",
+          "Shaving Essentials",
           "Merkur INOX Stainless Steel Safety Razors"
         ],
         "variants": [
@@ -22396,7 +22466,8 @@
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
           "Adjustable Safety Razors",
-          "New Additions"
+          "New Additions",
+          "Shaving Essentials"
         ],
         "variants": [
           {
@@ -22473,6 +22544,7 @@
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
           "New Additions",
+          "Shaving Essentials",
           "Merkur INOX Stainless Steel Safety Razors"
         ],
         "variants": [
@@ -22584,7 +22656,8 @@
           "Merkur Safety Razors",
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
-          "New Additions"
+          "New Additions",
+          "Shaving Essentials"
         ],
         "variants": [
           {
@@ -23345,6 +23418,7 @@
           "Men's Safety Razors & Double Edge Razors",
           "Travel Razors",
           "New Additions",
+          "Shaving Essentials",
           "Merkur INOX Stainless Steel Safety Razors"
         ],
         "variants": [
@@ -24344,7 +24418,9 @@
           "Merkur Safety Razors",
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
-          "New Additions"
+          "Adjustable Safety Razors",
+          "New Additions",
+          "Shaving Essentials"
         ],
         "variants": [
           {
@@ -24382,7 +24458,8 @@
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
           "Adjustable Safety Razors",
-          "New Additions"
+          "New Additions",
+          "Shaving Essentials"
         ],
         "variants": [
           {
@@ -25466,7 +25543,8 @@
           "Hair & Body",
           "Morgan's",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -25503,7 +25581,8 @@
           "Hair & Body",
           "Morgan's",
           "Shampoo & Conditioner",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -25631,7 +25710,8 @@
         "collections": [
           "Morgan's",
           "Hair Brushes & Combs",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -26482,7 +26562,8 @@
           "Hair & Body",
           "Morgan's",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -26682,7 +26763,8 @@
           "Hair & Body",
           "Morgan's",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -26719,7 +26801,8 @@
           "Hair & Body",
           "Morgan's",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -27153,7 +27236,8 @@
           "Hair & Body",
           "Morgan's",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -32007,6 +32091,8 @@
         "product_type": "Razors",
         "collections": [
           "Parker Shaving",
+          "Safety Razors, Straight Razors & Shavettes",
+          "Men's Safety Razors & Double Edge Razors",
           "New Additions",
           "Shaving Essentials"
         ],
@@ -33810,6 +33896,7 @@
         "product_type": "Razors",
         "collections": [
           "Parker Shaving",
+          "Safety Razors, Straight Razors & Shavettes",
           "Mach 3 Razors",
           "Travel Razors",
           "New Additions",
@@ -34039,6 +34126,9 @@
         "product_type": "Razors",
         "collections": [
           "Parker Shaving",
+          "Safety Razors, Straight Razors & Shavettes",
+          "Men's Safety Razors & Double Edge Razors",
+          "Adjustable Safety Razors",
           "New Additions",
           "Shaving Essentials"
         ],
@@ -34115,7 +34205,8 @@
           "Pashana",
           "Hair & Body",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -34152,7 +34243,8 @@
           "Pashana",
           "Hair & Body",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -34189,7 +34281,8 @@
           "Pashana",
           "Hair & Body",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -34226,7 +34319,8 @@
           "Pashana",
           "Hair & Body",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -34263,7 +34357,8 @@
           "Pashana",
           "Hair & Body",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -34300,7 +34395,8 @@
           "Pashana",
           "Hair & Body",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -34374,7 +34470,8 @@
           "Pashana",
           "Hair & Body",
           "Hair Lotions, Oils & Tonics",
-          "Hair Growth Products & Scalp Care"
+          "Hair Growth Products & Scalp Care",
+          "Hair Growth Routine Offer - Eligible Products"
         ],
         "variants": [
           {
@@ -42614,6 +42711,7 @@
         "product_type": "Razors",
         "collections": [
           "Safety Razors, Straight Razors & Shavettes",
+          "New Additions",
           "Shaving Essentials",
           "Tatara Razors"
         ],
@@ -42621,7 +42719,7 @@
           {
             "id": "57617747738889",
             "sku": "R-AMMC",
-            "gtin": null,
+            "gtin": "7219139995634",
             "mpn": null,
             "title": "Tatara Amakuni Closed Comb Single Edge Safety Razor - Stainless Steel / Matte",
             "url": "https://www.malegroomingsupplies.com/products/tatara-amakuni-closed-comb-single-edge-safety-razor?variant=57617747738889",
@@ -42637,7 +42735,7 @@
           {
             "id": "57617747771657",
             "sku": "R-AMDC",
-            "gtin": null,
+            "gtin": "7219139995184",
             "mpn": null,
             "title": "Tatara Amakuni Closed Comb Single Edge Safety Razor - Stainless Steel / Dark",
             "url": "https://www.malegroomingsupplies.com/products/tatara-amakuni-closed-comb-single-edge-safety-razor?variant=57617747771657",
@@ -42685,6 +42783,7 @@
         "product_type": "Shaving Accessories & Cases",
         "collections": [
           "Shaving Accessories & Cases",
+          "New Additions",
           "Shaving Essentials",
           "Shaving Sets & Accessories",
           "Tatara Razors"
@@ -42708,7 +42807,7 @@
           {
             "id": "57617749147913",
             "sku": "STB",
-            "gtin": "7219139992978",
+            "gtin": "7219139992732",
             "mpn": null,
             "title": "Tatara Cotton Shaving Towel - Black",
             "url": "https://www.malegroomingsupplies.com/products/tatara-cotton-shaving-towel?variant=57617749147913",
@@ -42739,6 +42838,7 @@
         "product_type": "Blades",
         "collections": [
           "Razor Blades",
+          "New Additions",
           "Shaving Essentials",
           "Tatara Razors"
         ],
@@ -42761,7 +42861,7 @@
           {
             "id": "57617899618569",
             "sku": "TSB5",
-            "gtin": null,
+            "gtin": "7219139992978",
             "mpn": null,
             "title": "Tatara Double Edge Razor Blades - 5 Blades",
             "url": "https://www.malegroomingsupplies.com/products/tatara-double-edge-razor-blades-100-pack?variant=57617899618569",
@@ -42792,6 +42892,7 @@
         "product_type": "Shaving Sets",
         "collections": [
           "Shaving Sets",
+          "New Additions",
           "Gift Sets",
           "Shaving Essentials",
           "Shaving Sets & Accessories",
@@ -42830,6 +42931,7 @@
         "product_type": "Shaving Sets",
         "collections": [
           "Shaving Sets",
+          "New Additions",
           "Gift Sets",
           "Shaving Essentials",
           "Shaving Sets & Accessories",
@@ -42868,6 +42970,7 @@
         "product_type": "Shaving Sets",
         "collections": [
           "Shaving Sets",
+          "New Additions",
           "Gift Sets",
           "Shaving Essentials",
           "Shaving Sets & Accessories",
@@ -42891,7 +42994,7 @@
       },
       {
         "name": "Tatara Masamune Base Plate",
-        "category": "Spare Parts > Tatara Razors",
+        "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
         "description": "The Tatara Masamune base plate sits under the blade and carries the comb on this modular safety razor. It lets you replace a worn part or switch between the Masamune’s open and closed comb without changing the rest of your setup.Paired with the matching Masamune cap, the closed comb gives the smaller blade gap. The open comb leaves more room for lather and longer stubble to pass beneath the edge.Key Features Change the guard style while keeping your familiar handle. Use with a compatible Masamune or Nodachi top cap. The cap and plate together determine the final geometry. Choose stainless steel in Matte or Dark, or matte titanium. Specifications Component One Masamune base plate. Comb options Closed comb or open comb. Blade gap with Masamune top cap 0.63 mm closed comb or 0.73 mm open comb. Fit Tatara Masamune and Masamune Nodachi modular heads. Blade exposure with Masamune top cap −0.13 mm closed comb or −0.10 mm open comb. CompatibilityUse this plate with a Masamune or Nodachi top cap. The figures above apply to the original Masamune top cap, so expect a different blade feel with a Nodachi cap.Choose the closed comb for the tighter Masamune gap, or the open comb for a guard with more space between the teeth.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate",
@@ -42905,6 +43008,9 @@
         "shipping": "Calculated at checkout",
         "product_type": "Spare Parts",
         "collections": [
+          "Shaving Accessories & Cases",
+          "New Additions",
+          "Shaving Sets & Accessories",
           "Tatara Razors"
         ],
         "variants": [
@@ -43016,7 +43122,7 @@
         "name": "Tatara Masamune Double Edge Safety Razor",
         "category": "Razors > Safety Razors, Straight Razors & Shavettes",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Safety Razors",
-        "description": "The Tatara Masamune is a three-piece double edge safety razor with a compact handle and a head that keeps the blade edge slightly behind the shaving plane. It suits shavers who prefer a measured blade feel and a razor that is easy to steer.The closed comb gives the smallest gap in the range. Choose the open comb if you prefer a more open path for lather and longer stubble through the head.Key Features The top cap and base plate clamp the blade in place as the handle is tightened. The shorter handle gives you room to manoeuvre around the mouth and chin. Masamune and Nodachi head components can be interchanged to explore a different shave geometry. Choosing a combChoose the closed comb if you want a mild fixed-head setup for regular shaves. The gaps between the open-comb teeth help guide longer stubble. Blade gap and exposure figures in the specifications are for the original Masamune cap and matching plate.Specifications Blade type Standard double edge (DE). Closed comb 0.63 mm blade gap and −0.13 mm blade exposure. Open comb 0.73 mm blade gap and −0.10 mm blade exposure. Available options Matte or Dark stainless steel, or matte titanium, with a choice of comb. To complete your setup, choose a pack of double edge razor blades that matches your preferred blade feel.",
+        "description": "The Tatara Masamune is a three-piece double edge safety razor with a compact handle and a head that keeps the blade edge slightly behind the shaving plane. Choose the original Masamune for a shorter handle and a mild shave. If you prefer a longer grip and more blade feel, compare the Masamune Nodachi.The closed comb gives the smallest gap in the range. Choose the open comb if you prefer a more open path for lather and longer stubble through the head.Key Features The top cap and base plate clamp the blade in place as the handle is tightened. The shorter handle gives you room to manoeuvre around the mouth and chin. Masamune and Nodachi head components can be interchanged to explore a different shave geometry. Choosing a combChoose the closed comb if you want a mild fixed-head setup for regular shaves. The gaps between the open-comb teeth help guide longer stubble. Blade gap and exposure figures in the specifications are for the original Masamune cap and matching plate.Specifications Blade type Standard double edge (DE). Closed comb 0.63 mm blade gap and −0.13 mm blade exposure. Open comb 0.73 mm blade gap and −0.10 mm blade exposure. Available options Matte or Dark stainless steel, or matte titanium, with a choice of comb. To complete your setup, choose a pack of double edge razor blades that matches your preferred blade feel.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-double-edge-safety-razor",
         "price": "£143.95",
         "brand": "Tatara",
@@ -43030,6 +43136,7 @@
         "collections": [
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
+          "New Additions",
           "Shaving Essentials",
           "Tatara Razors"
         ],
@@ -43156,6 +43263,7 @@
         "collections": [
           "Shaving Brushes",
           "Badger Hair Shaving Brushes",
+          "New Additions",
           "Shaving Essentials",
           "Tatara Razors"
         ],
@@ -43194,7 +43302,7 @@
       },
       {
         "name": "Tatara Masamune Handle",
-        "category": "Spare Parts > Tatara Razors",
+        "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
         "description": "The Tatara Masamune razor handle has the shorter profile of the original Masamune. It is a direct replacement for that razor and an option for Nodachi owners who would like a more compact grip without replacing their head.Key Features The shorter profile is useful when making small angle changes around the jaw. Interchangeable with compatible Masamune and Nodachi heads. Titanium provides a lighter handle option, while stainless steel gives the setup more weight in the hand. Specifications Component One Masamune safety razor handle. Materials Stainless steel or titanium. Finishes Matte or Dark stainless steel, or matte titanium. Fit Tatara Masamune or Masamune Nodachi head. Handle weight 59 g in stainless steel or 35 g in titanium. Choosing a handleThe compact handle changes how a Nodachi balances without changing the published blade gap or exposure of the cap and plate you fit to it.Choose this handle if you prefer the original Masamune’s compact proportions.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-handle",
@@ -43208,6 +43316,9 @@
         "shipping": "Calculated at checkout",
         "product_type": "Spare Parts",
         "collections": [
+          "Shaving Accessories & Cases",
+          "New Additions",
+          "Shaving Sets & Accessories",
           "Tatara Razors"
         ],
         "variants": [
@@ -43263,7 +43374,7 @@
       },
       {
         "name": "Tatara Masamune Nodachi Base Plate",
-        "category": "Spare Parts > Tatara Razors",
+        "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
         "description": "This Masamune Nodachi base plate forms the lower half of Tatara’s Nodachi safety razor head. It is the part to replace when you want a new guard or want to try the other comb with your existing Nodachi setup.In a matching Nodachi head, the open and closed plates share a 0.90 mm blade gap. The distinction is the guard shape and the way it moves through lather and stubble.Key Features Open comb teeth provide channels along the blade edge. The closed comb gives a continuous guard for shavers who prefer that feel. It can be combined with a Masamune cap to build a head with different blade geometry. Specifications Component One Masamune Nodachi base plate. Blade gap with Nodachi top cap 0.90 mm for both combs. Available options Open or closed comb in matte or Dark stainless steel, or matte titanium. Blade exposure with Nodachi top cap +0.13 mm with either comb. CompatibilityStart with the cap fitted to your razor. With the matching Nodachi cap, swapping between the two Nodachi plates changes the guard style while keeping the same published gap and exposure.If you like the Nodachi’s blade gap but want a different guard, choose the opposite comb to the one on your current head.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate",
@@ -43277,6 +43388,9 @@
         "shipping": "Calculated at checkout",
         "product_type": "Spare Parts",
         "collections": [
+          "Shaving Accessories & Cases",
+          "New Additions",
+          "Shaving Sets & Accessories",
           "Tatara Razors"
         ],
         "variants": [
@@ -43388,7 +43502,7 @@
         "name": "Tatara Masamune Nodachi Double Edge Safety Razor",
         "category": "Razors > Safety Razors, Straight Razors & Shavettes",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Safety Razors",
-        "description": "The Tatara Masamune Nodachi double edge safety razor pairs a longer handle with positive blade exposure. It gives more direct blade feedback than the original Masamune and suits experienced shavers who want an efficient pass through heavier stubble.Both Nodachi combs share the same blade gap and exposure. Choose the solid guard of the closed comb or the spaced teeth of the open comb according to how you like the head to work through lather.Key Features A longer handle offers more space for grip changes during the shave. Both combs use standard DE blades, so you can keep using the blades you know. The three-piece head can be taken apart for rinsing or used with compatible Masamune components. Choosing a combBoth Nodachi plates have the same nominal gap and exposure when paired with the Nodachi top cap. Choose the continuous closed comb for regular shaves or the spaced open comb for working through heavier growth.Specifications Blade gap 0.90 mm with either matching Nodachi comb. Blade exposure +0.13 mm with the matching Nodachi head. Materials and finishes Matte or Dark stainless steel, or matte titanium. Razor weight 113 g in stainless steel and 66 g in titanium. If you already favour a particular guard, choose its matching comb and start with a light touch to get used to the Nodachi’s blade feel.",
+        "description": "The Tatara Masamune Nodachi double edge safety razor pairs a longer handle with positive blade exposure. Compared with the original Masamune, you feel the blade more clearly as it passes through heavier stubble. Choose the original if you prefer a shorter handle and a milder shave.Both Nodachi combs share the same blade gap and exposure. Choose the solid guard of the closed comb or the spaced teeth of the open comb according to how you like the head to work through lather.Key Features A longer handle offers more space for grip changes during the shave. Both combs use standard DE blades, so you can keep using the blades you know. The three-piece head can be taken apart for rinsing or used with compatible Masamune components. Choosing a combBoth Nodachi plates have the same nominal gap and exposure when paired with the Nodachi top cap. Choose the continuous closed comb for regular shaves or the spaced open comb for working through heavier growth.Specifications Blade gap 0.90 mm with either matching Nodachi comb. Blade exposure +0.13 mm with the matching Nodachi head. Materials and finishes Matte or Dark stainless steel, or matte titanium. Razor weight 113 g in stainless steel and 66 g in titanium. If you already favour a particular guard, choose its matching comb and start with a light touch to get used to the Nodachi’s blade feel.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-double-edge-safety-razor",
         "price": "£158.00",
         "brand": "Tatara",
@@ -43402,6 +43516,7 @@
         "collections": [
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
+          "New Additions",
           "Shaving Essentials",
           "Tatara Razors"
         ],
@@ -43512,7 +43627,7 @@
       },
       {
         "name": "Tatara Masamune Nodachi Handle",
-        "category": "Spare Parts > Tatara Razors",
+        "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
         "description": "The Masamune Nodachi handle is Tatara’s longer option for the modular Masamune and Nodachi razors. Fit it to the head you already use if you want more room for your fingers or prefer holding the razor farther down the grip.Key Features A longer grip gives you more space to vary hand position. An exact-model replacement lets you retain the proportions of a Nodachi razor. The matte titanium version offers a lighter alternative to the stainless steel handle. Specifications Component One Masamune Nodachi handle. Compatible heads Tatara Masamune Nodachi and original Masamune. Available finishes Matte or Dark stainless steel, or matte titanium. Handle weight 87 g in stainless steel or 51 g in titanium. Choosing a handleFit this handle to an original Masamune head if you want a longer grip while keeping your current cap and plate combination.Match the finish of your existing Nodachi or use the longer handle to change how a Masamune sits in your hand.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-handle",
@@ -43526,6 +43641,9 @@
         "shipping": "Calculated at checkout",
         "product_type": "Spare Parts",
         "collections": [
+          "Shaving Accessories & Cases",
+          "New Additions",
+          "Shaving Sets & Accessories",
           "Tatara Razors"
         ],
         "variants": [
@@ -43581,7 +43699,7 @@
       },
       {
         "name": "Tatara Masamune Nodachi Top Cap",
-        "category": "Spare Parts > Tatara Razors",
+        "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
         "description": "The Tatara Masamune Nodachi top cap is the upper section of the three-piece Nodachi head. Together with its base plate, it holds the blade at the exposure that gives the matching Nodachi its characteristic feedback.Key Features Fit it with an open or closed Nodachi plate to keep the original head geometry. Pair it with a compatible Masamune plate if you want to try a different gap and exposure. The Dark stainless steel option gives you a way to match a Dark Nodachi head. Specifications Component One Masamune Nodachi top cap. Options Matte stainless steel, Dark stainless steel or matte titanium. Blade exposure with the Nodachi base plate +0.13 mm. Fit Tatara Nodachi and original Masamune modular base plates. Choosing a top capPair the Nodachi cap with a Nodachi plate to keep the original head geometry. The cap can also fit a Masamune plate, which creates a different gap and exposure from the standard Nodachi combination.Check the name of your existing base plate before choosing this cap, especially if you want to preserve the feel of a matched Nodachi.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-top-cap",
@@ -43595,6 +43713,9 @@
         "shipping": "Calculated at checkout",
         "product_type": "Spare Parts",
         "collections": [
+          "Shaving Accessories & Cases",
+          "New Additions",
+          "Shaving Sets & Accessories",
           "Tatara Razors"
         ],
         "variants": [
@@ -43666,6 +43787,7 @@
         "collections": [
           "Shaving Brushes",
           "Boar, Hog & Horse Hair Shaving Brushes",
+          "New Additions",
           "Shaving Essentials",
           "Tatara Razors"
         ],
@@ -43720,6 +43842,7 @@
         "collections": [
           "Shaving Brushes",
           "Synthetic Shaving Brushes",
+          "New Additions",
           "Shaving Essentials",
           "Tatara Razors"
         ],
@@ -43758,7 +43881,7 @@
       },
       {
         "name": "Tatara Masamune Top Cap",
-        "category": "Spare Parts > Tatara Razors",
+        "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
         "description": "The Tatara Masamune top cap is the upper piece that holds a double edge blade against the base plate. Fit it with a matching Masamune plate to restore the original head geometry, or combine it with a Nodachi plate to explore a different blade feel.Key Features Genuine replacement for the part that covers and locates the blade. Works with either Masamune comb style, so one cap can be used with both plates. Steel and titanium options let you match the head’s material or vary its weight. Specifications Component One Masamune top cap. Finish and materials Matte or Dark stainless steel, or matte titanium. Fit Tatara Masamune and Masamune Nodachi base plates. Blade format Standard double edge. CompatibilityThe Masamune cap is the choice if you prefer less blade feel in a Masamune or Nodachi modular head. If you switch from a Nodachi cap, the blade gap and exposure change even when you keep the same plate.Select the material that matches the rest of your Masamune head, or pair it with a Nodachi plate if you are building a mixed setup.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-top-cap",
@@ -43772,6 +43895,9 @@
         "shipping": "Calculated at checkout",
         "product_type": "Spare Parts",
         "collections": [
+          "Shaving Accessories & Cases",
+          "New Additions",
+          "Shaving Sets & Accessories",
           "Tatara Razors"
         ],
         "variants": [
@@ -43842,6 +43968,8 @@
         "product_type": "Brush and Razor Stands",
         "collections": [
           "Razor Stands & Shaving Brush Stands",
+          "Shaving Accessories & Cases",
+          "New Additions",
           "Shaving Essentials",
           "Shaving Sets & Accessories",
           "Tatara Razors"
@@ -43916,6 +44044,8 @@
           "Safety Razors, Straight Razors & Shavettes",
           "Men's Safety Razors & Double Edge Razors",
           "Adjustable Safety Razors",
+          "New Additions",
+          "Shaving Essentials",
           "Tatara Razors"
         ],
         "variants": [
@@ -43971,6 +44101,7 @@
           "Badger Hair Shaving Brushes",
           "Synthetic Shaving Brushes",
           "Boar, Hog & Horse Hair Shaving Brushes",
+          "New Additions",
           "Shaving Essentials",
           "Tatara Razors"
         ],
@@ -44039,6 +44170,8 @@
         "product_type": "Brush and Razor Stands",
         "collections": [
           "Razor Stands & Shaving Brush Stands",
+          "Shaving Accessories & Cases",
+          "New Additions",
           "Shaving Essentials",
           "Shaving Sets & Accessories",
           "Tatara Razors"
@@ -44061,7 +44194,7 @@
       },
       {
         "name": "Tatara Muramasa Replacement Brush Knot",
-        "category": "Spare Parts > Tatara Razors",
+        "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming",
         "description": "This 24 mm replacement knot fits the Tatara Muramasa Adjustable Shaving Brush. It lets you refresh a worn knot or change from one fibre type to another while continuing to use the adjustable handle you already own.Key Features A direct fit for the Muramasa Adjustable Brush assembly. Choose silkier badger tips, a firmer boar knot or easy-rinsing synthetic fibres. Keep the same handle and its variable loft when changing knot type. Specifications Compatible brush Tatara Muramasa Adjustable Shaving Brush. Knot diameter 24 mm. Knot options Finest Badger, Premium Boar or Synthetic. Contents One replacement knot. Handle sold separately. Choosing a knotFinest Badger is the water-retaining option. Premium Boar gives firmer feedback when loading soap. Synthetic fibre is the easy-rinsing, quick-drying choice. All three fit the same adjustable Muramasa handle.Check that your brush is the Muramasa Adjustable model before buying a replacement knot.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-replacement-brush-knot",
@@ -44069,12 +44202,15 @@
         "brand": "Tatara",
         "vendor": "Tatara",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-b-kbgm-2000.jpg?v=1796496562",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
         "product_type": "Spare Parts",
         "collections": [
+          "Shaving Accessories & Cases",
+          "New Additions",
+          "Shaving Sets & Accessories",
           "Tatara Razors"
         ],
         "variants": [
@@ -44087,7 +44223,7 @@
             "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-replacement-brush-knot?variant=57617749016841",
             "price": "116.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-b-kbgm-2000.jpg?v=1796496562",
             "options": {
               "Knot": "Finest Badger"
@@ -44102,7 +44238,7 @@
             "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-replacement-brush-knot?variant=57617749049609",
             "price": "63.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AAF6137.jpg?v=1796496562",
             "options": {
               "Knot": "Premium Boar"
@@ -44117,7 +44253,7 @@
             "url": "https://www.malegroomingsupplies.com/products/tatara-muramasa-replacement-brush-knot?variant=57617749082377",
             "price": "67.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/AAF6136.jpg?v=1796496562",
             "options": {
               "Knot": "Synthetic"
@@ -44127,7 +44263,7 @@
       },
       {
         "name": "Tatara Natural Cork Shaving Stand",
-        "category": "Shaving Accessories & Cases > Shaving Accessories & Cases",
+        "category": "Shaving Accessories & Cases > Razor Stands & Shaving Brush Stands",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming",
         "description": "The Tatara Natural Cork Shaving Stand brings a razor stand, brush and small shaving parts together on one tray. Separate recesses keep the brush and base where you expect them, while four slots hold spare blades, caps or plates.Key Features Natural cork provides a textured surface suitable for keeping beside the basin. The larger recess is sized to take a separate Tatara razor stand. Four narrow pockets keep small pieces away from the brush and razor base. Specifications Material Natural cork. Razor stand recess 45 mm diameter. Brush recess 28 mm diameter. Accessory pockets Four, each 26 × 6 × 15 mm. Contents Cork organiser only. What fitsUse the circular recess for a separate Tatara razor stand, such as the shared Masamune, Nodachi and Amakuni stand or the dedicated Muramasa stand. The small slots are for spare blades, top caps or base plates.Measure the items you want to store against the recesses before choosing it for your shaving setup.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-natural-cork-shaving-stand",
@@ -44141,7 +44277,9 @@
         "shipping": "Calculated at checkout",
         "product_type": "Shaving Accessories & Cases",
         "collections": [
+          "Razor Stands & Shaving Brush Stands",
           "Shaving Accessories & Cases",
+          "New Additions",
           "Shaving Essentials",
           "Shaving Sets & Accessories",
           "Tatara Razors"
@@ -44179,6 +44317,7 @@
         "product_type": "Shaving Bowls & Scuttles",
         "collections": [
           "Shaving Bowls & Mugs",
+          "New Additions",
           "Shaving Essentials",
           "Shaving Sets & Accessories",
           "Tatara Razors"
@@ -44233,6 +44372,7 @@
         "product_type": "Post Shave",
         "collections": [
           "Post-Shave",
+          "New Additions",
           "Shaving Essentials",
           "Shaving Preparations",
           "Tatara Razors"
@@ -44287,6 +44427,7 @@
         "product_type": "Post Shave",
         "collections": [
           "Post-Shave",
+          "New Additions",
           "Men's Aftershaves",
           "Shaving Essentials",
           "Shaving Preparations",
@@ -44342,6 +44483,7 @@
         "product_type": "Shaving Cream, Gels & Soaps",
         "collections": [
           "Shaving Soap",
+          "New Additions",
           "Shaving Essentials",
           "Shaving Preparations",
           "Tatara Razors"
@@ -44573,7 +44715,7 @@
         "brand": "Taylor of Old Bond Street",
         "vendor": "Taylor of Old Bond Street",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/J06020-Jermyn-Street-Collection-Aftershave-Cream-for-Sensitive-Skin-1200x1200px_2048x_250452db-0ed2-45b5-95df-9e4528db3cc7_clipped_rev_1.jpg?v=1778501956",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -44595,7 +44737,7 @@
             "url": "https://www.malegroomingsupplies.com/products/taylor-of-old-bond-street-jermyn-street-collection-aftershave-cream-75ml",
             "price": "15.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/J06020-Jermyn-Street-Collection-Aftershave-Cream-for-Sensitive-Skin-1200x1200px_2048x_250452db-0ed2-45b5-95df-9e4528db3cc7_clipped_rev_1.jpg?v=1778501956",
             "options": {}
           }
@@ -45400,7 +45542,8 @@
           "New Additions",
           "The Bluebeards Revenge",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -45512,7 +45655,8 @@
           "New Additions",
           "The Bluebeards Revenge",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -46176,7 +46320,8 @@
         "collections": [
           "The Bluebeards Revenge",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -46417,7 +46562,8 @@
           "The Bluebeards Revenge",
           "Hair & Body",
           "Gift Sets",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -46689,7 +46835,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -46726,7 +46873,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -46763,7 +46911,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -46800,7 +46949,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -46828,7 +46978,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/A01826MensGroomingMineralSoak500g.HR_2000x_58fde0ab-ad4a-44af-a54f-c5c95a18b960.png?v=1736891339",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46848,7 +46998,7 @@
             "url": "https://www.malegroomingsupplies.com/products/scottish-fine-soaps-bath-muscle-soak-500g",
             "price": "14.95 GBP",
             "sale_price": "11.95 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/A01826MensGroomingMineralSoak500g.HR_2000x_58fde0ab-ad4a-44af-a54f-c5c95a18b960.png?v=1736891339",
             "options": {}
           }
@@ -46947,7 +47097,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -46984,7 +47135,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -47021,7 +47173,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -47058,7 +47211,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -47132,7 +47286,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -47427,7 +47582,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -47571,7 +47727,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -47831,7 +47988,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -47980,7 +48138,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -48017,7 +48176,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Bath Soaps & Body Bars"
         ],
         "variants": [
           {
@@ -48322,7 +48482,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -48359,7 +48520,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
@@ -48948,7 +49110,8 @@
           "New Additions",
           "The Scottish Fine Soaps Company",
           "Hair & Body",
-          "Bath, Body & Hand Care"
+          "Bath, Body & Hand Care",
+          "Body Wash & Shower Gel"
         ],
         "variants": [
           {
