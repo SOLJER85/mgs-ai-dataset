@@ -70,11 +70,11 @@
     "Health & Beauty > Personal Care > Shaving & Grooming > Hair Clippers & Trimmers": 1,
     "Health & Beauty > Personal Care > Shaving & Grooming > Moustache Wax": 3,
     "Health & Beauty > Personal Care > Shaving & Grooming > Pre-Shave Oil": 6,
-    "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades": 304,
+    "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades": 303,
     "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Cartridge Razors": 1,
     "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Razor Blades & Refills": 17,
     "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Safety Razors": 48,
-    "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Straight Razors": 6,
+    "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Straight Razors": 7,
     "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Bowls & Mugs": 15,
     "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Bowls & Mugs > Shaving Bowls": 3,
     "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Brushes": 206,
@@ -95,7 +95,7 @@
     "Toys & Games > Games > Card Games": 1
   },
   "currency": "GBP",
-  "generated_at": "2026-12-07T11:05:51+00:00",
+  "generated_at": "2026-12-08T12:54:39+00:00",
   "google_compatible_feed": "shopping-feed-google-compatible.tsv",
   "included_products": 1206,
   "openai_feed": "openai-products-feed.csv.gz",
@@ -227,8 +227,8 @@
   "source_products": 1560,
   "validation": {
     "availability_counts": {
-      "in_stock": 1177,
-      "out_of_stock": 336
+      "in_stock": 1169,
+      "out_of_stock": 344
     },
     "checkout_eligibility_counts": {
       "false": 1513

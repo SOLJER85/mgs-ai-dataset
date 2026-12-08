@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-07",
-    "generated_at": "2026-12-07T11:05:51+00:00",
+    "last_updated": "2026-12-08",
+    "generated_at": "2026-12-08T12:54:39+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -7074,7 +7074,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-aftershave-milk?variant=55897927778569",
             "price": "38.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/aftershave-milk-plasticusb-JPEG_clipped_rev_1.jpg?v=1757180075",
             "options": {
               "Volume": "100ml plastic"
@@ -8614,7 +8614,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/arlington-stick-deodorantJPEG-600x600_jpg.webp?v=1769440276",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -8634,7 +8634,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-arlington-stick-deodorant-75g",
             "price": "19.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/arlington-stick-deodorantJPEG-600x600_jpg.webp?v=1769440276",
             "options": {}
           }
@@ -13931,7 +13931,7 @@
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-bismarck-2-straight-razor-68-225246.jpg?v=1744055165",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -13953,7 +13953,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-bismarck-2-straight-razor-6-8",
             "price": "195.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-bismarck-2-straight-razor-68-225246.jpg?v=1744055165",
             "options": {}
           }
@@ -15125,14 +15125,14 @@
       {
         "name": "DOVO Bismarck Black Duke Straight Razor 6/8\"",
         "category": "Straight Razors > DOVO Solingen Straight Razors & Shavettes",
-        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Straight Razors",
         "description": "The DOVO Bismarck Black Duke is a 6/8-inch straight razor with a burnished carbon steel blade and black ebony scales. The dark blade finish gives this Bismarck a different appearance from the gold-decorated version. A full hollow grind, round point, shaped spine and thumb notch retain the characteristic Bismarck design. Burnishing does not make the carbon steel stainless, so careful drying remains part of ownership. Key Features Burnished blade for a coordinated dark finish. Thumb notch provides a defined grip position. Wide Bismarck blade for traditional fixed-edge shaving. Specifications Reference: 10682082 Blade: 6/8-inch carbon steel 1.2210 Finish: Burnished Grind: Full hollow Point: Round Handle: Black ebony Maintain the edge with a suitable strop and apply protective razor oil before longer storage.For related Dovo options, compare Dovo 'Black Star' Pakkawood Straight Razor 5/8\" with Dovo 'Master's' Straight Razor \"6/8, or browse the DOVO Solingen collection.",
         "url": "https://www.malegroomingsupplies.com/products/dovo-bismarck-black-duke-razor-68",
         "price": "£195.00",
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-bismarck-black-duke-straight-razor-68-668049.jpg?v=1723066526",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -15153,7 +15153,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-bismarck-black-duke-razor-68",
             "price": "195.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-bismarck-black-duke-straight-razor-68-668049.jpg?v=1723066526",
             "options": {}
           }
@@ -31863,7 +31863,7 @@
         "brand": "Parker",
         "vendor": "Parker",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/ParkStdAdjmain-1.jpg?v=1764938582",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -31884,7 +31884,7 @@
             "url": "https://www.malegroomingsupplies.com/products/parker-deluxe-adjustable-chrome-razor-brush-stand",
             "price": "22.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/ParkStdAdjmain-1.jpg?v=1764938582",
             "options": {}
           }
@@ -38490,7 +38490,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5TFJB_clipped_rev_1.jpg?v=1788527330",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -38511,7 +38511,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-soc-c5-finest-badger-jet-black",
             "price": "73.35 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5TFJB_clipped_rev_1.jpg?v=1788527330",
             "options": {}
           }
@@ -39013,7 +39013,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5SSCER_clipped_rev_1.jpg?v=1788527312",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -39034,7 +39034,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-soc-c5-sylver-synthetic-cherry",
             "price": "31.50 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5SSCER_clipped_rev_1.jpg?v=1788527312",
             "options": {}
           }
@@ -39161,7 +39161,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/TorC5TFJB_clipped_rev_1.jpg?v=1788527312",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -39182,7 +39182,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-torga-c5-finest-badger-jet-black",
             "price": "72.50 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/TorC5TFJB_clipped_rev_1.jpg?v=1788527312",
             "options": {}
           }
@@ -39947,7 +39947,7 @@
         "brand": "Simpsons",
         "vendor": "Simpsons",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/CH1-Best-Front.png?v=1788531061",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -39968,7 +39968,7 @@
             "url": "https://www.malegroomingsupplies.com/products/simpsons-chubby-best-or-super-silvertip-badger-shaving-brush?variant=56363188355337",
             "price": "99.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/CH1-Best-Front.png?v=1788531061",
             "options": {
               "Size & Brush Type": "Chubby Best 85mm - CH1 Best"
@@ -49535,7 +49535,7 @@
             "url": "https://www.malegroomingsupplies.com/products/wibergs-pine-bath-essence-250ml?variant=48854911746313",
             "price": "60.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Wiberg_s_2000ml_New_Label_clipped_rev_1.jpg?v=1739391734",
             "options": {
               "Size": "2 Litre"
