@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-09",
-    "generated_at": "2026-12-09T14:24:23+00:00",
+    "last_updated": "2026-12-10",
+    "generated_at": "2026-12-10T16:29:49+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -3058,7 +3058,7 @@
         "brand": "Captain Fawcett",
         "vendor": "Captain Fawcett",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/www.captainfawcett.com-2564.jpg?v=1751363970",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -3079,7 +3079,7 @@
             "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-sea-salt-spray-250ml",
             "price": "23.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/www.captainfawcett.com-2564.jpg?v=1751363970",
             "options": {}
           }
@@ -17018,7 +17018,7 @@
         "brand": "Feather",
         "vendor": "Feather",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Artist-Club-SR-Black-Folding-Razor_clipped_rev_1.jpg?v=1782734124",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -17040,7 +17040,7 @@
             "url": "https://www.malegroomingsupplies.com/products/feather-artist-club-black-folding-sr-straight-razor-acsr-rb",
             "price": "110.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Artist-Club-SR-Black-Folding-Razor_clipped_rev_1.jpg?v=1782734124",
             "options": {}
           }
@@ -17422,7 +17422,7 @@
         "brand": "Feather",
         "vendor": "Feather",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Artist-Club-Soft-Guard-Blades_clipped_rev_1.jpg?v=1737666129",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -17442,7 +17442,7 @@
             "url": "https://www.malegroomingsupplies.com/products/feather-artist-club-soft-guard-blades-psf-15",
             "price": "20.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Artist-Club-Soft-Guard-Blades_clipped_rev_1.jpg?v=1737666129",
             "options": {}
           }
@@ -22076,7 +22076,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-razor-20011-924330.jpg?v=1722957456",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -22097,7 +22097,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-20c-safety-razor-black-and-chrome",
             "price": "33.75 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-razor-20011-924330.jpg?v=1722957456",
             "options": {}
           }
@@ -27120,7 +27120,7 @@
             "url": "https://www.malegroomingsupplies.com/products/morgans-hair-darkening-pomade?variant=55572123844873",
             "price": "8.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Pomade-100g-dropbox-e1569939713503.jpg?v=1748598654",
             "options": {
               "Size": "100g"
@@ -27265,7 +27265,7 @@
         "brand": "Morgan's",
         "vendor": "Morgan's",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Texture-Clay-75ml-510x510.jpg?v=1748634345",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -27286,7 +27286,7 @@
             "url": "https://www.malegroomingsupplies.com/products/morgans-styling-texture-clay?variant=55572086456585",
             "price": "8.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Texture-Clay-75ml-510x510.jpg?v=1748634345",
             "options": {
               "Size": "75ml Tin"
@@ -30194,7 +30194,7 @@
         "brand": "Parker",
         "vendor": "Parker",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-model-no-50m-male-grooming-supplies-735307.jpg?v=1722956810",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -30216,7 +30216,7 @@
             "url": "https://www.malegroomingsupplies.com/products/parker-50m-mach-3-razor",
             "price": "33.85 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-model-no-50m-male-grooming-supplies-735307.jpg?v=1722956810",
             "options": {}
           }
@@ -38902,7 +38902,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5CSPTAJ_clipped_rev_1.jpg?v=1788527330",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -38923,7 +38923,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-soc-c5-selected-premium-boar-taj",
             "price": "34.75 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/SOCC5CSPTAJ_clipped_rev_1.jpg?v=1788527330",
             "options": {}
           }
@@ -41143,7 +41143,7 @@
         "brand": "Simpsons",
         "vendor": "Simpsons",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/PJ1Best-Front.png?v=1788539197",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -41164,7 +41164,7 @@
             "url": "https://www.malegroomingsupplies.com/products/simpsons-persian-jar-best-or-super-badger-shaving-brush?variant=56363186684169",
             "price": "124.30 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/PJ1Best-Front.png?v=1788539197",
             "options": {
               "Size & Brush Type": "PJ1 Best Badger"
