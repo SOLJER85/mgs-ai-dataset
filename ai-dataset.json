@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-10",
-    "generated_at": "2026-12-10T16:29:49+00:00",
+    "last_updated": "2026-12-11",
+    "generated_at": "2026-12-11T17:45:02+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -16040,7 +16040,7 @@
         "name": "DOVO Polished Stainless Steel Shavette",
         "category": "Straight Razors > DOVO Solingen Straight Razors & Shavettes",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
-        "description": "DOVO Polished Stainless Steel Shavette is a folding, replaceable-blade razor that is used with straight-razor preparation and technique without requiring honing or stropping. Its polished stainless steel tang and back are paired with a matt stainless steel handle for a secure grip.The supplied black holders accept classic barber blades: use a pre-cut single edge blade or carefully snap a standard double edge blade in half while it remains wrapped. This model does not accept longer Artist Club-style blades.Compare more DOVO razors and accessories, browse straight razors, cut throat razors and shavettes, or choose Derby Professional Single Edge Blades.Key Features Replaceable blade: A fresh blade can be fitted without sharpening the razor. Stainless steel construction: Polished tang and back with a matt-finished handle. Classic blade holders: Two black holders are supplied for half-DE or pre-cut barber blades. Protective storage: Supplied with a plastic sleeve. How to Use Slide the blade holder out of the shavette. Insert a pre-cut single edge blade, or snap a wrapped DE blade lengthways and insert one half. Return the loaded holder fully to the shavette and use short strokes with a shallow angle and light pressure. After shaving, remove the blade safely, rinse the holder and handle, and dry them with a cloth. Specifications Model: 21130201 Body Material: Polished stainless steel 1.4301 Handle Material: Matt-finished stainless steel 1.4016 Dimensions: 13.3 x 1.7 x 0.9cm Included: Two black blade holders, one Merkur SUPER blade and plastic sleeve Blade Type: Half-DE or pre-cut single edge barber blade; not Artist Club Dispose of used blades safely in a suitable blade disposal bank. Before choosing an open-blade razor, compare blade systems and upkeep in our straight razor and shavette guide.",
+        "description": "DOVO Polished Stainless Steel Shavette is a folding, replaceable-blade razor that is used with straight-razor preparation and technique without requiring honing or stropping. Its polished stainless steel tang and back are paired with a matt stainless steel handle for a secure grip. The supplied black holders accept classic barber blades: use a pre-cut single edge blade or carefully snap a standard double edge blade in half while it remains wrapped. This model does not accept longer Artist Club-style blades. Compare more DOVO razors and accessories, browse straight razors, cut throat razors and shavettes, or choose Derby Professional Single Edge Blades. Key Features Replaceable blade: A fresh blade can be fitted without sharpening the razor. Stainless steel construction: Polished tang and back with a matt-finished handle. Classic blade holders: One black holder is supplied for half-DE or pre-cut barber blades. Protective storage: Supplied in a Dovo branded protective box How to Use Slide the blade holder out of the shavette. Insert a pre-cut single edge blade, or snap a wrapped DE blade lengthways and insert one half. Return the loaded holder fully to the shavette and use short strokes with a shallow angle and light pressure. After shaving, remove the blade safely, rinse the holder and handle, and dry them with a cloth. Specifications Model: 21130201 Body Material: Polished stainless steel 1.4301 Handle Material: Matt-finished stainless steel 1.4016 Dimensions: 13.3 x 1.7 x 0.9cm Included: Two black blade holders, one Merkur SUPER blade and plastic sleeve Blade Type: Half-DE or pre-cut single edge barber blade; not Artist Club Dispose of used blades safely in a suitable blade disposal bank. Before choosing an open-blade razor, compare blade systems and upkeep in our straight razor and shavette guide.",
         "url": "https://www.malegroomingsupplies.com/products/dovo-polished-stainless-steel-shavette",
         "price": "£45.00",
         "brand": "Dovo",
@@ -16979,7 +16979,7 @@
         "brand": "Feather",
         "vendor": "Feather",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Stainless-Steel-Double-Edge-Razor-with-Stand-AS-D2S_clipped_rev_1.jpg?v=1737212246",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -17002,7 +17002,7 @@
             "url": "https://www.malegroomingsupplies.com/products/feather-as-d2s-razor-and-stand",
             "price": "180.00 GBP",
             "sale_price": "169.95 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Stainless-Steel-Double-Edge-Razor-with-Stand-AS-D2S_clipped_rev_1.jpg?v=1737212246",
             "options": {}
           }
@@ -34461,7 +34461,7 @@
         "brand": "Pashana",
         "vendor": "Pashana",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/927-zoom_clipped_rev_1.jpg?v=1749730395",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -34483,7 +34483,7 @@
             "url": "https://www.malegroomingsupplies.com/products/pashana-original-lotion?variant=48856269521161",
             "price": "7.80 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/927-zoom_clipped_rev_1.jpg?v=1749730395",
             "options": {
               "Size": "250ml"
