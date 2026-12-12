@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-11",
-    "generated_at": "2026-12-11T17:45:02+00:00",
+    "last_updated": "2026-12-12",
+    "generated_at": "2026-12-12T16:37:35+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -12475,7 +12475,6 @@
         "product_type": "Shaving Cream, Gels & Soaps",
         "collections": [
           "Shaving Soap",
-          "New Additions",
           "D.R. Harris",
           "Shaving Essentials",
           "Shaving Preparations"
@@ -12685,7 +12684,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-therapeutic-shampoo?variant=55897931448585",
             "price": "21.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/therapeutic-shampoo-250ml-usb-JPEG_clipped_rev_1.jpg?v=1757164867",
             "options": {
               "Volume": "250ml"
@@ -15575,7 +15574,7 @@
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-inox-stainless-steel-straight-razor-58-420531.jpg?v=1723066523",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -15596,7 +15595,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-inox-5-8-straight-razor-415-5846",
             "price": "119.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-inox-stainless-steel-straight-razor-58-420531.jpg?v=1723066523",
             "options": {}
           }
@@ -15649,7 +15648,7 @@
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-klipette-nose-hair-trimmer-188822.jpg?v=1723066523",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -15668,7 +15667,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-klipette-nose-and-ear-hair-trimmer",
             "price": "50.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-klipette-nose-hair-trimmer-188822.jpg?v=1723066523",
             "options": {}
           }
@@ -27153,7 +27152,7 @@
         "brand": "Morgan's",
         "vendor": "Morgan's",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/21-Oudh-Amber-Firm-Hold-Pomade-100g-white-600x600-2-scaled_clipped_rev_1.jpg?v=1748610986",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -27174,7 +27173,7 @@
             "url": "https://www.malegroomingsupplies.com/products/morgans-oudh-and-amber-pomade",
             "price": "10.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/21-Oudh-Amber-Firm-Hold-Pomade-100g-white-600x600-2-scaled_clipped_rev_1.jpg?v=1748610986",
             "options": {}
           }
@@ -38046,7 +38045,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/PhaC3HPUBOG_clipped_rev_1.jpg?v=1788527312",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -38067,7 +38066,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-pharos-c3-pure-black-horse-ocean-green",
             "price": "11.65 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/PhaC3HPUBOG_clipped_rev_1.jpg?v=1788527312",
             "options": {}
           }
