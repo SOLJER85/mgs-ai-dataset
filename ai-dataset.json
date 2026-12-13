@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-12",
-    "generated_at": "2026-12-12T16:37:35+00:00",
+    "last_updated": "2026-12-13",
+    "generated_at": "2026-12-13T15:40:08+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -13080,7 +13080,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/windsor-deodorant-stick-new-usb-JPEG.jpg?v=1756551378",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -13100,7 +13100,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-windsor-stick-deodorant",
             "price": "19.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/windsor-deodorant-stick-new-usb-JPEG.jpg?v=1756551378",
             "options": {}
           }
@@ -28240,7 +28240,7 @@
         "brand": "Muhle",
         "vendor": "Muhle",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/muhle-rytmo-pure-badger-steamed-ash-shaving-set-male-grooming-supplies-182297.jpg?v=1722956167",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -28263,7 +28263,7 @@
             "url": "https://www.malegroomingsupplies.com/products/muhle-rytmo-steamed-ash-pure-badger-shaving-set",
             "price": "90.00 GBP",
             "sale_price": "75.00 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/muhle-rytmo-pure-badger-steamed-ash-shaving-set-male-grooming-supplies-182297.jpg?v=1722956167",
             "options": {}
           }
@@ -38452,7 +38452,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/9238845980937-SOC-C5TF-CER-optimised.png?v=1788526761",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -38473,7 +38473,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-soc-c5-finest-badger-cherry-wood",
             "price": "64.15 GBP",
             "sale_price": "51.95 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/9238845980937-SOC-C5TF-CER-optimised.png?v=1788526761",
             "options": {}
           }
