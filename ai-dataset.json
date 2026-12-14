@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-13",
-    "generated_at": "2026-12-13T15:40:08+00:00",
+    "last_updated": "2026-12-14",
+    "generated_at": "2026-12-14T16:58:30+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -12684,7 +12684,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-therapeutic-shampoo?variant=55897931448585",
             "price": "21.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/therapeutic-shampoo-250ml-usb-JPEG_clipped_rev_1.jpg?v=1757164867",
             "options": {
               "Volume": "250ml"
@@ -17605,7 +17605,7 @@
         "brand": "Feather",
         "vendor": "Feather",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Double-Edge-Blades-10pk_clipped_rev_1.jpg?v=1737232797",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -17625,7 +17625,7 @@
             "url": "https://www.malegroomingsupplies.com/products/feather-new-hi-stainless-blades?variant=49025525907721",
             "price": "3.15 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Feather-Double-Edge-Blades-10pk_clipped_rev_1.jpg?v=1737232797",
             "options": {
               "Pack Size": "Pack of 10"
@@ -19559,7 +19559,7 @@
         "brand": "Henson Shaving",
         "vendor": "Henson Shaving",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/henson-al13-safety-razor-grey-aggressive-male-grooming-supplies-263253.jpg?v=1722956539",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -19580,7 +19580,7 @@
             "url": "https://www.malegroomingsupplies.com/products/henson-al13-safety-razor-v2-grey-aggressive",
             "price": "78.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/henson-al13-safety-razor-grey-aggressive-male-grooming-supplies-263253.jpg?v=1722956539",
             "options": {}
           }
@@ -29264,7 +29264,7 @@
             "url": "https://www.malegroomingsupplies.com/products/osma-shaving-hemostatic-pencil?variant=48630311321865",
             "price": "3.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/IMG_0308_clipped_rev_1.jpg?v=1732392385",
             "options": {
               "Type": "With Hanging Card"
@@ -29540,7 +29540,7 @@
         "brand": "Osma",
         "vendor": "Osma",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/osma-tradition-essential-gift-set-coffret-15ml-male-grooming-supplies-755675.jpg?v=1731918798",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -29562,7 +29562,7 @@
             "url": "https://www.malegroomingsupplies.com/products/osma-tradition-essential-gift-set",
             "price": "24.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/osma-tradition-essential-gift-set-coffret-15ml-male-grooming-supplies-755675.jpg?v=1731918798",
             "options": {}
           }
@@ -33481,7 +33481,7 @@
         "brand": "Parker",
         "vendor": "Parker",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-model-no-sr1-31r-male-grooming-supplies-265217.jpg?v=1722957122",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -33502,7 +33502,7 @@
             "url": "https://www.malegroomingsupplies.com/products/parker-sr1-31r-barber-razor",
             "price": "14.95 GBP",
             "sale_price": "12.45 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-model-no-sr1-31r-male-grooming-supplies-265217.jpg?v=1722957122",
             "options": {}
           }
@@ -43254,7 +43254,7 @@
         "brand": "Tatara",
         "vendor": "Tatara",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Finest-Badger-Matte.jpg?v=1796496552",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -43276,7 +43276,7 @@
             "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-finest-badger-shaving-brush?variant=57617748689161",
             "price": "123.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Finest-Badger-Matte.jpg?v=1796496552",
             "options": {
               "Finish": "Matte"
@@ -46220,7 +46220,7 @@
         "brand": "The Bluebeards Revenge",
         "vendor": "The Bluebeards Revenge",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/BBRHGEL100_preview_clipped_rev_1.jpg?v=1735926052",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -46241,7 +46241,7 @@
             "url": "https://www.malegroomingsupplies.com/products/the-bluebeards-revenge-hair-gel-100ml",
             "price": "8.25 GBP",
             "sale_price": "4.95 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/BBRHGEL100_preview_clipped_rev_1.jpg?v=1735926052",
             "options": {}
           }
