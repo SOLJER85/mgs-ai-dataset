@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-14",
-    "generated_at": "2026-12-14T16:58:30+00:00",
+    "last_updated": "2026-12-15",
+    "generated_at": "2026-12-15T21:18:36+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -7074,7 +7074,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-aftershave-milk?variant=55897927778569",
             "price": "38.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/aftershave-milk-plasticusb-JPEG_clipped_rev_1.jpg?v=1757180075",
             "options": {
               "Volume": "100ml plastic"
@@ -8541,7 +8541,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/arlington-shave-stick-JPEG.jpg?v=1757163245",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -8562,7 +8562,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-arlington-shaving-stick",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/arlington-shave-stick-JPEG.jpg?v=1757163245",
             "options": {}
           }
@@ -8740,7 +8740,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/bay-rum-hair-lotion-100ml-usb-JPEG.jpg?v=1757180766",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -8762,7 +8762,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-bay-rum-hair-lotion-without-oil?variant=55897927516425",
             "price": "24.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/bay-rum-hair-lotion-100ml-usb-JPEG.jpg?v=1757180766",
             "options": {
               "Volume": "100ml"
@@ -9037,7 +9037,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/crystal-eye-gel-JPEG.jpg?v=1756552007",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -9057,7 +9057,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-crystal-eye-gel-30ml",
             "price": "20.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/crystal-eye-gel-JPEG.jpg?v=1756552007",
             "options": {}
           }
@@ -9341,7 +9341,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/eau-de-portugal-100ml-usb-JPEG_clipped_rev_1.jpg?v=1757161475",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -9363,7 +9363,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-eau-de-portugal-hair-lotion-without-oil?variant=55897938657545",
             "price": "24.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/eau-de-portugal-100ml-usb-JPEG_clipped_rev_1.jpg?v=1757161475",
             "options": {
               "Volume": "100ml"
@@ -9540,7 +9540,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/exfoliating-cream-50ml-usb-JPEG.jpg?v=1757169724",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -9560,7 +9560,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-exfoliating-cream-50ml",
             "price": "20.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/exfoliating-cream-50ml-usb-JPEG.jpg?v=1757169724",
             "options": {}
           }
@@ -10059,7 +10059,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lavender-shaving-cream-tub-JPEG.jpg?v=1757169701",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -10080,7 +10080,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-lavender-shaving-cream-bowl-150g",
             "price": "25.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lavender-shaving-cream-tub-JPEG.jpg?v=1757169701",
             "options": {}
           }
@@ -10133,7 +10133,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lavender-mahogany-bowlJPEG.jpg?v=1757170933",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -10154,7 +10154,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-lavender-shaving-mahogany-bowl-100g",
             "price": "32.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lavender-mahogany-bowlJPEG.jpg?v=1757170933",
             "options": {}
           }
@@ -10207,7 +10207,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lavender-shave-stick-JPEG.jpg?v=1757170788",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -10228,7 +10228,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-lavender-shaving-stick-40g",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lavender-shave-stick-JPEG.jpg?v=1757170788",
             "options": {}
           }
@@ -10295,7 +10295,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-lavender-water?variant=55897927057673",
             "price": "63.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lavender-water-100ml-USB-800_clipped_rev_1.jpg?v=1757181616",
             "options": {
               "Volume": "100ml"
@@ -10479,7 +10479,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lerinia-hair-oil-100ml-usb-JPEG_clipped_rev_1.jpg?v=1778108408",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -10501,7 +10501,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dr-harris-lerinia-hair-lotion-no-oil?variant=57040551641353",
             "price": "24.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/lerinia-hair-oil-100ml-usb-JPEG_clipped_rev_1.jpg?v=1778108408",
             "options": {
               "Volume": "100ml"
@@ -10976,7 +10976,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/marlborough-bowl-refill-JPEG.jpg?v=1757170904",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -10997,7 +10997,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-marlborough-shaving-soap-refill-100g",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/marlborough-bowl-refill-JPEG.jpg?v=1757170904",
             "options": {}
           }
@@ -11120,7 +11120,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/cucumber-and-roses-100mlusb-JPEG_clipped_rev_1.jpg?v=1757181021",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -11140,7 +11140,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-milk-of-cucumber-and-roses?variant=55897927319817",
             "price": "32.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/cucumber-and-roses-100mlusb-JPEG_clipped_rev_1.jpg?v=1757181021",
             "options": {
               "Volume": "100ml Glass Bottle"
@@ -11559,7 +11559,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/refreshing-toner-sprayusb-JPEG_clipped_rev_1.jpg?v=1757188563",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -11579,7 +11579,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-naturals-refreshing-toner-spray?variant=55897925058825",
             "price": "16.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/refreshing-toner-sprayusb-JPEG_clipped_rev_1.jpg?v=1757188563",
             "options": {
               "Volume": "50ml spray"
@@ -11864,7 +11864,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/sandalwood-aftershave-milkJPEG_clipped_rev_1.jpg?v=1757187238",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -11886,7 +11886,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-sandalwood-aftershave-milk?variant=55897925976329",
             "price": "38.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/sandalwood-aftershave-milkJPEG_clipped_rev_1.jpg?v=1757187238",
             "options": {
               "Volume": "100ml Glass Bottle"
@@ -12468,7 +12468,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/sandalwood-bowl-refill-JPEG_7c5d48a3-3ed7-47df-9fe7-bdfde146ce4b.jpg?v=1781469674",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -12489,7 +12489,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-sandalwood-shaving-soap-refill-100g",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/sandalwood-bowl-refill-JPEG_7c5d48a3-3ed7-47df-9fe7-bdfde146ce4b.jpg?v=1781469674",
             "options": {}
           }
@@ -12577,7 +12577,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-facial-tonic?variant=55897930268937",
             "price": "21.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/skin-tonic-plastic-usb-JPEG_clipped_rev_1.jpg?v=1757170737",
             "options": {
               "Volume": "100ml plastic"
@@ -13583,7 +13583,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/windsor-mahogany-bowl-JPEG.jpg?v=1778106443",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -13604,7 +13604,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dr-harris-windsor-shaving-mahogany-bowl",
             "price": "32.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/windsor-mahogany-bowl-JPEG.jpg?v=1778106443",
             "options": {}
           }
@@ -13620,7 +13620,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/windsor-bowl-refill-JPEG.jpg?v=1778106329",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -13641,7 +13641,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dr-harris-windsor-shaving-soap-refill-100g",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/windsor-bowl-refill-JPEG.jpg?v=1778106329",
             "options": {}
           }
@@ -18512,7 +18512,7 @@
         "brand": "Floris London",
         "vendor": "Floris London",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/floris-elite-shaving-bowl-and-soap-100g-front.jpg?v=1752608107",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -18533,7 +18533,7 @@
             "url": "https://www.malegroomingsupplies.com/products/floris-elite-shaving-soap-wooden-bowl-100g",
             "price": "45.00 GBP",
             "sale_price": "39.95 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/floris-elite-shaving-bowl-and-soap-100g-front.jpg?v=1752608107",
             "options": {}
           }
@@ -19865,7 +19865,7 @@
         "price": "£119.95",
         "brand": "Henson Shaving",
         "vendor": "Henson Shaving",
-        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/HensonBoxSet1_clipped_rev_1.jpg?v=1734179700",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/1_61P7FOCyazL_desktop.jpg?v=1797351455",
         "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
@@ -19889,7 +19889,7 @@
             "price": "119.95 GBP",
             "sale_price": null,
             "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/HensonBoxSet1_clipped_rev_1.jpg?v=1734179700",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/1_61P7FOCyazL_desktop.jpg?v=1797351455",
             "options": {}
           }
         ]
@@ -27264,7 +27264,7 @@
         "brand": "Morgan's",
         "vendor": "Morgan's",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Texture-Clay-75ml-510x510.jpg?v=1748634345",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -27285,7 +27285,7 @@
             "url": "https://www.malegroomingsupplies.com/products/morgans-styling-texture-clay?variant=55572086456585",
             "price": "8.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Texture-Clay-75ml-510x510.jpg?v=1748634345",
             "options": {
               "Size": "75ml Tin"
@@ -37489,7 +37489,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/1470_clipped_rev_1.jpg?v=1788527379",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -37510,7 +37510,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-hereditas-1470-best-boar-beech",
             "price": "9.55 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/1470_clipped_rev_1.jpg?v=1788527379",
             "options": {}
           }
@@ -39800,7 +39800,7 @@
             "url": "https://www.malegroomingsupplies.com/products/simpsons-berkeley-46-shaving-brush?variant=56363188912393",
             "price": "48.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Simpsons_Berkeley_46_-_Best.png?v=1788539140",
             "options": {
               "Brush Type": "Best Badger"
@@ -48278,7 +48278,7 @@
         "brand": "The Scottish Fine Soaps Company",
         "vendor": "The Scottish Fine Soaps Company",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30003_MGThistle_EDT_100ml_clipped_rev_1.jpg?v=1791574818",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -48300,7 +48300,7 @@
             "url": "https://www.malegroomingsupplies.com/products/thistle-black-pepper-eau-de-toilette-100ml",
             "price": "33.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/S30003_MGThistle_EDT_100ml_clipped_rev_1.jpg?v=1791574818",
             "options": {}
           }
