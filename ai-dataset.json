@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-16",
-    "generated_at": "2026-12-16T13:15:12+00:00",
+    "last_updated": "2026-12-17",
+    "generated_at": "2026-12-17T08:08:33+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -2588,7 +2588,7 @@
         "brand": "Captain Fawcett",
         "vendor": "Captain Fawcett",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Captain_Fawcett_Post_Shave_Balm_Low_Res-0008_clipped_rev_1.jpg?v=1751363965",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -2609,7 +2609,7 @@
             "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-post-shave-balm-125ml",
             "price": "23.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Captain_Fawcett_Post_Shave_Balm_Low_Res-0008_clipped_rev_1.jpg?v=1751363965",
             "options": {}
           }
@@ -20727,7 +20727,7 @@
             "url": "https://www.malegroomingsupplies.com/products/martin-de-candre-fougere-shaving-soap?variant=56700305801481",
             "price": "34.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/MDC_Fougere_50_clipped_rev_1.jpg?v=1766858518",
             "options": {
               "Size": "50g Travel Size"
@@ -36600,7 +36600,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/0030Black_clipped_rev_1.jpg?v=1744055225",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -36621,7 +36621,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-0030-brush-razor-stand-black",
             "price": "7.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/0030Black_clipped_rev_1.jpg?v=1744055225",
             "options": {}
           }
