@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-18",
-    "generated_at": "2026-12-18T07:51:18+00:00",
+    "last_updated": "2026-12-19",
+    "generated_at": "2026-12-19T07:32:35+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -25166,7 +25166,7 @@
         "brand": "Mitchell's Original",
         "vendor": "Mitchell's Original",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Orig_bath_shower_150ml_clipped_rev_1.jpg?v=1733059573",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -25186,7 +25186,7 @@
             "url": "https://www.malegroomingsupplies.com/products/mitchells-original-bath-showel-gel?variant=48780336398601",
             "price": "3.75 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Orig_bath_shower_150ml_clipped_rev_1.jpg?v=1733059573",
             "options": {
               "Size": "Standard Size 150ml/5fl.oz (Single)"
@@ -43254,7 +43254,7 @@
         "brand": "Tatara",
         "vendor": "Tatara",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Finest-Badger-Matte.jpg?v=1796496552",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -43276,7 +43276,7 @@
             "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-finest-badger-shaving-brush?variant=57617748689161",
             "price": "123.95 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Finest-Badger-Matte.jpg?v=1796496552",
             "options": {
               "Finish": "Matte"
