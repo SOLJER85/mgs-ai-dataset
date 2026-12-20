@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-19",
-    "generated_at": "2026-12-19T07:32:35+00:00",
+    "last_updated": "2026-12-20",
+    "generated_at": "2026-12-20T07:42:47+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -3863,7 +3863,6 @@
         "product_type": "Shaving Cream, Gels & Soaps",
         "collections": [
           "Men's Shaving Creams",
-          "New Additions",
           "Castle Forbes",
           "Shaving Essentials",
           "Shaving Preparations"
@@ -8074,7 +8073,6 @@
         "shipping": "Calculated at checkout",
         "product_type": "Hand Soap & Wash",
         "collections": [
-          "New Additions",
           "Hair & Body",
           "Gift Sets",
           "D.R. Harris",
@@ -12219,7 +12217,6 @@
         "shipping": "Calculated at checkout",
         "product_type": "Hand Soap & Wash",
         "collections": [
-          "New Additions",
           "Hair & Body",
           "Gift Sets",
           "D.R. Harris",
@@ -13335,7 +13332,6 @@
         "shipping": "Calculated at checkout",
         "product_type": "Hand Soap & Wash",
         "collections": [
-          "New Additions",
           "Hair & Body",
           "Gift Sets",
           "D.R. Harris",
@@ -23787,7 +23783,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-futur-4-piece-polished-chrome-shaving-set-751-001-127764.jpg?v=1722957335",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -23811,7 +23807,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-futur-4-piece-polished-chrome-shaving-set-751-001",
             "price": "229.70 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-futur-4-piece-polished-chrome-shaving-set-751-001-127764.jpg?v=1722957335",
             "options": {}
           }
@@ -26327,7 +26323,6 @@
         "shipping": "Calculated at checkout",
         "product_type": "Hair Styling",
         "collections": [
-          "New Additions",
           "Hair & Body",
           "Morgan's",
           "Hair Styling Products",
@@ -26402,7 +26397,6 @@
         "shipping": "Calculated at checkout",
         "product_type": "Face",
         "collections": [
-          "New Additions",
           "Hair & Body",
           "Morgan's",
           "Face & Skin Care",
@@ -26441,7 +26435,6 @@
         "shipping": "Calculated at checkout",
         "product_type": "Face",
         "collections": [
-          "New Additions",
           "Hair & Body",
           "Morgan's",
           "Face & Skin Care",
@@ -26481,7 +26474,6 @@
         "product_type": "Post Shave",
         "collections": [
           "Post-Shave",
-          "New Additions",
           "Morgan's",
           "Shaving Essentials",
           "Shaving Preparations",
@@ -26976,7 +26968,6 @@
         "shipping": "Calculated at checkout",
         "product_type": "Hair Styling",
         "collections": [
-          "New Additions",
           "Hair & Body",
           "Morgan's",
           "Hair Styling Products",
@@ -27014,7 +27005,6 @@
         "shipping": "Calculated at checkout",
         "product_type": "Hair Styling",
         "collections": [
-          "New Additions",
           "Hair & Body",
           "Morgan's",
           "Hair Styling Products",
@@ -39982,7 +39972,7 @@
             "url": "https://www.malegroomingsupplies.com/products/simpsons-chubby-best-or-super-silvertip-badger-shaving-brush?variant=56363188388105",
             "price": "165.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/CH2-Best-Front.png?v=1788539148",
             "options": {
               "Size & Brush Type": "Chubby Best 95mm - CH2 Best"
@@ -49469,7 +49459,7 @@
         "brand": "Wibergs",
         "vendor": "Wibergs",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/300ML_clipped_rev_1.jpg?v=1737317745",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -49489,7 +49479,7 @@
             "url": "https://www.malegroomingsupplies.com/products/wibergs-pine-bath-essence-250ml?variant=48854911648009",
             "price": "15.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/300ML_clipped_rev_1.jpg?v=1737317745",
             "options": {
               "Size": "300ml"
