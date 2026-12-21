@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-20",
-    "generated_at": "2026-12-20T07:42:47+00:00",
+    "last_updated": "2026-12-21",
+    "generated_at": "2026-12-21T08:31:29+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -2464,7 +2464,7 @@
         "brand": "Captain Fawcett",
         "vendor": "Captain Fawcett",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/NebulaEDP2mlSample-4959.jpg?v=1751363963",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -2485,7 +2485,7 @@
             "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-nebula-eau-de-parfum-50ml?variant=55815789609225",
             "price": "3.50 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/NebulaEDP2mlSample-4959.jpg?v=1751363963",
             "options": {
               "Size": "2ml Sample"
@@ -3389,7 +3389,7 @@
             "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-triumphant-eau-de-parfum-50ml?variant=55815794589961",
             "price": "3.50 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/TriumphantParfumSample_clipped_rev_1.jpg?v=1751800460",
             "options": {
               "Quantity": "2ml Sample"
@@ -10532,7 +10532,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/p-829-52-02.jpg?v=1757191997",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -10551,7 +10551,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-lip-balm-tub-75g",
             "price": "6.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/p-829-52-02.jpg?v=1757191997",
             "options": {}
           }
@@ -26317,7 +26317,7 @@
         "brand": "Morgan's",
         "vendor": "Morgan's",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/120ml-Grey-Away_clipped_rev_1.jpg?v=1781465539",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -26338,7 +26338,7 @@
             "url": "https://www.malegroomingsupplies.com/products/morgans-grey-away-liquid-colour-restorer-120ml",
             "price": "8.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/120ml-Grey-Away_clipped_rev_1.jpg?v=1781465539",
             "options": {}
           }
@@ -31663,7 +31663,7 @@
         "brand": "Parker",
         "vendor": "Parker",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-black-mango-wood-shaving-soap-bowl-male-grooming-supplies-685938.jpg?v=1722956644",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -31686,7 +31686,7 @@
             "url": "https://www.malegroomingsupplies.com/products/parker-black-mango-wood-shaving-soap-bowl",
             "price": "11.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-black-mango-wood-shaving-soap-bowl-male-grooming-supplies-685938.jpg?v=1722956644",
             "options": {}
           }
