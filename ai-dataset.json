@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-21",
-    "generated_at": "2026-12-21T08:31:29+00:00",
+    "last_updated": "2026-12-22",
+    "generated_at": "2026-12-22T08:34:07+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -10528,11 +10528,11 @@
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Skin Care > Lip Balms & Treatments > Lip Balms",
         "description": "The D.R. Harris Lip Balm Tub offers soothing, hydrating relief for dry or chapped lips. Formulated with cocoa butter and menthol, it works to moisturise, protect, and cool the lips, leaving them feeling soft, nourished, and refreshed. Its compact 7.5g tub makes it a perfect travel companion, easy to carry and apply whenever needed. Suitable for all skin types. For the tube format, pair it with D.R. Harris Lip Balm Tube 15g, or browse D.R. Harris. Key Features: Hydrating balm for dry, chapped lips Contains cocoa butter for softness Menthol adds a soothing, cooling sensation Compact tub for easy, on-the-go use Suitable for all skin types Specifications: Size: 7.5g Format: Tub Fragrance: Subtle menthol aroma Made In: United Kingdom",
         "url": "https://www.malegroomingsupplies.com/products/d-r-harris-lip-balm-tub-75g",
-        "price": "£6.95",
+        "price": "£8.00",
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/p-829-52-02.jpg?v=1757191997",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -10549,9 +10549,9 @@
             "mpn": null,
             "title": "D.R. Harris Lip Balm Tub 7.5g",
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-lip-balm-tub-75g",
-            "price": "6.95 GBP",
+            "price": "8.00 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/p-829-52-02.jpg?v=1757191997",
             "options": {}
           }
@@ -22867,7 +22867,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_4006001_front_x_clipped_rev_1.jpg?v=1784924812",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -22890,7 +22890,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-4006-razor-stand-bright-chrome",
             "price": "30.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_4006001_front_x_clipped_rev_1.jpg?v=1784924812",
             "options": {}
           }
@@ -39150,7 +39150,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/TorC5TFJB_clipped_rev_1.jpg?v=1788527312",
-        "availability": "out_of_stock",
+        "availability": "in_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -39171,7 +39171,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-torga-c5-finest-badger-jet-black",
             "price": "72.50 GBP",
             "sale_price": null,
-            "availability": "out_of_stock",
+            "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/TorC5TFJB_clipped_rev_1.jpg?v=1788527312",
             "options": {}
           }
@@ -44815,7 +44815,7 @@
         "brand": "Taylor of Old Bond Street",
         "vendor": "Taylor of Old Bond Street",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/J08246-Moustache-Wax-15ml-Tube-1200x1200px_2048x_ba28e305-6fd4-4e5c-b273-dcb45a8e1188.jpg?v=1743450890",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -44835,7 +44835,7 @@
             "url": "https://www.malegroomingsupplies.com/products/taylor-of-old-bond-street-moustache-wax-15ml-tube",
             "price": "5.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/J08246-Moustache-Wax-15ml-Tube-1200x1200px_2048x_ba28e305-6fd4-4e5c-b273-dcb45a8e1188.jpg?v=1743450890",
             "options": {}
           }
