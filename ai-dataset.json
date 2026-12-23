@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-22",
-    "generated_at": "2026-12-22T08:34:07+00:00",
+    "last_updated": "2026-12-23",
+    "generated_at": "2026-12-23T08:26:08+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -1112,6 +1112,43 @@
         ]
       },
       {
+        "name": "Captain Fawcett Scapicchio 110g Shaving Soap Refill Only",
+        "category": "Shaving Cream, Gels & Soaps > Shaving Soap",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Creams",
+        "description": "Captain Fawcett's Scapicchio Fig, Olive and Bay Rum Shaving Soap Refill is a 110g shaving soap refill for the matching wooden bowl. The bowl is not included with the refill. The soap has a fig, olive and West Indian Bay Rum fragrance profile. Use with a damp shaving brush, loading the brush from the soap before building lather on the face or in a shaving bowl. For related wet shaving products, browse shaving soap, compare shaving brushes, or see the Captain Fawcett range. Key Features Soap refill: Designed for the matching Captain Fawcett wooden bowl. Brush lather: Use with a shaving brush for best results. Fig, olive and Bay Rum scent: Warm aromatic fragrance profile. Refill only: Wooden bowl is not included. Specifications Size: 110g Format: Shaving soap refill Fragrance: Fig, olive and Bay Rum Made In: England For help choosing between soap and cream formats, read our shaving cream and soap guide.",
+        "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-scapicchio-shaving-soap-refill",
+        "price": "£19.00",
+        "brand": "Captain Fawcett",
+        "vendor": "Captain Fawcett",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/www.captainfawcett.com_-2412_clipped_rev_1.jpg?v=1751992737",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Shaving Cream, Gels & Soaps",
+        "collections": [
+          "Shaving Soap",
+          "Captain Fawcett",
+          "Shaving Essentials",
+          "Shaving Preparations"
+        ],
+        "variants": [
+          {
+            "id": "55815788101897",
+            "sku": "5554",
+            "gtin": "5060338441536",
+            "mpn": null,
+            "title": "Captain Fawcett Scapicchio 110g Shaving Soap Refill Only",
+            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-scapicchio-shaving-soap-refill",
+            "price": "19.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/www.captainfawcett.com_-2412_clipped_rev_1.jpg?v=1751992737",
+            "options": {}
+          }
+        ]
+      },
+      {
         "name": "Captain Fawcett's Alessandro Manfredini Eau De Parfum 50ml",
         "category": "Fragrances > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Perfumes & Colognes > Eaux de Parfum",
@@ -1166,7 +1203,7 @@
         ]
       },
       {
-        "name": "Captain Fawcett's Barberism Eau De Parfum 50ml",
+        "name": "Captain Fawcett's Barberism Eau de Parfum",
         "category": "Fragrances > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Perfumes & Colognes > Eaux de Parfum",
         "description": "Captain Fawcett Barberism is an Eau de Parfum developed with barber Sid Sottung. Lime and orange introduce the fragrance, followed by rose and galbanum, with cedarwood, patchouli and musk in the base. It is a citrus, floral and woody scent choice, rather than a beard oil or aftershave lotion. Choose between the 50ml atomiser bottle and the 2ml sample using the size selector. The sample is useful when you want to try the fragrance on your own skin before choosing the larger bottle; it is not a 50ml miniature. Apply a small amount and give the scent time to develop before deciding whether it suits you. The first citrus impression is only part of the fragrance, so consider the later woody notes as well as the opening. For related Captain Fawcett options, compare Captain Fawcett's Maharajah Eau de Parfum 50ml with Captain Fawcett's Alessandro Manfredini Eau De Parfum 50ml, or browse the Hair & Body collection. Key Features: Top notes: Lime and Orange Heart notes: Rose and Galbanum Base notes: Cedarwood, Patchouli, and Musk Inspired by Sid Sottung’s New York barbershop heritage Separate 50ml bottle or 2ml sample; not a two-piece set Specifications: Sizes: 50ml atomiser bottle or 2ml sample, selected separately 50ml format: glass flask-style bottle with atomiser Handmade in small batches Important Shipping Information:We can ship hazardous items like Eau de Parfum worldwide using courier services for a small surcharge. To make it worthwhile, consider adding other items to your order. Contact us for details. How to Apply:Spray onto pulse points such as wrists, neck, and chest then allow the fragrance to develop before applying more.",
@@ -1192,7 +1229,7 @@
             "sku": "4447",
             "gtin": "5060338441444",
             "mpn": null,
-            "title": "Captain Fawcett's Barberism Eau De Parfum 50ml - 50ml",
+            "title": "Captain Fawcett's Barberism Eau de Parfum - 50ml",
             "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-barberism-eau-de-parfum-50ml?variant=55815789707529",
             "price": "80.00 GBP",
             "sale_price": null,
@@ -1207,7 +1244,7 @@
             "sku": "4503",
             "gtin": "5060338441833",
             "mpn": null,
-            "title": "Captain Fawcett's Barberism Eau De Parfum 50ml - 2ml Sample",
+            "title": "Captain Fawcett's Barberism Eau de Parfum - 2ml Sample",
             "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-barberism-eau-de-parfum-50ml?variant=55815789773065",
             "price": "3.50 GBP",
             "sale_price": null,
@@ -1600,60 +1637,6 @@
             "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/CF_Pomade_Classic-2904.jpg?v=1751977038",
             "options": {}
-          }
-        ]
-      },
-      {
-        "name": "Captain Fawcett's Eau de Parfum Original 50ml",
-        "category": "Fragrances > Hair & Body",
-        "product_category": "Health & Beauty > Personal Care > Cosmetics > Perfumes & Colognes > Eaux de Parfum",
-        "description": "Captain Fawcett Original is an eau de parfum with a citrus opening, spicy middle and woody base. Choose the 50ml atomiser bottle or the separate 2ml sample in the options; selecting a sample does not include the full-size bottle. Original is the CF.8836 fragrance, not one of the later Signature Series scents. Bergamot and mandarin lead into cardamom and coriander, with vanilla, sandalwood and moss beneath. These describe its scent character rather than a promise of fixed strength or all-day wear. This is a fragrance spray, not a post-shave moisturiser. The 2ml option gives a smaller way to try the scent before choosing a full bottle. Check the selected option and label before ordering. For related Captain Fawcett options, compare Captain Fawcett's Alessandro Manfredini Eau De Parfum 50ml with Captain Fawcett's Barberism Eau De Parfum 50ml, or browse the Hair & Body collection. Key Features: Classic fougère fragrance with a modern twist Top notes: Bergamot and mandarin Mid notes: Cardamom and coriander Base notes: Vanilla, sandalwood, and moss Presented in a glass flask bottle with atomiser Specifications: Sizes: 50ml bottle or 2ml sample, selected separately Made in England Available in a 2ml sample size Important Shipping Information:We can ship hazardous items like Eau de Parfum worldwide via courier services, subject to a surcharge. To make the most of this, consider adding other items to your order to spread the shipping cost. Contact us for details. How to Apply:Spray lightly onto pulse points such as wrists, neck and chest, allowing the fragrance to develop.",
-        "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-eau-de-parfum-original-50ml",
-        "price": "£80.00",
-        "brand": "Captain Fawcett",
-        "vendor": "Captain Fawcett",
-        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Captain_Fawcett_EDP_Black_Cap_low_res-1_clipped_rev_1.jpg?v=1751363964",
-        "availability": "in_stock",
-        "condition": "new",
-        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
-        "shipping": "Calculated at checkout",
-        "product_type": "Fragrances",
-        "collections": [
-          "Hair & Body",
-          "Captain Fawcett",
-          "Fragrances",
-          "Men's Eau de Parfum"
-        ],
-        "variants": [
-          {
-            "id": "55815789936905",
-            "sku": "4444",
-            "gtin": "5060338440003",
-            "mpn": null,
-            "title": "Captain Fawcett's Eau de Parfum Original 50ml - Single",
-            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-eau-de-parfum-original-50ml?variant=55815789936905",
-            "price": "80.00 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Captain_Fawcett_EDP_Black_Cap_low_res-1_clipped_rev_1.jpg?v=1751363964",
-            "options": {
-              "Quantity": "Single"
-            }
-          },
-          {
-            "id": "55815790002441",
-            "sku": "4500",
-            "gtin": "5060338441857",
-            "mpn": null,
-            "title": "Captain Fawcett's Eau de Parfum Original 50ml - 2ml Sample",
-            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-eau-de-parfum-original-50ml?variant=55815790002441",
-            "price": "3.50 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/CaptainFawcettParfumSample_clipped_rev_1.jpg?v=1751908081",
-            "options": {
-              "Quantity": "2ml Sample"
-            }
           }
         ]
       },
@@ -2545,6 +2528,60 @@
         ]
       },
       {
+        "name": "Captain Fawcett's Original Eau de Parfum",
+        "category": "Fragrances > Hair & Body",
+        "product_category": "Health & Beauty > Personal Care > Cosmetics > Perfumes & Colognes > Eaux de Parfum",
+        "description": "Captain Fawcett Original is an eau de parfum with a citrus opening, spicy middle and woody base. Choose the 50ml atomiser bottle or the separate 2ml sample in the options; selecting a sample does not include the full-size bottle. Original is the CF.8836 fragrance, not one of the later Signature Series scents. Bergamot and mandarin lead into cardamom and coriander, with vanilla, sandalwood and moss beneath. These describe its scent character rather than a promise of fixed strength or all-day wear. This is a fragrance spray, not a post-shave moisturiser. The 2ml option gives a smaller way to try the scent before choosing a full bottle. Check the selected option and label before ordering. For related Captain Fawcett options, compare Captain Fawcett's Alessandro Manfredini Eau De Parfum 50ml with Captain Fawcett's Barberism Eau De Parfum 50ml, or browse the Hair & Body collection. Key Features: Classic fougère fragrance with a modern twist Top notes: Bergamot and mandarin Mid notes: Cardamom and coriander Base notes: Vanilla, sandalwood, and moss Presented in a glass flask bottle with atomiser Specifications: Sizes: 50ml bottle or 2ml sample, selected separately Made in England Available in a 2ml sample size Important Shipping Information:We can ship hazardous items like Eau de Parfum worldwide via courier services, subject to a surcharge. To make the most of this, consider adding other items to your order to spread the shipping cost. Contact us for details. How to Apply:Spray lightly onto pulse points such as wrists, neck and chest, allowing the fragrance to develop.",
+        "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-eau-de-parfum-original-50ml",
+        "price": "£80.00",
+        "brand": "Captain Fawcett",
+        "vendor": "Captain Fawcett",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Captain_Fawcett_EDP_Black_Cap_low_res-1_clipped_rev_1.jpg?v=1751363964",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Fragrances",
+        "collections": [
+          "Hair & Body",
+          "Captain Fawcett",
+          "Fragrances",
+          "Men's Eau de Parfum"
+        ],
+        "variants": [
+          {
+            "id": "55815789936905",
+            "sku": "4444",
+            "gtin": "5060338440003",
+            "mpn": null,
+            "title": "Captain Fawcett's Original Eau de Parfum - Single",
+            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-eau-de-parfum-original-50ml?variant=55815789936905",
+            "price": "80.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Captain_Fawcett_EDP_Black_Cap_low_res-1_clipped_rev_1.jpg?v=1751363964",
+            "options": {
+              "Quantity": "Single"
+            }
+          },
+          {
+            "id": "55815790002441",
+            "sku": "4500",
+            "gtin": "5060338441857",
+            "mpn": null,
+            "title": "Captain Fawcett's Original Eau de Parfum - 2ml Sample",
+            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-eau-de-parfum-original-50ml?variant=55815790002441",
+            "price": "3.50 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/CaptainFawcettParfumSample_clipped_rev_1.jpg?v=1751908081",
+            "options": {
+              "Quantity": "2ml Sample"
+            }
+          }
+        ]
+      },
+      {
         "name": "Captain Fawcett's Playing Cards",
         "category": "Brand Merchandise > Captain Fawcett",
         "product_category": "Toys & Games > Games > Card Games",
@@ -3007,43 +3044,6 @@
             "sale_price": null,
             "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/CF_Scapicchio_Shaving_Soap-8284-low-res.jpg?v=1751818406",
-            "options": {}
-          }
-        ]
-      },
-      {
-        "name": "Captain Fawcett's Scapicchio's Fig, Olive and Bay Rum Shaving Soap Refill 110g",
-        "category": "Shaving Cream, Gels & Soaps > Shaving Soap",
-        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Shaving Creams",
-        "description": "Captain Fawcett's Scapicchio Fig, Olive and Bay Rum Shaving Soap Refill is a 110g shaving soap refill for the matching wooden bowl. The bowl is not included with the refill. The soap has a fig, olive and West Indian Bay Rum fragrance profile. Use with a damp shaving brush, loading the brush from the soap before building lather on the face or in a shaving bowl. For related wet shaving products, browse shaving soap, compare shaving brushes, or see the Captain Fawcett range. Key Features Soap refill: Designed for the matching Captain Fawcett wooden bowl. Brush lather: Use with a shaving brush for best results. Fig, olive and Bay Rum scent: Warm aromatic fragrance profile. Refill only: Wooden bowl is not included. Specifications Size: 110g Format: Shaving soap refill Fragrance: Fig, olive and Bay Rum Made In: England For help choosing between soap and cream formats, read our shaving cream and soap guide.",
-        "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-scapicchio-shaving-soap-refill",
-        "price": "£19.00",
-        "brand": "Captain Fawcett",
-        "vendor": "Captain Fawcett",
-        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/www.captainfawcett.com_-2412_clipped_rev_1.jpg?v=1751992737",
-        "availability": "in_stock",
-        "condition": "new",
-        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
-        "shipping": "Calculated at checkout",
-        "product_type": "Shaving Cream, Gels & Soaps",
-        "collections": [
-          "Shaving Soap",
-          "Captain Fawcett",
-          "Shaving Essentials",
-          "Shaving Preparations"
-        ],
-        "variants": [
-          {
-            "id": "55815788101897",
-            "sku": "5554",
-            "gtin": "5060338441536",
-            "mpn": null,
-            "title": "Captain Fawcett's Scapicchio's Fig, Olive and Bay Rum Shaving Soap Refill 110g",
-            "url": "https://www.malegroomingsupplies.com/products/captain-fawcett-scapicchio-shaving-soap-refill",
-            "price": "19.00 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/www.captainfawcett.com_-2412_clipped_rev_1.jpg?v=1751992737",
             "options": {}
           }
         ]
@@ -12065,7 +12065,7 @@
         ]
       },
       {
-        "name": "D.R. Harris Sandalwood Bath Soap 3 Pack",
+        "name": "D.R. Harris Sandalwood Bath Soap 150g - Pack of 3",
         "category": "Bath Soap and Shower Gels > Hair & Body",
         "product_category": "Health & Beauty > Personal Care > Cosmetics > Bath & Body > Bar Soap",
         "description": "A luxurious set of three triple-milled bath soaps, each offering a rich, long-lasting lather without the drying effects of ordinary soap bars. Scented with Sandalwood, a classic gentleman’s fragrance featuring exotic and spicy notes of eucalyptus, bergamot, camphor, clove, and vetiver, all extracted from natural oils. Made in the UK using traditional methods, these 150g soaps are perfect for daily use or as an elegant gift set. For related D.R. Harris options, compare D.R. Harris Arlington Soap-On-A-Rope 200g with D.R. Harris Lavender Bath Oil, or browse the Hair & Body collection. For the same scent, pair it with D.R. Harris Sandalwood Head to Toe Wash. Key Features Set of three 150g Sandalwood bath soaps Triple-milled for a dense, luxurious lather Exotic and spicy scent with natural essential oils Gentle on the skin and long-lasting Specifications Size: 3 x 150g bath soaps Packaging: Boxed set with D.R. Harris branding Skin Type: Suitable for all skin types Made in: United Kingdom",
@@ -12092,7 +12092,7 @@
             "sku": "80032",
             "gtin": "5060242620225",
             "mpn": null,
-            "title": "D.R. Harris Sandalwood Bath Soap 3 Pack",
+            "title": "D.R. Harris Sandalwood Bath Soap 150g - Pack of 3",
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-sandalwood-bath-soap-3-pack",
             "price": "41.00 GBP",
             "sale_price": null,
@@ -16107,6 +16107,44 @@
         ]
       },
       {
+        "name": "DOVO Prima Silver Steel Ebony Straight Razor 5/8\"",
+        "category": "Straight Razors > DOVO Solingen Straight Razors & Shavettes",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "The DOVO Prima Silver Steel Straight Razor pairs an ornamented 5/8-inch carbon steel blade with a black ebony handle. Its gold decoration and polished natural wood give the model a classic finish. The full hollow blade has a round point and ribbing on both sides of the tang. This is a permanent-edge razor for a shaving routine that includes stropping. Key Features Decorated blade provides the Prima range’s distinctive detailing. Ebony scales offer a dark natural handle. Double-sided tang ribbing supports controlled handling. Specifications Reference: 12581084 Blade: 5/8-inch carbon steel 1.2210 Grind: Full hollow Point: Round Handle: Black ebony Decoration: 24-carat gold Dimensions: 16 × 2.3 × 1cm Keep the blade dry after shaving and protect it with suitable oil before putting it away for longer periods.For related Dovo options, compare Dovo 5/8 Red Violetwood Straight Razor – Prima Klang Carbon Steel with Dovo 6/8\" Encina Straight Razor – Spanish Oak Handle & Carbon Steel Blade, or browse the DOVO Solingen collection.",
+        "url": "https://www.malegroomingsupplies.com/products/dovo-5-8-silver-steel-straight-razor-4580",
+        "price": "£175.00",
+        "brand": "Dovo",
+        "vendor": "Dovo",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-prima-silver-steel-straight-razor-58-344020.jpg?v=1723066528",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Straight Razors",
+        "collections": [
+          "DOVO Solingen Straight Razors & Shavettes",
+          "Safety Razors, Straight Razors & Shavettes",
+          "Straight Razors, Cut Throat Razors & Shavettes",
+          "New Additions",
+          "Shaving Essentials"
+        ],
+        "variants": [
+          {
+            "id": "48236305023241",
+            "sku": "12581084",
+            "gtin": "4045284007037",
+            "mpn": null,
+            "title": "DOVO Prima Silver Steel Ebony Straight Razor 5/8\"",
+            "url": "https://www.malegroomingsupplies.com/products/dovo-5-8-silver-steel-straight-razor-4580",
+            "price": "175.00 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-prima-silver-steel-straight-razor-58-344020.jpg?v=1723066528",
+            "options": {}
+          }
+        ]
+      },
+      {
         "name": "DOVO Prima Silver Steel Horn Straight Razor 5/8\"",
         "category": "Straight Razors > DOVO Solingen Straight Razors & Shavettes",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
@@ -16140,44 +16178,6 @@
             "sale_price": null,
             "availability": "in_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/12581194_prima_horn_00_6fc5697b-297b-403b-8cf5-e894212e5f43.jpg?v=1736370815",
-            "options": {}
-          }
-        ]
-      },
-      {
-        "name": "DOVO Prima Silver Steel Straight Razor 5/8\"",
-        "category": "Straight Razors > DOVO Solingen Straight Razors & Shavettes",
-        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
-        "description": "The DOVO Prima Silver Steel Straight Razor pairs an ornamented 5/8-inch carbon steel blade with a black ebony handle. Its gold decoration and polished natural wood give the model a classic finish. The full hollow blade has a round point and ribbing on both sides of the tang. This is a permanent-edge razor for a shaving routine that includes stropping. Key Features Decorated blade provides the Prima range’s distinctive detailing. Ebony scales offer a dark natural handle. Double-sided tang ribbing supports controlled handling. Specifications Reference: 12581084 Blade: 5/8-inch carbon steel 1.2210 Grind: Full hollow Point: Round Handle: Black ebony Decoration: 24-carat gold Dimensions: 16 × 2.3 × 1cm Keep the blade dry after shaving and protect it with suitable oil before putting it away for longer periods.For related Dovo options, compare Dovo 5/8 Red Violetwood Straight Razor – Prima Klang Carbon Steel with Dovo 6/8\" Encina Straight Razor – Spanish Oak Handle & Carbon Steel Blade, or browse the DOVO Solingen collection.",
-        "url": "https://www.malegroomingsupplies.com/products/dovo-5-8-silver-steel-straight-razor-4580",
-        "price": "£175.00",
-        "brand": "Dovo",
-        "vendor": "Dovo",
-        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-prima-silver-steel-straight-razor-58-344020.jpg?v=1723066528",
-        "availability": "in_stock",
-        "condition": "new",
-        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
-        "shipping": "Calculated at checkout",
-        "product_type": "Straight Razors",
-        "collections": [
-          "DOVO Solingen Straight Razors & Shavettes",
-          "Safety Razors, Straight Razors & Shavettes",
-          "Straight Razors, Cut Throat Razors & Shavettes",
-          "New Additions",
-          "Shaving Essentials"
-        ],
-        "variants": [
-          {
-            "id": "48236305023241",
-            "sku": "12581084",
-            "gtin": "4045284007037",
-            "mpn": null,
-            "title": "DOVO Prima Silver Steel Straight Razor 5/8\"",
-            "url": "https://www.malegroomingsupplies.com/products/dovo-5-8-silver-steel-straight-razor-4580",
-            "price": "175.00 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-prima-silver-steel-straight-razor-58-344020.jpg?v=1723066528",
             "options": {}
           }
         ]
@@ -19542,6 +19542,90 @@
             "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/giesen-forsthoff-straight-razor-case-520826.jpg?v=1729090779",
             "options": {}
+          }
+        ]
+      },
+      {
+        "name": "Giesen & Forsthoff Strop Paste - Single Colour",
+        "category": "Strops, Pastes & Honing Stones > Giesen & Forsthoff",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "Strop Paste is used to maintain leather or canvas strops and to support straight razor edge refinement. The pastes are colour-coded for different stropping and maintenance jobs. Choosing the Paste Colour Start with the job rather than the colour of the razor. Yellow (156) is listed for strop maintenance; white (159) is the option for the fabric side. Green (157) and red (158) are the honing choices, with green described by G&F as having the stronger effect and red the medium effect. Maintenance paste and honing paste do different jobs. If you are caring for the strop itself, do not select green or red simply because you want a cleaner leather surface. If you are choosing a honing paste, check the strop maker's instructions for the surface you plan to use. These pastes are for the strop, not for applying to the razor during shaving. For related options, browse strops, pastes and honing stones, see Giesen & Forsthoff, or compare Red & Black Strop Paste. Key Features Strop maintenance: Helps care for leather or canvas strops. Colour-coded options: Different paste colours for different uses. Honing support: Green and red pastes support edge refinement. Canvas strop care: White paste is used for canvas strops. Specifications Product Type: Strop paste Available Colours: Yellow, green, red and white Use: Strop maintenance and straight razor edge refinement Suitable For: Leather or canvas strops depending on paste selected",
+        "url": "https://www.malegroomingsupplies.com/products/strop-paste",
+        "price": "£6.40",
+        "brand": "Giesen & Forsthoff",
+        "vendor": "Giesen & Forsthoff",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Strops, Pastes & Honing Stones",
+        "collections": [
+          "Giesen & Forsthoff",
+          "Strops, Pastes & Honing Stones",
+          "Shaving Essentials",
+          "Shaving Sets & Accessories"
+        ],
+        "variants": [
+          {
+            "id": "48255567102217",
+            "sku": "156",
+            "gtin": "4007445060930",
+            "mpn": null,
+            "title": "Giesen & Forsthoff Strop Paste - Single Colour - Yellow",
+            "url": "https://www.malegroomingsupplies.com/products/strop-paste?variant=48255567102217",
+            "price": "6.40 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
+            "options": {
+              "Colour": "Yellow"
+            }
+          },
+          {
+            "id": "48255567134985",
+            "sku": "157",
+            "gtin": "4007445060947",
+            "mpn": null,
+            "title": "Giesen & Forsthoff Strop Paste - Single Colour - Green",
+            "url": "https://www.malegroomingsupplies.com/products/strop-paste?variant=48255567134985",
+            "price": "6.40 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
+            "options": {
+              "Colour": "Green"
+            }
+          },
+          {
+            "id": "48255567167753",
+            "sku": "158",
+            "gtin": "4007445060954",
+            "mpn": null,
+            "title": "Giesen & Forsthoff Strop Paste - Single Colour - Red",
+            "url": "https://www.malegroomingsupplies.com/products/strop-paste?variant=48255567167753",
+            "price": "6.40 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
+            "options": {
+              "Colour": "Red"
+            }
+          },
+          {
+            "id": "48255567200521",
+            "sku": "159",
+            "gtin": "4007445060961",
+            "mpn": null,
+            "title": "Giesen & Forsthoff Strop Paste - Single Colour - White",
+            "url": "https://www.malegroomingsupplies.com/products/strop-paste?variant=48255567200521",
+            "price": "6.40 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
+            "options": {
+              "Colour": "White"
+            }
           }
         ]
       },
@@ -24852,7 +24936,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_90004_x_clipped_rev_1.jpg?v=1784923598",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -24872,7 +24956,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-top-plate-34-bright-chrome-long-screw",
             "price": "10.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur_90004_x_clipped_rev_1.jpg?v=1784923598",
             "options": {}
           }
@@ -29927,7 +30011,7 @@
         ]
       },
       {
-        "name": "Parker 29L Unisex Butterfly Open Chrome Razor",
+        "name": "Parker 29L Unisex Butterfly Safety Razor",
         "category": "Razors > Parker Shaving",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
         "description": "Parker 29L is a chrome butterfly-open safety razor with a longer, slim handle. The lighter build and textured grip make it suitable for controlled shaving on the face, legs or body. The twist-to-open head allows quick blade changes and takes standard double edge razor blades. The brass frame has a chrome-plated finish. Blade not included. For related products, browse Parker Shaving, compare more double edge safety razors, or see double edge razor blades. Key Features Butterfly-open razor: Twist-to-open head for blade loading. Long slim handle: Useful for face, leg or body shaving. Textured grip: Chrome handle designed for wet-hand control. DE blade compatible: Uses standard double edge razor blades. Specifications Razor Type: Butterfly-open double edge safety razor Blade Compatibility: Standard double edge razor blades Weight: 82g Length: 11.18cm Handle Material: Chrome-plated brass frame Blade Included: No",
@@ -29953,7 +30037,7 @@
             "sku": "29L",
             "gtin": "8906161770061",
             "mpn": null,
-            "title": "Parker 29L Unisex Butterfly Open Chrome Razor - Chrome",
+            "title": "Parker 29L Unisex Butterfly Safety Razor - Chrome",
             "url": "https://www.malegroomingsupplies.com/products/parker-safety-razor-29l-unisex?variant=48029437231369",
             "price": "19.75 GBP",
             "sale_price": null,
@@ -29968,7 +30052,7 @@
             "sku": "29L-Rose Gold",
             "gtin": "8906161770108",
             "mpn": null,
-            "title": "Parker 29L Unisex Butterfly Open Chrome Razor - Rose Gold",
+            "title": "Parker 29L Unisex Butterfly Safety Razor - Rose Gold",
             "url": "https://www.malegroomingsupplies.com/products/parker-safety-razor-29l-unisex?variant=48029437264137",
             "price": "23.95 GBP",
             "sale_price": null,
@@ -29983,7 +30067,7 @@
             "sku": "29L-Lavender",
             "gtin": "8906161770092",
             "mpn": null,
-            "title": "Parker 29L Unisex Butterfly Open Chrome Razor - Lavender",
+            "title": "Parker 29L Unisex Butterfly Safety Razor - Lavender",
             "url": "https://www.malegroomingsupplies.com/products/parker-safety-razor-29l-unisex?variant=48029437296905",
             "price": "19.75 GBP",
             "sale_price": null,
@@ -29998,7 +30082,7 @@
             "sku": "29L-Pink",
             "gtin": "8906161770085",
             "mpn": null,
-            "title": "Parker 29L Unisex Butterfly Open Chrome Razor - Pink",
+            "title": "Parker 29L Unisex Butterfly Safety Razor - Pink",
             "url": "https://www.malegroomingsupplies.com/products/parker-safety-razor-29l-unisex?variant=48029437329673",
             "price": "19.75 GBP",
             "sale_price": null,
@@ -30013,7 +30097,7 @@
             "sku": "29L-Blue",
             "gtin": "8906161770078",
             "mpn": null,
-            "title": "Parker 29L Unisex Butterfly Open Chrome Razor - Blue",
+            "title": "Parker 29L Unisex Butterfly Safety Razor - Blue",
             "url": "https://www.malegroomingsupplies.com/products/parker-safety-razor-29l-unisex?variant=48029437362441",
             "price": "19.75 GBP",
             "sale_price": null,
@@ -42088,90 +42172,6 @@
         ]
       },
       {
-        "name": "Strop Paste",
-        "category": "Strops, Pastes & Honing Stones > Giesen & Forsthoff",
-        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
-        "description": "Strop Paste is used to maintain leather or canvas strops and to support straight razor edge refinement. The pastes are colour-coded for different stropping and maintenance jobs. Choosing the Paste Colour Start with the job rather than the colour of the razor. Yellow (156) is listed for strop maintenance; white (159) is the option for the fabric side. Green (157) and red (158) are the honing choices, with green described by G&F as having the stronger effect and red the medium effect. Maintenance paste and honing paste do different jobs. If you are caring for the strop itself, do not select green or red simply because you want a cleaner leather surface. If you are choosing a honing paste, check the strop maker's instructions for the surface you plan to use. These pastes are for the strop, not for applying to the razor during shaving. For related options, browse strops, pastes and honing stones, see Giesen & Forsthoff, or compare Red & Black Strop Paste. Key Features Strop maintenance: Helps care for leather or canvas strops. Colour-coded options: Different paste colours for different uses. Honing support: Green and red pastes support edge refinement. Canvas strop care: White paste is used for canvas strops. Specifications Product Type: Strop paste Available Colours: Yellow, green, red and white Use: Strop maintenance and straight razor edge refinement Suitable For: Leather or canvas strops depending on paste selected",
-        "url": "https://www.malegroomingsupplies.com/products/strop-paste",
-        "price": "£6.40",
-        "brand": "Giesen & Forsthoff",
-        "vendor": "Giesen & Forsthoff",
-        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
-        "availability": "in_stock",
-        "condition": "new",
-        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
-        "shipping": "Calculated at checkout",
-        "product_type": "Strops, Pastes & Honing Stones",
-        "collections": [
-          "Giesen & Forsthoff",
-          "Strops, Pastes & Honing Stones",
-          "Shaving Essentials",
-          "Shaving Sets & Accessories"
-        ],
-        "variants": [
-          {
-            "id": "48255567102217",
-            "sku": "156",
-            "gtin": "4007445060930",
-            "mpn": null,
-            "title": "Strop Paste - Yellow",
-            "url": "https://www.malegroomingsupplies.com/products/strop-paste?variant=48255567102217",
-            "price": "6.40 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
-            "options": {
-              "Colour": "Yellow"
-            }
-          },
-          {
-            "id": "48255567134985",
-            "sku": "157",
-            "gtin": "4007445060947",
-            "mpn": null,
-            "title": "Strop Paste - Green",
-            "url": "https://www.malegroomingsupplies.com/products/strop-paste?variant=48255567134985",
-            "price": "6.40 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
-            "options": {
-              "Colour": "Green"
-            }
-          },
-          {
-            "id": "48255567167753",
-            "sku": "158",
-            "gtin": "4007445060954",
-            "mpn": null,
-            "title": "Strop Paste - Red",
-            "url": "https://www.malegroomingsupplies.com/products/strop-paste?variant=48255567167753",
-            "price": "6.40 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
-            "options": {
-              "Colour": "Red"
-            }
-          },
-          {
-            "id": "48255567200521",
-            "sku": "159",
-            "gtin": "4007445060961",
-            "mpn": null,
-            "title": "Strop Paste - White",
-            "url": "https://www.malegroomingsupplies.com/products/strop-paste?variant=48255567200521",
-            "price": "6.40 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/strop-paste-371841.jpg?v=1723326040",
-            "options": {
-              "Colour": "White"
-            }
-          }
-        ]
-      },
-      {
         "name": "Tabac Original Aftershave Balm 75ml",
         "category": "Post Shave > Post-Shave",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Aftershave",
@@ -42982,132 +42982,6 @@
         ]
       },
       {
-        "name": "Tatara Masamune Base Plate",
-        "category": "Spare Parts > Shaving Accessories & Cases",
-        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
-        "description": "The Tatara Masamune base plate sits under the blade and carries the comb on this modular safety razor. It lets you replace a worn part or switch between the Masamune’s open and closed comb without changing the rest of your setup.Paired with the matching Masamune cap, the closed comb gives the smaller blade gap. The open comb leaves more room for lather and longer stubble to pass beneath the edge.Key Features Change the guard style while keeping your familiar handle. Use with a compatible Masamune or Nodachi top cap. The cap and plate together determine the final geometry. Choose stainless steel in Matte or Dark, or matte titanium. Specifications Component One Masamune base plate. Comb options Closed comb or open comb. Blade gap with Masamune top cap 0.63 mm closed comb or 0.73 mm open comb. Fit Tatara Masamune and Masamune Nodachi modular heads. Blade exposure with Masamune top cap −0.13 mm closed comb or −0.10 mm open comb. CompatibilityUse this plate with a Masamune or Nodachi top cap. The figures above apply to the original Masamune top cap, so expect a different blade feel with a Nodachi cap.Choose the closed comb for the tighter Masamune gap, or the open comb for a guard with more space between the teeth.",
-        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate",
-        "price": "£55.95",
-        "brand": "Tatara",
-        "vendor": "Tatara",
-        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Matte-Back.jpg?v=1796496536",
-        "availability": "in_stock",
-        "condition": "new",
-        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
-        "shipping": "Calculated at checkout",
-        "product_type": "Spare Parts",
-        "collections": [
-          "Shaving Accessories & Cases",
-          "New Additions",
-          "Shaving Sets & Accessories",
-          "Tatara Razors"
-        ],
-        "variants": [
-          {
-            "id": "57617747837193",
-            "sku": "MMOONLY",
-            "gtin": "0943086140768",
-            "mpn": null,
-            "title": "Tatara Masamune Base Plate - Stainless Steel / Matte / Open Comb",
-            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747837193",
-            "price": "55.95 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Matte-Back.jpg?v=1796496536",
-            "options": {
-              "Material": "Stainless Steel",
-              "Finish": "Matte",
-              "Comb": "Open Comb"
-            }
-          },
-          {
-            "id": "57617747869961",
-            "sku": "MDOONLY",
-            "gtin": "0943086140836",
-            "mpn": null,
-            "title": "Tatara Masamune Base Plate - Stainless Steel / Dark / Open Comb",
-            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747869961",
-            "price": "62.95 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Dark-Back.jpg?v=1796496544",
-            "options": {
-              "Material": "Stainless Steel",
-              "Finish": "Dark",
-              "Comb": "Open Comb"
-            }
-          },
-          {
-            "id": "57617747902729",
-            "sku": "MMCONLY",
-            "gtin": "0943086140386",
-            "mpn": null,
-            "title": "Tatara Masamune Base Plate - Stainless Steel / Matte / Closed Comb",
-            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747902729",
-            "price": "55.95 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Matte-Back.jpg?v=1796496544",
-            "options": {
-              "Material": "Stainless Steel",
-              "Finish": "Matte",
-              "Comb": "Closed Comb"
-            }
-          },
-          {
-            "id": "57617747935497",
-            "sku": "MDCONLY",
-            "gtin": "0943086140454",
-            "mpn": null,
-            "title": "Tatara Masamune Base Plate - Stainless Steel / Dark / Closed Comb",
-            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747935497",
-            "price": "62.95 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Dark-Back.jpg?v=1796496544",
-            "options": {
-              "Material": "Stainless Steel",
-              "Finish": "Dark",
-              "Comb": "Closed Comb"
-            }
-          },
-          {
-            "id": "57617747968265",
-            "sku": "TMMOONLY",
-            "gtin": "7219139991674",
-            "mpn": null,
-            "title": "Tatara Masamune Base Plate - Titanium / Matte / Open Comb",
-            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747968265",
-            "price": "106.95 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Titanium-Matte-Back.jpg?v=1796496544",
-            "options": {
-              "Material": "Titanium",
-              "Finish": "Matte",
-              "Comb": "Open Comb"
-            }
-          },
-          {
-            "id": "57617748001033",
-            "sku": "TMMCONLY",
-            "gtin": "7219139991742",
-            "mpn": null,
-            "title": "Tatara Masamune Base Plate - Titanium / Matte / Closed Comb",
-            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617748001033",
-            "price": "106.95 GBP",
-            "sale_price": null,
-            "availability": "in_stock",
-            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Titanium-Comb-Matte-Back.jpg?v=1796496544",
-            "options": {
-              "Material": "Titanium",
-              "Finish": "Matte",
-              "Comb": "Closed Comb"
-            }
-          }
-        ]
-      },
-      {
         "name": "Tatara Masamune Double Edge Safety Razor",
         "category": "Razors > Safety Razors, Straight Razors & Shavettes",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades > Safety Razors",
@@ -43754,6 +43628,132 @@
             "options": {
               "Material": "Titanium",
               "Finish": "Matte"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatara Masamune Original Base Plate",
+        "category": "Spare Parts > Shaving Accessories & Cases",
+        "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
+        "description": "The Tatara Masamune base plate sits under the blade and carries the comb on this modular safety razor. It lets you replace a worn part or switch between the Masamune’s open and closed comb without changing the rest of your setup.Paired with the matching Masamune cap, the closed comb gives the smaller blade gap. The open comb leaves more room for lather and longer stubble to pass beneath the edge.Key Features Change the guard style while keeping your familiar handle. Use with a compatible Masamune or Nodachi top cap. The cap and plate together determine the final geometry. Choose stainless steel in Matte or Dark, or matte titanium. Specifications Component One Masamune base plate. Comb options Closed comb or open comb. Blade gap with Masamune top cap 0.63 mm closed comb or 0.73 mm open comb. Fit Tatara Masamune and Masamune Nodachi modular heads. Blade exposure with Masamune top cap −0.13 mm closed comb or −0.10 mm open comb. CompatibilityUse this plate with a Masamune or Nodachi top cap. The figures above apply to the original Masamune top cap, so expect a different blade feel with a Nodachi cap.Choose the closed comb for the tighter Masamune gap, or the open comb for a guard with more space between the teeth.",
+        "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate",
+        "price": "£55.95",
+        "brand": "Tatara",
+        "vendor": "Tatara",
+        "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Matte-Back.jpg?v=1796496536",
+        "availability": "in_stock",
+        "condition": "new",
+        "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
+        "shipping": "Calculated at checkout",
+        "product_type": "Spare Parts",
+        "collections": [
+          "Shaving Accessories & Cases",
+          "New Additions",
+          "Shaving Sets & Accessories",
+          "Tatara Razors"
+        ],
+        "variants": [
+          {
+            "id": "57617747837193",
+            "sku": "MMOONLY",
+            "gtin": "0943086140768",
+            "mpn": null,
+            "title": "Tatara Masamune Original Base Plate - Stainless Steel / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747837193",
+            "price": "55.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Matte-Back.jpg?v=1796496536",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617747869961",
+            "sku": "MDOONLY",
+            "gtin": "0943086140836",
+            "mpn": null,
+            "title": "Tatara Masamune Original Base Plate - Stainless Steel / Dark / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747869961",
+            "price": "62.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Dark-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617747902729",
+            "sku": "MMCONLY",
+            "gtin": "0943086140386",
+            "mpn": null,
+            "title": "Tatara Masamune Original Base Plate - Stainless Steel / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747902729",
+            "price": "55.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Matte-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747935497",
+            "sku": "MDCONLY",
+            "gtin": "0943086140454",
+            "mpn": null,
+            "title": "Tatara Masamune Original Base Plate - Stainless Steel / Dark / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747935497",
+            "price": "62.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Dark-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Stainless Steel",
+              "Finish": "Dark",
+              "Comb": "Closed Comb"
+            }
+          },
+          {
+            "id": "57617747968265",
+            "sku": "TMMOONLY",
+            "gtin": "7219139991674",
+            "mpn": null,
+            "title": "Tatara Masamune Original Base Plate - Titanium / Matte / Open Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747968265",
+            "price": "106.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Open-Comb-Titanium-Matte-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Open Comb"
+            }
+          },
+          {
+            "id": "57617748001033",
+            "sku": "TMMCONLY",
+            "gtin": "7219139991742",
+            "mpn": null,
+            "title": "Tatara Masamune Original Base Plate - Titanium / Matte / Closed Comb",
+            "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617748001033",
+            "price": "106.95 GBP",
+            "sale_price": null,
+            "availability": "in_stock",
+            "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Titanium-Comb-Matte-Back.jpg?v=1796496544",
+            "options": {
+              "Material": "Titanium",
+              "Finish": "Matte",
+              "Comb": "Closed Comb"
             }
           }
         ]
