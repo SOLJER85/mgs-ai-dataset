@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-23",
-    "generated_at": "2026-12-23T08:26:08+00:00",
+    "last_updated": "2026-12-24",
+    "generated_at": "2026-12-24T08:25:10+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -37452,7 +37452,7 @@
         "brand": "Semogue",
         "vendor": "Semogue",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/GalC3HPRBIR_clipped_rev_1.jpg?v=1788527293",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -37473,7 +37473,7 @@
             "url": "https://www.malegroomingsupplies.com/products/semogue-galahad-c3-premium-black-horse-imperial-red",
             "price": "25.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/GalC3HPRBIR_clipped_rev_1.jpg?v=1788527293",
             "options": {}
           }
@@ -43328,7 +43328,7 @@
           {
             "id": "57617748164873",
             "sku": "TMNMCONLY",
-            "gtin": "7219139991810",
+            "gtin": "7219139991988",
             "mpn": null,
             "title": "Tatara Masamune Nodachi Base Plate - Titanium / Matte / Closed Comb",
             "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate?variant=57617748164873",
@@ -43345,7 +43345,7 @@
           {
             "id": "57617748197641",
             "sku": "TMNMOONLY",
-            "gtin": "7219139991988",
+            "gtin": "7219139991810",
             "mpn": null,
             "title": "Tatara Masamune Nodachi Base Plate - Titanium / Matte / Open Comb",
             "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-base-plate?variant=57617748197641",
@@ -43564,7 +43564,7 @@
         "name": "Tatara Masamune Nodachi Top Cap",
         "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
-        "description": "The Tatara Masamune Nodachi top cap is the upper section of the three-piece Nodachi head. Together with its base plate, it holds the blade at the exposure that gives the matching Nodachi its characteristic feedback.Key Features Fit it with an open or closed Nodachi plate to keep the original head geometry. Pair it with a compatible Masamune plate if you want to try a different gap and exposure. The Dark stainless steel option gives you a way to match a Dark Nodachi head. Specifications Component One Masamune Nodachi top cap. Options Matte stainless steel, Dark stainless steel or matte titanium. Blade exposure with the Nodachi base plate +0.13 mm. Fit Tatara Nodachi and original Masamune modular base plates. Choosing a top capPair the Nodachi cap with a Nodachi plate to keep the original head geometry. The cap can also fit a Masamune plate, which creates a different gap and exposure from the standard Nodachi combination.Check the name of your existing base plate before choosing this cap, especially if you want to preserve the feel of a matched Nodachi.",
+        "description": "The Tatara Masamune Nodachi top cap is the upper section of the three-piece Nodachi head. Together with its base plate, it holds the blade at the exposure that gives the matching Nodachi its characteristic feedback.Key Features Fit it with an open or closed Nodachi plate to keep the original head geometry. Pair it with a compatible Masamune plate if you want to try a different gap and exposure. The Dark stainless steel option gives you a way to match a Dark Nodachi head. Specifications Component One Masamune Nodachi top cap. Thread length 10 mm. Locating bar length 8 mm. Options Matte stainless steel, Dark stainless steel or matte titanium. Blade exposure with the Nodachi base plate +0.13 mm. Fit Tatara Nodachi and original Masamune modular base plates. Choosing a top capPair the Nodachi cap with a Nodachi base plate to keep the original head geometry. The cap can also fit a Masamune plate, which creates a different gap and exposure from the standard Nodachi combination.If you are unsure which cap you have, measure the threaded section of the centre post and one locating bar. The original Masamune top cap has a shorter 8 mm thread and longer 10.4 mm locating bars. Choose the matching cap if you want to preserve your razor’s existing geometry.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-top-cap",
         "price": "£67.95",
         "brand": "Tatara",
@@ -43607,7 +43607,7 @@
             "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-nodachi-top-cap?variant=57617748328713",
             "price": "73.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/tatara-mndcaponly-2000.jpg?v=1796496546",
             "options": {
               "Material": "Stainless Steel",
@@ -43714,7 +43714,7 @@
             "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-base-plate?variant=57617747935497",
             "price": "62.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Masamune-Closed-Comb-Dark-Back.jpg?v=1796496544",
             "options": {
               "Material": "Stainless Steel",
@@ -43872,7 +43872,7 @@
         "name": "Tatara Masamune Top Cap",
         "category": "Spare Parts > Shaving Accessories & Cases",
         "product_category": "Health & Beauty > Personal Care > Shaving & Grooming > Razors & Razor Blades",
-        "description": "The Tatara Masamune top cap is the upper piece that holds a double edge blade against the base plate. Fit it with a matching Masamune plate to restore the original head geometry, or combine it with a Nodachi plate to explore a different blade feel.Key Features Genuine replacement for the part that covers and locates the blade. Works with either Masamune comb style, so one cap can be used with both plates. Steel and titanium options let you match the head’s material or vary its weight. Specifications Component One Masamune top cap. Finish and materials Matte or Dark stainless steel, or matte titanium. Fit Tatara Masamune and Masamune Nodachi base plates. Blade format Standard double edge. CompatibilityThe Masamune cap is the choice if you prefer less blade feel in a Masamune or Nodachi modular head. If you switch from a Nodachi cap, the blade gap and exposure change even when you keep the same plate.Select the material that matches the rest of your Masamune head, or pair it with a Nodachi plate if you are building a mixed setup.",
+        "description": "The Tatara Masamune top cap is the upper piece that holds a double edge blade against the base plate. Fit it with a matching Masamune base plate to restore the original head geometry, or combine it with a Nodachi plate to explore a different blade feel.Key Features Genuine replacement for the part that covers and locates the blade. Works with either Masamune comb style, so one cap can be used with both plates. Steel and titanium options let you match the head’s material or vary its weight. Specifications Component One Masamune top cap. Thread length 8 mm. Locating bar length 10.4 mm. Finish and materials Matte or Dark stainless steel, or matte titanium. Fit Tatara Masamune and Masamune Nodachi base plates. Blade format Standard double edge. CompatibilityThe Masamune cap is the choice if you prefer less blade feel in a Masamune or Nodachi modular head. If you switch from a Nodachi top cap, the blade gap and exposure change even when you keep the same plate. To identify your existing cap, measure the threaded section of the centre post and the length of one locating bar on the underside.Select the material that matches the rest of your Masamune head, or pair it with a Nodachi plate if you are building a mixed setup.",
         "url": "https://www.malegroomingsupplies.com/products/tatara-masamune-top-cap",
         "price": "£67.95",
         "brand": "Tatara",
