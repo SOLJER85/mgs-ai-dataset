@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-27",
-    "generated_at": "2026-12-27T08:22:09+00:00",
+    "last_updated": "2026-12-28",
+    "generated_at": "2026-12-28T09:27:34+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -15753,7 +15753,7 @@
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-leather-straight-razor-case-various-colours-521985.jpg?v=1758476420",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -15774,7 +15774,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-leather-straight-razor-cases?variant=48236305088777",
             "price": "19.50 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-leather-straight-razor-case-various-colours-521985.jpg?v=1758476420",
             "options": {
               "Colour": "Black"
