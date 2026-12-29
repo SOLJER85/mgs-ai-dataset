@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-28",
-    "generated_at": "2026-12-28T09:27:34+00:00",
+    "last_updated": "2026-12-29",
+    "generated_at": "2026-12-29T09:12:28+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -3708,7 +3708,7 @@
         "brand": "Castle Forbes",
         "vendor": "Castle Forbes",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/castle-forbes-1445-shaving-cream-200ml-01-pure-white-male-grooming-supplies.png?v=1788389622",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -3729,7 +3729,7 @@
             "url": "https://www.malegroomingsupplies.com/products/castle-forbes-1445-shaving-cream-200ml",
             "price": "26.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/castle-forbes-1445-shaving-cream-200ml-01-pure-white-male-grooming-supplies.png?v=1788389622",
             "options": {}
           }
@@ -25336,7 +25336,7 @@
         "brand": "Montblanc",
         "vendor": "Montblanc",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/MontBlanceLegen_clipped_rev_1.jpg?v=1778835168",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -25356,7 +25356,7 @@
             "url": "https://www.malegroomingsupplies.com/products/montblanc-legend-eau-de-toilette-100ml",
             "price": "77.00 GBP",
             "sale_price": "44.95 GBP",
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/MontBlanceLegen_clipped_rev_1.jpg?v=1778835168",
             "options": {}
           }
