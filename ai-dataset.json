@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2026-12-30",
-    "generated_at": "2026-12-30T09:02:59+00:00",
+    "last_updated": "2026-12-31",
+    "generated_at": "2026-12-31T09:01:09+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -8340,7 +8340,7 @@
         "brand": "D.R. Harris",
         "vendor": "D.R. Harris",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Arlington-bath-soap-JPEG.jpg?v=1757180839",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -8361,7 +8361,7 @@
             "url": "https://www.malegroomingsupplies.com/products/d-r-harris-arlington-large-bath-soap-200g",
             "price": "19.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/Arlington-bath-soap-JPEG.jpg?v=1757180839",
             "options": {}
           }
@@ -14823,7 +14823,7 @@
         "brand": "Dovo",
         "vendor": "Dovo",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-apex-straight-razor-58-880278.jpg?v=1723066447",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -14846,7 +14846,7 @@
             "url": "https://www.malegroomingsupplies.com/products/dovo-apex-straight-razor",
             "price": "142.00 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/dovo-apex-straight-razor-58-880278.jpg?v=1723066447",
             "options": {}
           }
@@ -21433,7 +21433,7 @@
             "url": "https://www.malegroomingsupplies.com/products/martin-de-candre-rose-shaving-soap?variant=56700306424073",
             "price": "7.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/MDC_Rose_Envelope_clipped_rev_1.jpg?v=1766858544",
             "options": {
               "Size": "Sample Envelope"
@@ -24547,7 +24547,7 @@
         "brand": "Merkur",
         "vendor": "Merkur",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-rasierseife-6900001-1_clipped_rev_1.jpg?v=1734212610",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -24569,7 +24569,7 @@
             "url": "https://www.malegroomingsupplies.com/products/merkur-mens-shaving-soap-100g",
             "price": "16.25 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/merkur-rasierseife-6900001-1_clipped_rev_1.jpg?v=1734212610",
             "options": {}
           }
@@ -31987,7 +31987,7 @@
         "brand": "Parker",
         "vendor": "Parker",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-model-no-97r-male-grooming-supplies-724473.jpg?v=1722956825",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -32009,7 +32009,7 @@
             "url": "https://www.malegroomingsupplies.com/products/parker-model-no-97r-safety-razor",
             "price": "19.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-model-no-97r-male-grooming-supplies-724473.jpg?v=1722956825",
             "options": {}
           }
