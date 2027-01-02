@@ -2,8 +2,8 @@
   {
     "site": "https://www.malegroomingsupplies.com",
     "brand": "Male Grooming Supplies",
-    "last_updated": "2027-01-01",
-    "generated_at": "2027-01-01T09:25:15+00:00",
+    "last_updated": "2027-01-02",
+    "generated_at": "2027-01-02T08:51:35+00:00",
     "schema_version": "2.0",
     "description": "UK based retailer specialising in premium shaving and grooming products.",
     "store_country": "GB",
@@ -20147,7 +20147,7 @@
         "brand": "Henson Shaving",
         "vendor": "Henson Shaving",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/henson-al13-safety-razor-steel-blue-male-grooming-supplies-288775.jpg?v=1722956580",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -20169,7 +20169,7 @@
             "url": "https://www.malegroomingsupplies.com/products/henson-al13-safety-razor-v2-steel-blue?variant=45376842629385",
             "price": "78.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/henson-al13-safety-razor-steel-blue-male-grooming-supplies-288775.jpg?v=1722956580",
             "options": {
               "Blade Gap & Exposure": "Mild Aggression"
@@ -33620,7 +33620,7 @@
         "brand": "Parker",
         "vendor": "Parker",
         "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-safety-razor-premium-single-edge-blades-male-grooming-supplies-113202.jpg?v=1722957186",
-        "availability": "in_stock",
+        "availability": "out_of_stock",
         "condition": "new",
         "return_policy": "https://www.malegroomingsupplies.com/policies/refund-policy",
         "shipping": "Calculated at checkout",
@@ -33641,7 +33641,7 @@
             "url": "https://www.malegroomingsupplies.com/products/parker-premium-single-edge-blades",
             "price": "8.95 GBP",
             "sale_price": null,
-            "availability": "in_stock",
+            "availability": "out_of_stock",
             "image": "https://cdn.shopify.com/s/files/1/0732/3136/8457/files/parker-safety-razor-premium-single-edge-blades-male-grooming-supplies-113202.jpg?v=1722957186",
             "options": {}
           }
